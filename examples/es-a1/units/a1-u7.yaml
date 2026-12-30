@@ -1,0 +1,881 @@
+id: es-a1/a1/u7
+title: Plans and Near Future
+description: 'Vocabulary: Transport, The Weather, Days, Months and Dates.'
+guidebook: guidebook/a1-u7.md
+lessons:
+- id: es-a1/a1/u7/l1
+  title: Transport
+  introduces:
+  - lex.es.coche
+  - sent.es.0395
+  - lex.es.autobus
+  - sent.es.0396
+  - lex.es.tren
+  - sent.es.0397
+  - lex.es.metro
+  - sent.es.0398
+  - lex.es.avion
+  - sent.es.0399
+  - lex.es.bicicleta
+  - sent.es.0400
+  - lex.es.taxi
+  - sent.es.0401
+  - lex.es.barco
+  - sent.es.0402
+  - lex.es.conducir
+  - sent.es.0403
+  - lex.es.volar
+  - sent.es.0404
+  - lex.es.billete
+  - sent.es.0405
+  - lex.es.parada
+  - sent.es.0406
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.coche
+    choices:
+    - surname
+    - three
+    - car
+    answer: car
+  - type: word_bank
+    sentence: sent.es.0395
+  - type: fill_blank
+    sentence: sent.es.0395
+    answer: coche
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.autobus
+    choices:
+    - Sunday
+    - bus
+    - to turn
+    answer: bus
+  - type: word_bank
+    sentence: sent.es.0396
+  - type: fill_blank
+    sentence: sent.es.0396
+    answer: autobús
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.tren
+    choices:
+    - beer
+    - train
+    - dance
+    answer: train
+  - type: word_bank
+    sentence: sent.es.0397
+  - type: fill_blank
+    sentence: sent.es.0397
+    answer: tren
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.metro
+    choices:
+    - eighteen
+    - subway
+    - The letter Q
+    answer: subway
+  - type: word_bank
+    sentence: sent.es.0398
+  - type: fill_blank
+    sentence: sent.es.0398
+    answer: metro
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.avion
+    choices:
+    - airplane
+    - to drive
+    - handsome
+    answer: airplane
+  - type: word_bank
+    sentence: sent.es.0399
+  - type: fill_blank
+    sentence: sent.es.0399
+    answer: avión
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.bicicleta
+    choices:
+    - bicycle
+    - eight
+    - cheese
+    answer: bicycle
+  - type: word_bank
+    sentence: sent.es.0400
+  - type: fill_blank
+    sentence: sent.es.0400
+    answer: bicicleta
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.taxi
+    choices:
+    - snow
+    - straight
+    - taxi
+    answer: taxi
+  - type: word_bank
+    sentence: sent.es.0401
+  - type: fill_blank
+    sentence: sent.es.0401
+    answer: taxi
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.barco
+    choices:
+    - zero
+    - boat
+    - rice
+    answer: boat
+  - type: word_bank
+    sentence: sent.es.0402
+  - type: fill_blank
+    sentence: sent.es.0402
+    answer: barco
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.conducir
+    choices:
+    - ten
+    - to drive
+    - daughter
+    answer: to drive
+  - type: word_bank
+    sentence: sent.es.0403
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.volar
+    choices:
+    - cold
+    - November
+    - to fly
+    answer: to fly
+  - type: word_bank
+    sentence: sent.es.0404
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.billete
+    choices:
+    - summer
+    - egg
+    - ticket
+    answer: ticket
+  - type: word_bank
+    sentence: sent.es.0405
+  - type: fill_blank
+    sentence: sent.es.0405
+    answer: billete
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.parada
+    choices:
+    - stop
+    - minute
+    - four
+    answer: stop
+  - type: word_bank
+    sentence: sent.es.0406
+  - type: fill_blank
+    sentence: sent.es.0406
+    answer: parada
+  - type: match_pairs
+    lexemes:
+    - lex.es.coche
+    - lex.es.autobus
+    - lex.es.tren
+    - lex.es.metro
+    - lex.es.avion
+  - type: match_pairs
+    lexemes:
+    - lex.es.bicicleta
+    - lex.es.taxi
+    - lex.es.barco
+    - lex.es.conducir
+    - lex.es.volar
+  - type: match_pairs
+    lexemes:
+    - lex.es.billete
+    - lex.es.parada
+- id: es-a1/a1/u7/l2
+  title: The Weather
+  introduces:
+  - lex.es.sol
+  - sent.es.0407
+  - lex.es.lluvia
+  - sent.es.0408
+  - lex.es.nieve
+  - sent.es.0409
+  - lex.es.viento
+  - sent.es.0410
+  - lex.es.nube
+  - sent.es.0411
+  - lex.es.calor
+  - sent.es.0412
+  - lex.es.frio
+  - sent.es.0413
+  - lex.es.temperatura
+  - sent.es.0414
+  - lex.es.primavera
+  - sent.es.0415
+  - lex.es.verano
+  - sent.es.0416
+  - lex.es.otono
+  - sent.es.0417
+  - lex.es.invierno
+  - sent.es.0418
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.sol
+    choices:
+    - The letter T
+    - sun
+    - table
+    answer: sun
+  - type: word_bank
+    sentence: sent.es.0407
+  - type: fill_blank
+    sentence: sent.es.0407
+    answer: sol
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.lluvia
+    choices:
+    - to be
+    - return
+    - rain
+    answer: rain
+  - type: word_bank
+    sentence: sent.es.0408
+  - type: fill_blank
+    sentence: sent.es.0408
+    answer: lluvia
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.nieve
+    choices:
+    - pen
+    - red
+    - snow
+    answer: snow
+  - type: word_bank
+    sentence: sent.es.0409
+  - type: fill_blank
+    sentence: sent.es.0409
+    answer: nieve
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.viento
+    choices:
+    - shopkeeper
+    - wind
+    - delighted
+    answer: wind
+  - type: word_bank
+    sentence: sent.es.0410
+  - type: fill_blank
+    sentence: sent.es.0410
+    answer: viento
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.nube
+    choices:
+    - cloud
+    - brother
+    - July
+    answer: cloud
+  - type: word_bank
+    sentence: sent.es.0411
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.calor
+    choices:
+    - heat
+    - answer
+    - theater
+    answer: heat
+  - type: word_bank
+    sentence: sent.es.0412
+  - type: fill_blank
+    sentence: sent.es.0412
+    answer: calor
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.frio
+    choices:
+    - park
+    - eyes
+    - cold
+    answer: cold
+  - type: word_bank
+    sentence: sent.es.0413
+  - type: fill_blank
+    sentence: sent.es.0413
+    answer: frío
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.temperatura
+    choices:
+    - run
+    - night
+    - temperature
+    answer: temperature
+  - type: word_bank
+    sentence: sent.es.0414
+  - type: fill_blank
+    sentence: sent.es.0414
+    answer: temperatura
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.primavera
+    choices:
+    - to be called
+    - spring
+    - Good afternoon
+    answer: spring
+  - type: word_bank
+    sentence: sent.es.0415
+  - type: fill_blank
+    sentence: sent.es.0415
+    answer: primavera
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.verano
+    choices:
+    - on the dot
+    - noon
+    - summer
+    answer: summer
+  - type: word_bank
+    sentence: sent.es.0416
+  - type: fill_blank
+    sentence: sent.es.0416
+    answer: verano
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.otono
+    choices:
+    - hospital
+    - afternoon
+    - autumn
+    answer: autumn
+  - type: word_bank
+    sentence: sent.es.0417
+  - type: fill_blank
+    sentence: sent.es.0417
+    answer: otoño
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.invierno
+    choices:
+    - six
+    - eleven
+    - winter
+    answer: winter
+  - type: word_bank
+    sentence: sent.es.0418
+  - type: fill_blank
+    sentence: sent.es.0418
+    answer: invierno
+  - type: match_pairs
+    lexemes:
+    - lex.es.sol
+    - lex.es.lluvia
+    - lex.es.nieve
+    - lex.es.viento
+    - lex.es.nube
+  - type: match_pairs
+    lexemes:
+    - lex.es.calor
+    - lex.es.frio
+    - lex.es.temperatura
+    - lex.es.primavera
+    - lex.es.verano
+  - type: match_pairs
+    lexemes:
+    - lex.es.otono
+    - lex.es.invierno
+- id: es-a1/a1/u7/l3
+  title: Days, Months and Dates, part 1
+  introduces:
+  - lex.es.lunes
+  - sent.es.0419
+  - lex.es.martes
+  - sent.es.0420
+  - lex.es.miercoles
+  - sent.es.0421
+  - lex.es.jueves
+  - sent.es.0422
+  - lex.es.viernes
+  - sent.es.0423
+  - lex.es.sabado
+  - sent.es.0424
+  - lex.es.domingo
+  - sent.es.0425
+  - lex.es.enero
+  - sent.es.0426
+  - lex.es.febrero
+  - sent.es.0427
+  - lex.es.marzo
+  - sent.es.0428
+  - lex.es.abril
+  - sent.es.0429
+  - lex.es.mayo
+  - sent.es.0430
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.lunes
+    choices:
+    - Monday
+    - pink
+    - get up
+    answer: Monday
+  - type: word_bank
+    sentence: sent.es.0419
+  - type: fill_blank
+    sentence: sent.es.0419
+    answer: lunes
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.martes
+    choices:
+    - The letter X
+    - Good morning
+    - Tuesday
+    answer: Tuesday
+  - type: word_bank
+    sentence: sent.es.0420
+  - type: fill_blank
+    sentence: sent.es.0420
+    answer: martes
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.miercoles
+    choices:
+    - Wednesday
+    - See you tomorrow
+    - autumn
+    answer: Wednesday
+  - type: word_bank
+    sentence: sent.es.0421
+  - type: fill_blank
+    sentence: sent.es.0421
+    answer: miércoles
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.jueves
+    choices:
+    - shopkeeper
+    - The letter Z
+    - Thursday
+    answer: Thursday
+  - type: word_bank
+    sentence: sent.es.0422
+  - type: fill_blank
+    sentence: sent.es.0422
+    answer: jueves
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.viernes
+    choices:
+    - foot
+    - Friday
+    - April
+    answer: Friday
+  - type: word_bank
+    sentence: sent.es.0423
+  - type: fill_blank
+    sentence: sent.es.0423
+    answer: viernes
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.sabado
+    choices:
+    - Saturday
+    - nose
+    - corner
+    answer: Saturday
+  - type: word_bank
+    sentence: sent.es.0424
+  - type: fill_blank
+    sentence: sent.es.0424
+    answer: sábado
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.domingo
+    choices:
+    - Thank you
+    - Sunday
+    - apartment
+    answer: Sunday
+  - type: word_bank
+    sentence: sent.es.0425
+  - type: fill_blank
+    sentence: sent.es.0425
+    answer: domingo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.enero
+    choices:
+    - sixteen
+    - table
+    - January
+    answer: January
+  - type: word_bank
+    sentence: sent.es.0426
+  - type: fill_blank
+    sentence: sent.es.0426
+    answer: enero
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.febrero
+    choices:
+    - The letter E
+    - French
+    - February
+    answer: February
+  - type: word_bank
+    sentence: sent.es.0427
+  - type: fill_blank
+    sentence: sent.es.0427
+    answer: Febrero
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.marzo
+    choices:
+    - The letter S
+    - red
+    - March
+    answer: March
+  - type: word_bank
+    sentence: sent.es.0428
+  - type: fill_blank
+    sentence: sent.es.0428
+    answer: marzo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.abril
+    choices:
+    - wine
+    - April
+    - Brazilian
+    answer: April
+  - type: word_bank
+    sentence: sent.es.0429
+  - type: fill_blank
+    sentence: sent.es.0429
+    answer: abril
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.mayo
+    choices:
+    - green
+    - May
+    - get up
+    answer: May
+  - type: word_bank
+    sentence: sent.es.0430
+  - type: fill_blank
+    sentence: sent.es.0430
+    answer: Mayo
+  - type: match_pairs
+    lexemes:
+    - lex.es.lunes
+    - lex.es.martes
+    - lex.es.miercoles
+    - lex.es.jueves
+    - lex.es.viernes
+  - type: match_pairs
+    lexemes:
+    - lex.es.sabado
+    - lex.es.domingo
+    - lex.es.enero
+    - lex.es.febrero
+    - lex.es.marzo
+  - type: match_pairs
+    lexemes:
+    - lex.es.abril
+    - lex.es.mayo
+- id: es-a1/a1/u7/l4
+  title: Days, Months and Dates, part 2
+  introduces:
+  - lex.es.junio
+  - sent.es.0431
+  - lex.es.julio
+  - sent.es.0432
+  - lex.es.agosto
+  - sent.es.0433
+  - lex.es.septiembre
+  - sent.es.0434
+  - lex.es.octubre
+  - sent.es.0435
+  - lex.es.noviembre
+  - sent.es.0436
+  - lex.es.diciembre
+  - sent.es.0437
+  - lex.es.hoy
+  - sent.es.0438
+  - lex.es.manana-2
+  - sent.es.0439
+  - lex.es.ayer
+  - sent.es.0440
+  - lex.es.fecha
+  - sent.es.0441
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.junio
+    choices:
+    - The letter E
+    - June
+    - cheese
+    answer: June
+  - type: word_bank
+    sentence: sent.es.0431
+  - type: fill_blank
+    sentence: sent.es.0431
+    answer: junio
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.julio
+    choices:
+    - Good morning
+    - July
+    - spring
+    answer: July
+  - type: word_bank
+    sentence: sent.es.0432
+  - type: fill_blank
+    sentence: sent.es.0432
+    answer: julio
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.agosto
+    choices:
+    - leg
+    - March
+    - August
+    answer: August
+  - type: word_bank
+    sentence: sent.es.0433
+  - type: fill_blank
+    sentence: sent.es.0433
+    answer: agosto
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.septiembre
+    choices:
+    - September
+    - have dinner
+    - cold
+    answer: September
+  - type: word_bank
+    sentence: sent.es.0434
+  - type: fill_blank
+    sentence: sent.es.0434
+    answer: Septiembre
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.octubre
+    choices:
+    - March
+    - October
+    - leg
+    answer: October
+  - type: word_bank
+    sentence: sent.es.0435
+  - type: fill_blank
+    sentence: sent.es.0435
+    answer: octubre
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.noviembre
+    choices:
+    - November
+    - sentence
+    - police officer
+    answer: November
+  - type: word_bank
+    sentence: sent.es.0436
+  - type: fill_blank
+    sentence: sent.es.0436
+    answer: Noviembre
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.diciembre
+    choices:
+    - December
+    - minute
+    - one
+    answer: December
+  - type: word_bank
+    sentence: sent.es.0437
+  - type: fill_blank
+    sentence: sent.es.0437
+    answer: Diciembre
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hoy
+    choices:
+    - water
+    - The letter N
+    - today
+    answer: today
+  - type: word_bank
+    sentence: sent.es.0438
+  - type: fill_blank
+    sentence: sent.es.0438
+    answer: Hoy
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.manana-2
+    choices:
+    - tomorrow
+    - word
+    - temperature
+    answer: tomorrow
+  - type: word_bank
+    sentence: sent.es.0439
+  - type: fill_blank
+    sentence: sent.es.0439
+    answer: Mañana
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ayer
+    choices:
+    - rest
+    - yesterday
+    - spring
+    answer: yesterday
+  - type: word_bank
+    sentence: sent.es.0440
+  - type: fill_blank
+    sentence: sent.es.0440
+    answer: Ayer
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.fecha
+    choices:
+    - leg
+    - date
+    - family
+    answer: date
+  - type: word_bank
+    sentence: sent.es.0441
+  - type: fill_blank
+    sentence: sent.es.0441
+    answer: fecha
+  - type: match_pairs
+    lexemes:
+    - lex.es.junio
+    - lex.es.julio
+    - lex.es.agosto
+    - lex.es.septiembre
+    - lex.es.octubre
+  - type: match_pairs
+    lexemes:
+    - lex.es.noviembre
+    - lex.es.diciembre
+    - lex.es.hoy
+    - lex.es.manana-2
+    - lex.es.ayer
+- id: es-a1/a1/u7/l5
+  title: 'Grammar: Ir a + infinitive (near future)'
+  introduces:
+  - sent.es.0442
+  - sent.es.0443
+  - sent.es.0444
+  - sent.es.0445
+  exercises:
+  - type: translate
+    sentence: sent.es.0442
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0442
+    answer: estudiar
+  - type: translate
+    sentence: sent.es.0443
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0443
+    answer: fiesta
+  - type: translate
+    sentence: sent.es.0444
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0444
+    answer: viajar
+  - type: translate
+    sentence: sent.es.0445
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0445
+    answer: llover
+- id: es-a1/a1/u7/l6
+  title: 'Grammar: The verbs querer and poder'
+  introduces:
+  - sent.es.0446
+  - sent.es.0447
+  - sent.es.0448
+  - sent.es.0449
+  exercises:
+  - type: translate
+    sentence: sent.es.0446
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0446
+    answer: Argentina
+  - type: translate
+    sentence: sent.es.0447
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0447
+    answer: ayudarme
+  - type: translate
+    sentence: sent.es.0448
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0448
+    answer: podemos
+  - type: translate
+    sentence: sent.es.0449
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0449
+    answer: profesora
+- id: es-a1/a1/u7/l7
+  title: 'Grammar: Days of the week and temporal expressions'
+  introduces:
+  - sent.es.0450
+  - sent.es.0451
+  - sent.es.0452
+  - sent.es.0453
+  exercises:
+  - type: translate
+    sentence: sent.es.0450
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0450
+    answer: reunión
+  - type: translate
+    sentence: sent.es.0451
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0451
+    answer: descansamos
+  - type: translate
+    sentence: sent.es.0452
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0452
+    answer: cumpleaños
+  - type: translate
+    sentence: sent.es.0453
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0453
+    answer: Estudio

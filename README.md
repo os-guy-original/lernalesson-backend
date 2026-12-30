@@ -8,7 +8,8 @@ Course format, compiler, and bundle tooling for LernaLesson. The Android app and
 - `internal/course`: loads and validates YAML course sources, compiles exercises
 - `internal/bundle`: writes deterministic `.lern` content bundles and `.lernpack` audio packs
 - `docs/format.md`: source and bundle specification
-- `examples/es-from-en`: sample course
+- `examples/es-from-en`: minimal sample course
+- `examples/es-a1`: Spanish A1 course adapted from FreeLingo
 
 ## Usage
 
@@ -31,3 +32,5 @@ go test ./...
 ## License
 
 GNU Affero General Public License v3.0 or later. See `LICENSE`.
+
+The course data in `examples/es-a1` is adapted from FreeLingo under AGPL-3.0-only. See `examples/es-a1/NOTICE.md`.

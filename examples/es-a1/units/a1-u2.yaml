@@ -1,0 +1,726 @@
+id: es-a1/a1/u2
+title: Nationalities and Professions
+description: 'Vocabulary: Nationalities, Professions.'
+guidebook: guidebook/a1-u2.md
+lessons:
+- id: es-a1/a1/u2/l1
+  title: Nationalities
+  introduces:
+  - lex.es.espanol
+  - sent.es.0123
+  - lex.es.mexicano
+  - sent.es.0124
+  - lex.es.argentino
+  - sent.es.0125
+  - lex.es.colombiano
+  - sent.es.0126
+  - lex.es.chileno
+  - sent.es.0127
+  - lex.es.frances
+  - sent.es.0128
+  - lex.es.ingles
+  - sent.es.0129
+  - lex.es.italiano
+  - sent.es.0130
+  - lex.es.aleman
+  - sent.es.0131
+  - lex.es.japones
+  - sent.es.0132
+  - lex.es.brasileno
+  - sent.es.0133
+  - lex.es.extranjero
+  - sent.es.0134
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.espanol
+    choices:
+    - zero
+    - Spanish
+    - temperature
+    answer: Spanish
+  - type: word_bank
+    sentence: sent.es.0123
+  - type: fill_blank
+    sentence: sent.es.0123
+    answer: español
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.mexicano
+    choices:
+    - chair
+    - yellow
+    - Mexican
+    answer: Mexican
+  - type: word_bank
+    sentence: sent.es.0124
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.argentino
+    choices:
+    - cold
+    - short
+    - Argentine
+    answer: Argentine
+  - type: word_bank
+    sentence: sent.es.0125
+  - type: fill_blank
+    sentence: sent.es.0125
+    answer: argentino
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.colombiano
+    choices:
+    - Colombian
+    - You're welcome
+    - fat
+    answer: Colombian
+  - type: word_bank
+    sentence: sent.es.0126
+  - type: fill_blank
+    sentence: sent.es.0126
+    answer: colombiano
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.chileno
+    choices:
+    - Chilean
+    - school
+    - to be
+    answer: Chilean
+  - type: word_bank
+    sentence: sent.es.0127
+  - type: fill_blank
+    sentence: sent.es.0127
+    answer: chileno
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.frances
+    choices:
+    - work
+    - French
+    - October
+    answer: French
+  - type: word_bank
+    sentence: sent.es.0128
+  - type: fill_blank
+    sentence: sent.es.0128
+    answer: francés
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ingles
+    choices:
+    - English
+    - The letter J
+    - handsome
+    answer: English
+  - type: word_bank
+    sentence: sent.es.0129
+  - type: fill_blank
+    sentence: sent.es.0129
+    answer: inglés
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.italiano
+    choices:
+    - to work
+    - house
+    - Italian
+    answer: Italian
+  - type: word_bank
+    sentence: sent.es.0130
+  - type: fill_blank
+    sentence: sent.es.0130
+    answer: italiano
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.aleman
+    choices:
+    - date
+    - German
+    - journalist
+    answer: German
+  - type: word_bank
+    sentence: sent.es.0131
+  - type: fill_blank
+    sentence: sent.es.0131
+    answer: alemán
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.japones
+    choices:
+    - Japanese
+    - Sunday
+    - to turn
+    answer: Japanese
+  - type: word_bank
+    sentence: sent.es.0132
+  - type: fill_blank
+    sentence: sent.es.0132
+    answer: japonés
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.brasileno
+    choices:
+    - exercise
+    - Brazilian
+    - two
+    answer: Brazilian
+  - type: word_bank
+    sentence: sent.es.0133
+  - type: fill_blank
+    sentence: sent.es.0133
+    answer: brasileño
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.extranjero
+    choices:
+    - foreigner
+    - to have
+    - English
+    answer: foreigner
+  - type: word_bank
+    sentence: sent.es.0134
+  - type: fill_blank
+    sentence: sent.es.0134
+    answer: extranjero
+  - type: match_pairs
+    lexemes:
+    - lex.es.espanol
+    - lex.es.mexicano
+    - lex.es.argentino
+    - lex.es.colombiano
+    - lex.es.chileno
+  - type: match_pairs
+    lexemes:
+    - lex.es.frances
+    - lex.es.ingles
+    - lex.es.italiano
+    - lex.es.aleman
+    - lex.es.japones
+  - type: match_pairs
+    lexemes:
+    - lex.es.brasileno
+    - lex.es.extranjero
+- id: es-a1/a1/u2/l2
+  title: Professions
+  introduces:
+  - lex.es.profesor
+  - sent.es.0135
+  - lex.es.medico
+  - sent.es.0136
+  - lex.es.ingeniero
+  - sent.es.0137
+  - lex.es.abogado
+  - sent.es.0138
+  - lex.es.enfermero
+  - sent.es.0139
+  - lex.es.cocinero
+  - sent.es.0140
+  - lex.es.estudiante
+  - lex.es.periodista
+  - sent.es.0141
+  - lex.es.dependiente
+  - sent.es.0142
+  - lex.es.arquitecto
+  - sent.es.0143
+  - lex.es.policia
+  - sent.es.0144
+  - lex.es.trabajar
+  - sent.es.0145
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.profesor
+    choices:
+    - shopkeeper
+    - Argentine
+    - teacher
+    answer: teacher
+  - type: word_bank
+    sentence: sent.es.0135
+  - type: fill_blank
+    sentence: sent.es.0135
+    answer: profesor
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.medico
+    choices:
+    - doctor
+    - shirt
+    - You're welcome
+    answer: doctor
+  - type: word_bank
+    sentence: sent.es.0136
+  - type: fill_blank
+    sentence: sent.es.0136
+    answer: médico
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ingeniero
+    choices:
+    - half past
+    - engineer
+    - Friday
+    answer: engineer
+  - type: word_bank
+    sentence: sent.es.0137
+  - type: fill_blank
+    sentence: sent.es.0137
+    answer: ingeniero
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.abogado
+    choices:
+    - lawyer
+    - elderly
+    - station
+    answer: lawyer
+  - type: word_bank
+    sentence: sent.es.0138
+  - type: fill_blank
+    sentence: sent.es.0138
+    answer: abogado
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.enfermero
+    choices:
+    - zero
+    - German
+    - nurse
+    answer: nurse
+  - type: word_bank
+    sentence: sent.es.0139
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cocinero
+    choices:
+    - library
+    - cook
+    - The letter Q
+    answer: cook
+  - type: word_bank
+    sentence: sent.es.0140
+  - type: fill_blank
+    sentence: sent.es.0140
+    answer: cocinero
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.estudiante
+    choices:
+    - thin
+    - student
+    - young
+    answer: student
+  - type: word_bank
+    sentence: sent.es.0104
+  - type: fill_blank
+    sentence: sent.es.0104
+    answer: estudiante
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.periodista
+    choices:
+    - family
+    - journalist
+    - night
+    answer: journalist
+  - type: word_bank
+    sentence: sent.es.0141
+  - type: fill_blank
+    sentence: sent.es.0141
+    answer: periodista
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.dependiente
+    choices:
+    - shopkeeper
+    - Good afternoon
+    - husband
+    answer: shopkeeper
+  - type: word_bank
+    sentence: sent.es.0142
+  - type: fill_blank
+    sentence: sent.es.0142
+    answer: dependiente
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.arquitecto
+    choices:
+    - tall
+    - architect
+    - read
+    answer: architect
+  - type: word_bank
+    sentence: sent.es.0143
+  - type: fill_blank
+    sentence: sent.es.0143
+    answer: arquitecto
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.policia
+    choices:
+    - Thursday
+    - police officer
+    - here
+    answer: police officer
+  - type: word_bank
+    sentence: sent.es.0144
+  - type: fill_blank
+    sentence: sent.es.0144
+    answer: policía
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.trabajar
+    choices:
+    - sun
+    - eyes
+    - to work
+    answer: to work
+  - type: word_bank
+    sentence: sent.es.0145
+  - type: match_pairs
+    lexemes:
+    - lex.es.profesor
+    - lex.es.medico
+    - lex.es.ingeniero
+    - lex.es.abogado
+    - lex.es.enfermero
+  - type: match_pairs
+    lexemes:
+    - lex.es.cocinero
+    - lex.es.estudiante
+    - lex.es.periodista
+    - lex.es.dependiente
+    - lex.es.arquitecto
+  - type: match_pairs
+    lexemes:
+    - lex.es.policia
+    - lex.es.trabajar
+- id: es-a1/a1/u2/l3
+  title: Basic Requests and Courtesy, part 1
+  introduces:
+  - sent.es.0146
+  - sent.es.0147
+  - sent.es.0148
+  - sent.es.0149
+  - sent.es.0150
+  - sent.es.0151
+  - sent.es.0152
+  - sent.es.0153
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0146
+    choices:
+    - See you later.
+    - Can you help me, please?
+    - Take care.
+    answer: Can you help me, please?
+  - type: translate
+    sentence: sent.es.0146
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0146
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0147
+    choices:
+    - Can you repeat, please?
+    - I'll take it.
+    - Can you speak more slowly?
+    answer: Can you repeat, please?
+  - type: translate
+    sentence: sent.es.0147
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0147
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0148
+    choices:
+    - Take the first right.
+    - I'm just looking, thanks.
+    - I don't understand.
+    answer: I don't understand.
+  - type: translate
+    sentence: sent.es.0148
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0148
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0149
+    choices:
+    - Can you speak more slowly?
+    - Bye!
+    - It is a quarter to [time].
+    answer: Can you speak more slowly?
+  - type: translate
+    sentence: sent.es.0149
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0149
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0150
+    choices:
+    - Take the first right.
+    - It is a quarter to [time].
+    - How do you say [word] in Spanish?
+    answer: How do you say [word] in Spanish?
+  - type: translate
+    sentence: sent.es.0150
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0150
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0151
+    choices:
+    - Pleased to meet you.
+    - It is [time].
+    - What does [word] mean?
+    answer: What does [word] mean?
+  - type: translate
+    sentence: sent.es.0151
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0151
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0152
+    choices:
+    - I'll take it.
+    - How much does it cost?
+    - Sorry, I don't know.
+    answer: Sorry, I don't know.
+  - type: translate
+    sentence: sent.es.0152
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0152
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0153
+    choices:
+    - What time is it?
+    - Sorry / Excuse me.
+    - I would like [product], please.
+    answer: Sorry / Excuse me.
+  - type: translate
+    sentence: sent.es.0153
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0153
+- id: es-a1/a1/u2/l4
+  title: Basic Requests and Courtesy, part 2
+  introduces:
+  - sent.es.0154
+  - sent.es.0155
+  - sent.es.0156
+  - sent.es.0157
+  - sent.es.0158
+  - sent.es.0159
+  - sent.es.0160
+  - sent.es.0161
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0154
+    choices:
+    - I'm sorry.
+    - Thank you in advance.
+    - Excuse me, where is [place]?
+    answer: I'm sorry.
+  - type: translate
+    sentence: sent.es.0154
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0154
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0155
+    choices:
+    - Is it far from here?
+    - Turn right.
+    - No problem.
+    answer: No problem.
+  - type: translate
+    sentence: sent.es.0155
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0155
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0156
+    choices:
+    - Thank you very much.
+    - Can I have a receipt?
+    - Excuse me, where is [place]?
+    answer: Thank you very much.
+  - type: translate
+    sentence: sent.es.0156
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0156
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0157
+    choices:
+    - It is in front of [place].
+    - How are you?
+    - You're welcome.
+    answer: You're welcome.
+  - type: translate
+    sentence: sent.es.0157
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0157
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0158
+    choices:
+    - Don't mention it.
+    - Cross the street.
+    - Very well, and you?
+    answer: Don't mention it.
+  - type: translate
+    sentence: sent.es.0158
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0158
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0159
+    choices:
+    - Have a good day.
+    - Excuse me.
+    - Please.
+    answer: Please.
+  - type: translate
+    sentence: sent.es.0159
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0159
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0160
+    choices:
+    - It is in front of [place].
+    - Thank you in advance.
+    - Do you have more models?
+    answer: Thank you in advance.
+  - type: translate
+    sentence: sent.es.0160
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0160
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0161
+    choices:
+    - Excuse me.
+    - See you!
+    - It is [time].
+    answer: Excuse me.
+  - type: translate
+    sentence: sent.es.0161
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0161
+- id: es-a1/a1/u2/l5
+  title: 'Grammar: Ser + nationality and origin'
+  introduces:
+  - sent.es.0162
+  - sent.es.0163
+  - sent.es.0164
+  exercises:
+  - type: translate
+    sentence: sent.es.0162
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0162
+    answer: Perú
+  - type: translate
+    sentence: sent.es.0163
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0163
+    answer: inglesa
+  - type: translate
+    sentence: sent.es.0164
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0164
+    answer: Nosotros
+  - type: translate
+    sentence: sent.es.0102
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0102
+    answer: dónde
+- id: es-a1/a1/u2/l6
+  title: 'Grammar: Noun gender'
+  introduces:
+  - sent.es.0165
+  - sent.es.0166
+  - sent.es.0167
+  - sent.es.0168
+  exercises:
+  - type: translate
+    sentence: sent.es.0165
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0165
+    answer: coche
+  - type: translate
+    sentence: sent.es.0166
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0166
+    answer: canción
+  - type: translate
+    sentence: sent.es.0167
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0167
+    answer: problema
+  - type: translate
+    sentence: sent.es.0168
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0168
+    answer: izquierda
+- id: es-a1/a1/u2/l7
+  title: 'Grammar: Indefinite Articles'
+  introduces:
+  - sent.es.0169
+  - sent.es.0170
+  - sent.es.0171
+  - sent.es.0172
+  exercises:
+  - type: translate
+    sentence: sent.es.0169
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0169
+    answer: bolígrafo
+  - type: translate
+    sentence: sent.es.0170
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0170
+    answer: farmacia
+  - type: translate
+    sentence: sent.es.0171
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0171
+    answer: buenas
+  - type: translate
+    sentence: sent.es.0172
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0172
+    answer: arquitecta

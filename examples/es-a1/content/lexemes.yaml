@@ -1,0 +1,1733 @@
+lexemes:
+- id: lex.es.a
+  text: A
+  translations:
+  - The letter A
+  pos: noun
+  notes: 'IPA: /a/'
+- id: lex.es.b
+  text: B
+  translations:
+  - The letter B
+  pos: noun
+  notes: 'IPA: /be/'
+- id: lex.es.c
+  text: C
+  translations:
+  - The letter C
+  pos: noun
+  notes: 'IPA: /θe/'
+- id: lex.es.d
+  text: D
+  translations:
+  - The letter D
+  pos: noun
+  notes: 'IPA: /de/'
+- id: lex.es.e
+  text: E
+  translations:
+  - The letter E
+  pos: noun
+  notes: 'IPA: /e/'
+- id: lex.es.f
+  text: F
+  translations:
+  - The letter F
+  pos: noun
+  notes: 'IPA: /ˈefe/'
+- id: lex.es.g
+  text: G
+  translations:
+  - The letter G
+  pos: noun
+  notes: 'IPA: /xe/'
+- id: lex.es.h
+  text: H
+  translations:
+  - The letter H
+  pos: noun
+  notes: 'IPA: /ˈatʃe/'
+- id: lex.es.i
+  text: I
+  translations:
+  - The letter I
+  pos: noun
+  notes: 'IPA: /i/'
+- id: lex.es.j
+  text: J
+  translations:
+  - The letter J
+  pos: noun
+  notes: 'IPA: /ˈxota/'
+- id: lex.es.k
+  text: K
+  translations:
+  - The letter K
+  pos: noun
+  notes: 'IPA: /ka/'
+- id: lex.es.l
+  text: L
+  translations:
+  - The letter L
+  pos: noun
+  notes: 'IPA: /ˈele/'
+- id: lex.es.m
+  text: M
+  translations:
+  - The letter M
+  pos: noun
+  notes: 'IPA: /ˈeme/'
+- id: lex.es.n
+  text: N
+  translations:
+  - The letter N
+  pos: noun
+  notes: 'IPA: /ˈene/'
+- id: lex.es.n-2
+  text: Ñ
+  translations:
+  - The letter Ñ
+  pos: noun
+  notes: 'IPA: /ˈeɲe/'
+- id: lex.es.o
+  text: O
+  translations:
+  - The letter O
+  pos: noun
+  notes: 'IPA: /o/'
+- id: lex.es.p
+  text: P
+  translations:
+  - The letter P
+  pos: noun
+  notes: 'IPA: /pe/'
+- id: lex.es.q
+  text: Q
+  translations:
+  - The letter Q
+  pos: noun
+  notes: 'IPA: /ku/'
+- id: lex.es.r
+  text: R
+  translations:
+  - The letter R
+  pos: noun
+  notes: 'IPA: /ˈere/'
+- id: lex.es.s
+  text: S
+  translations:
+  - The letter S
+  pos: noun
+  notes: 'IPA: /ˈese/'
+- id: lex.es.t
+  text: T
+  translations:
+  - The letter T
+  pos: noun
+  notes: 'IPA: /te/'
+- id: lex.es.u
+  text: U
+  translations:
+  - The letter U
+  pos: noun
+  notes: 'IPA: /u/'
+- id: lex.es.v
+  text: V
+  translations:
+  - The letter V
+  pos: noun
+  notes: 'IPA: /ˈuβe/'
+- id: lex.es.w
+  text: W
+  translations:
+  - The letter W
+  pos: noun
+  notes: 'IPA: /ˈuβe ˈðoβle/'
+- id: lex.es.x
+  text: X
+  translations:
+  - The letter X
+  pos: noun
+  notes: 'IPA: /ˈekis/'
+- id: lex.es.y
+  text: Y
+  translations:
+  - The letter Y
+  pos: noun
+  notes: 'IPA: /ʝe/'
+- id: lex.es.z
+  text: Z
+  translations:
+  - The letter Z
+  pos: noun
+  notes: 'IPA: /ˈθeta/'
+- id: lex.es.hola
+  text: hola
+  translations:
+  - Hello
+  - Hi
+  pos: phrase
+  notes: 'IPA: /ˈola/'
+- id: lex.es.adios
+  text: adiós
+  translations:
+  - Goodbye
+  pos: phrase
+  notes: 'IPA: /aˈðjos/'
+- id: lex.es.buenos-dias
+  text: buenos días
+  translations:
+  - Good morning
+  pos: phrase
+  notes: 'IPA: /ˈbwenos ˈdias/'
+- id: lex.es.buenas-tardes
+  text: buenas tardes
+  translations:
+  - Good afternoon
+  pos: phrase
+  notes: 'IPA: /ˈbwenas ˈtaɾdes/'
+- id: lex.es.buenas-noches
+  text: buenas noches
+  translations:
+  - Good night
+  pos: phrase
+  notes: 'IPA: /ˈbwenas ˈnotʃes/'
+- id: lex.es.hasta-luego
+  text: hasta luego
+  translations:
+  - See you later
+  pos: phrase
+  notes: 'IPA: /ˈasta ˈlweɣo/'
+- id: lex.es.hasta-manana
+  text: hasta mañana
+  translations:
+  - See you tomorrow
+  pos: phrase
+  notes: 'IPA: /ˈasta maˈɲana/'
+- id: lex.es.por-favor
+  text: por favor
+  translations:
+  - Please
+  pos: phrase
+  notes: 'IPA: /poɾ faˈβoɾ/'
+- id: lex.es.gracias
+  text: gracias
+  translations:
+  - Thank you
+  pos: phrase
+  notes: 'IPA: /ˈɡɾaθjas/'
+- id: lex.es.de-nada
+  text: de nada
+  translations:
+  - You're welcome
+  pos: phrase
+  notes: 'IPA: /de ˈnaða/'
+- id: lex.es.perdon
+  text: perdón
+  translations:
+  - Sorry
+  pos: phrase
+  notes: 'IPA: /peɾˈðon/'
+- id: lex.es.lo-siento
+  text: lo siento
+  translations:
+  - I'm sorry
+  pos: phrase
+  notes: 'IPA: /lo ˈsjento/'
+- id: lex.es.cero
+  text: cero
+  translations:
+  - zero
+  pos: numeral
+  notes: 'IPA: /ˈθeɾo/'
+- id: lex.es.uno
+  text: uno
+  translations:
+  - one
+  pos: numeral
+  notes: 'IPA: /ˈuno/'
+- id: lex.es.dos
+  text: dos
+  translations:
+  - two
+  pos: numeral
+  notes: 'IPA: /dos/'
+- id: lex.es.tres
+  text: tres
+  translations:
+  - three
+  pos: numeral
+  notes: 'IPA: /tɾes/'
+- id: lex.es.cuatro
+  text: cuatro
+  translations:
+  - four
+  pos: numeral
+  notes: 'IPA: /ˈkwatɾo/'
+- id: lex.es.cinco
+  text: cinco
+  translations:
+  - five
+  pos: numeral
+  notes: 'IPA: /ˈθinko/'
+- id: lex.es.seis
+  text: seis
+  translations:
+  - six
+  pos: numeral
+  notes: 'IPA: /sejs/'
+- id: lex.es.siete
+  text: siete
+  translations:
+  - seven
+  pos: numeral
+  notes: 'IPA: /ˈsjete/'
+- id: lex.es.ocho
+  text: ocho
+  translations:
+  - eight
+  pos: numeral
+  notes: 'IPA: /ˈotʃo/'
+- id: lex.es.nueve
+  text: nueve
+  translations:
+  - nine
+  pos: numeral
+  notes: 'IPA: /ˈnweβe/'
+- id: lex.es.diez
+  text: diez
+  translations:
+  - ten
+  pos: numeral
+  notes: 'IPA: /djeθ/'
+- id: lex.es.once
+  text: once
+  translations:
+  - eleven
+  pos: numeral
+  notes: 'IPA: /ˈonθe/'
+- id: lex.es.doce
+  text: doce
+  translations:
+  - twelve
+  pos: numeral
+  notes: 'IPA: /ˈdoθe/'
+- id: lex.es.trece
+  text: trece
+  translations:
+  - thirteen
+  pos: numeral
+  notes: 'IPA: /ˈtɾeθe/'
+- id: lex.es.catorce
+  text: catorce
+  translations:
+  - fourteen
+  pos: numeral
+  notes: 'IPA: /kaˈtoɾθe/'
+- id: lex.es.quince
+  text: quince
+  translations:
+  - fifteen
+  pos: numeral
+  notes: 'IPA: /ˈkinθe/'
+- id: lex.es.dieciseis
+  text: dieciséis
+  translations:
+  - sixteen
+  pos: numeral
+  notes: 'IPA: /djeθiˈsejs/'
+- id: lex.es.diecisiete
+  text: diecisiete
+  translations:
+  - seventeen
+  pos: numeral
+  notes: 'IPA: /djeθiˈsjete/'
+- id: lex.es.dieciocho
+  text: dieciocho
+  translations:
+  - eighteen
+  pos: numeral
+  notes: 'IPA: /djeˈθjotʃo/'
+- id: lex.es.diecinueve
+  text: diecinueve
+  translations:
+  - nineteen
+  pos: numeral
+  notes: 'IPA: /djeθiˈnweβe/'
+- id: lex.es.veinte
+  text: veinte
+  translations:
+  - twenty
+  pos: numeral
+  notes: 'IPA: /ˈbeinte/'
+- id: lex.es.nombre
+  text: nombre
+  translations:
+  - name
+  pos: noun
+  notes: 'IPA: /ˈnombɾe/'
+- id: lex.es.apellido
+  text: apellido
+  translations:
+  - surname
+  pos: noun
+  notes: 'IPA: /apeˈʝiðo/'
+- id: lex.es.edad
+  text: edad
+  translations:
+  - age
+  pos: noun
+  notes: 'IPA: /eˈðad/'
+- id: lex.es.nacionalidad
+  text: nacionalidad
+  translations:
+  - nationality
+  pos: noun
+  notes: 'IPA: /naθjonaliˈðad/'
+- id: lex.es.llamarse
+  text: llamarse
+  translations:
+  - to be called
+  pos: verb
+  notes: 'IPA: /ʝaˈmaɾse/'
+- id: lex.es.ser
+  text: ser
+  translations:
+  - to be
+  pos: verb
+  notes: 'IPA: /ˈseɾ/'
+- id: lex.es.tener
+  text: tener
+  translations:
+  - to have
+  pos: verb
+  notes: 'IPA: /teˈneɾ/'
+- id: lex.es.vivir
+  text: vivir
+  translations:
+  - to live
+  pos: verb
+  notes: 'IPA: /biˈβiɾ/'
+- id: lex.es.presentar
+  text: presentar
+  translations:
+  - to introduce
+  pos: verb
+  notes: 'IPA: /pɾesenˈtaɾ/'
+- id: lex.es.encantado
+  text: encantado
+  translations:
+  - delighted
+  pos: adjective
+  notes: 'IPA: /eŋkanˈtaðo/'
+- id: lex.es.mucho-gusto
+  text: mucho gusto
+  translations:
+  - nice to meet you
+  pos: phrase
+  notes: 'IPA: /ˈmutʃo ˈɡusto/'
+- id: lex.es.como-te-llamas
+  text: ¿cómo te llamas?
+  translations:
+  - What is your name?
+  pos: phrase
+  notes: 'IPA: /ˈkomo te ˈʝamas/'
+- id: lex.es.espanol
+  text: español
+  translations:
+  - Spanish
+  pos: adjective
+  notes: 'IPA: /espaˈɲol/'
+- id: lex.es.mexicano
+  text: mexicano
+  translations:
+  - Mexican
+  pos: adjective
+  notes: 'IPA: /mexiˈkano/'
+- id: lex.es.argentino
+  text: argentino
+  translations:
+  - Argentine
+  pos: adjective
+  notes: 'IPA: /aɾxenˈtino/'
+- id: lex.es.colombiano
+  text: colombiano
+  translations:
+  - Colombian
+  pos: adjective
+  notes: 'IPA: /kolomˈbjano/'
+- id: lex.es.chileno
+  text: chileno
+  translations:
+  - Chilean
+  pos: adjective
+  notes: 'IPA: /tʃiˈleno/'
+- id: lex.es.frances
+  text: francés
+  translations:
+  - French
+  pos: adjective
+  notes: 'IPA: /fɾanˈθes/'
+- id: lex.es.ingles
+  text: inglés
+  translations:
+  - English
+  pos: adjective
+  notes: 'IPA: /iŋˈɡles/'
+- id: lex.es.italiano
+  text: italiano
+  translations:
+  - Italian
+  pos: adjective
+  notes: 'IPA: /itaˈljano/'
+- id: lex.es.aleman
+  text: alemán
+  translations:
+  - German
+  pos: adjective
+  notes: 'IPA: /aleˈman/'
+- id: lex.es.japones
+  text: japonés
+  translations:
+  - Japanese
+  pos: adjective
+  notes: 'IPA: /xapoˈnes/'
+- id: lex.es.brasileno
+  text: brasileño
+  translations:
+  - Brazilian
+  pos: adjective
+  notes: 'IPA: /bɾasiˈleɲo/'
+- id: lex.es.extranjero
+  text: extranjero
+  translations:
+  - foreigner
+  pos: noun
+  notes: 'IPA: /ekstɾaŋˈxeɾo/'
+- id: lex.es.profesor
+  text: profesor
+  translations:
+  - teacher
+  pos: noun
+  notes: 'IPA: /pɾofeˈsoɾ/'
+- id: lex.es.medico
+  text: médico
+  translations:
+  - doctor
+  pos: noun
+  notes: 'IPA: /ˈmeðiko/'
+- id: lex.es.ingeniero
+  text: ingeniero
+  translations:
+  - engineer
+  pos: noun
+  notes: 'IPA: /iŋxeˈnjeɾo/'
+- id: lex.es.abogado
+  text: abogado
+  translations:
+  - lawyer
+  pos: noun
+  notes: 'IPA: /aβoˈɣaðo/'
+- id: lex.es.enfermero
+  text: enfermero
+  translations:
+  - nurse
+  pos: noun
+  notes: 'IPA: /eɱfeɾˈmeɾo/'
+- id: lex.es.cocinero
+  text: cocinero
+  translations:
+  - cook
+  pos: noun
+  notes: 'IPA: /koθiˈneɾo/'
+- id: lex.es.estudiante
+  text: estudiante
+  translations:
+  - student
+  pos: noun
+  notes: 'IPA: /estuˈðjante/'
+- id: lex.es.periodista
+  text: periodista
+  translations:
+  - journalist
+  pos: noun
+  notes: 'IPA: /peɾjoˈðista/'
+- id: lex.es.dependiente
+  text: dependiente
+  translations:
+  - shopkeeper
+  pos: noun
+  notes: 'IPA: /depenˈdjente/'
+- id: lex.es.arquitecto
+  text: arquitecto
+  translations:
+  - architect
+  pos: noun
+  notes: 'IPA: /aɾkiˈtekto/'
+- id: lex.es.policia
+  text: policía
+  translations:
+  - police officer
+  pos: noun
+  notes: 'IPA: /poliˈθia/'
+- id: lex.es.trabajar
+  text: trabajar
+  translations:
+  - to work
+  - work
+  - do a job
+  pos: verb
+  notes: 'IPA: /tɾaβaˈxaɾ/'
+- id: lex.es.madre
+  text: madre
+  translations:
+  - mother
+  pos: noun
+  notes: 'IPA: /ˈmaðɾe/'
+- id: lex.es.padre
+  text: padre
+  translations:
+  - father
+  pos: noun
+  notes: 'IPA: /ˈpaðɾe/'
+- id: lex.es.hermano
+  text: hermano
+  translations:
+  - brother
+  pos: noun
+  notes: 'IPA: /eɾˈmano/'
+- id: lex.es.hermana
+  text: hermana
+  translations:
+  - sister
+  pos: noun
+  notes: 'IPA: /eɾˈmana/'
+- id: lex.es.hijo
+  text: hijo
+  translations:
+  - son
+  pos: noun
+  notes: 'IPA: /ˈixo/'
+- id: lex.es.hija
+  text: hija
+  translations:
+  - daughter
+  pos: noun
+  notes: 'IPA: /ˈixa/'
+- id: lex.es.abuelo
+  text: abuelo
+  translations:
+  - grandfather
+  pos: noun
+  notes: 'IPA: /aˈβwelo/'
+- id: lex.es.abuela
+  text: abuela
+  translations:
+  - grandmother
+  pos: noun
+  notes: 'IPA: /aˈβwela/'
+- id: lex.es.tio
+  text: tío
+  translations:
+  - uncle
+  pos: noun
+  notes: 'IPA: /ˈtio/'
+- id: lex.es.primo
+  text: primo
+  translations:
+  - cousin
+  pos: noun
+  notes: 'IPA: /ˈpɾimo/'
+- id: lex.es.esposo
+  text: esposo
+  translations:
+  - husband
+  pos: noun
+  notes: 'IPA: /esˈposo/'
+- id: lex.es.sobrino
+  text: sobrino
+  translations:
+  - nephew
+  pos: noun
+  notes: 'IPA: /soˈβɾino/'
+- id: lex.es.alto
+  text: alto
+  translations:
+  - tall
+  pos: adjective
+  notes: 'IPA: /ˈalto/'
+- id: lex.es.bajo
+  text: bajo
+  translations:
+  - short
+  pos: adjective
+  notes: 'IPA: /ˈbaxo/'
+- id: lex.es.gordo
+  text: gordo
+  translations:
+  - fat
+  pos: adjective
+  notes: 'IPA: /ˈɡoɾðo/'
+- id: lex.es.delgado
+  text: delgado
+  translations:
+  - thin
+  pos: adjective
+  notes: 'IPA: /delˈɣaðo/'
+- id: lex.es.joven
+  text: joven
+  translations:
+  - young
+  pos: adjective
+  notes: 'IPA: /ˈxoβen/'
+- id: lex.es.mayor
+  text: mayor
+  translations:
+  - elderly
+  pos: adjective
+  notes: 'IPA: /maˈʝoɾ/'
+- id: lex.es.guapo
+  text: guapo
+  translations:
+  - handsome
+  pos: adjective
+  notes: 'IPA: /ˈɡwapo/'
+- id: lex.es.feo
+  text: feo
+  translations:
+  - ugly
+  pos: adjective
+  notes: 'IPA: /ˈfeo/'
+- id: lex.es.rubio
+  text: rubio
+  translations:
+  - blonde
+  pos: adjective
+  notes: 'IPA: /ˈruβjo/'
+- id: lex.es.moreno
+  text: moreno
+  translations:
+  - dark-haired
+  pos: adjective
+  notes: 'IPA: /moˈɾeno/'
+- id: lex.es.pelo
+  text: pelo
+  translations:
+  - hair
+  pos: noun
+  notes: 'IPA: /ˈpelo/'
+- id: lex.es.ojos
+  text: ojos
+  translations:
+  - eyes
+  pos: noun
+  notes: 'IPA: /ˈoxos/'
+- id: lex.es.despertarse
+  text: despertarse
+  translations:
+  - wake up
+  pos: verb
+  notes: 'IPA: /despeɾˈtaɾse/'
+- id: lex.es.levantarse
+  text: levantarse
+  translations:
+  - get up
+  pos: verb
+  notes: 'IPA: /leβanˈtaɾse/'
+- id: lex.es.ducharse
+  text: ducharse
+  translations:
+  - take a shower
+  pos: verb
+  notes: 'IPA: /duˈtʃaɾse/'
+- id: lex.es.desayunar
+  text: desayunar
+  translations:
+  - have breakfast
+  - eat breakfast
+  pos: verb
+  notes: 'IPA: /desaʝuˈnaɾ/'
+- id: lex.es.vestirse
+  text: vestirse
+  translations:
+  - get dressed
+  pos: verb
+  notes: 'IPA: /besˈtiɾse/'
+- id: lex.es.almorzar
+  text: almorzar
+  translations:
+  - have lunch
+  - eat lunch
+  pos: verb
+  notes: 'IPA: /almoɾˈθaɾ/'
+- id: lex.es.volver
+  text: volver
+  translations:
+  - return
+  - go back
+  pos: verb
+  notes: 'IPA: /bolˈβeɾ/'
+- id: lex.es.cenar
+  text: cenar
+  translations:
+  - have dinner
+  - eat dinner
+  pos: verb
+  notes: 'IPA: /θeˈnaɾ/'
+- id: lex.es.acostarse
+  text: acostarse
+  translations:
+  - go to bed
+  pos: verb
+  notes: 'IPA: /akosˈtaɾse/'
+- id: lex.es.leer
+  text: leer
+  translations:
+  - read
+  pos: verb
+  notes: 'IPA: /leˈeɾ/'
+- id: lex.es.descansar
+  text: descansar
+  translations:
+  - rest
+  - relax
+  pos: verb
+  notes: 'IPA: /deskanˈsaɾ/'
+- id: lex.es.hora
+  text: hora
+  translations:
+  - hour
+  pos: noun
+  notes: 'IPA: /ˈoɾa/'
+- id: lex.es.minuto
+  text: minuto
+  translations:
+  - minute
+  pos: noun
+  notes: 'IPA: /miˈnuto/'
+- id: lex.es.segundo
+  text: segundo
+  translations:
+  - second
+  pos: noun
+  notes: 'IPA: /seˈɣundo/'
+- id: lex.es.reloj
+  text: reloj
+  translations:
+  - clock
+  pos: noun
+  notes: 'IPA: /reˈlox/'
+- id: lex.es.manana
+  text: mañana
+  translations:
+  - morning
+  pos: noun
+  notes: 'IPA: /maˈɲana/'
+- id: lex.es.tarde
+  text: tarde
+  translations:
+  - afternoon
+  pos: noun
+  notes: 'IPA: /ˈtaɾðe/'
+- id: lex.es.noche
+  text: noche
+  translations:
+  - night
+  pos: noun
+  notes: 'IPA: /ˈnotʃe/'
+- id: lex.es.mediodia
+  text: mediodía
+  translations:
+  - noon
+  pos: noun
+  notes: 'IPA: /meðjoˈðia/'
+- id: lex.es.medianoche
+  text: medianoche
+  translations:
+  - midnight
+  pos: noun
+  notes: 'IPA: /meðjaˈnotʃe/'
+- id: lex.es.en-punto
+  text: en punto
+  translations:
+  - on the dot
+  - sharp
+  pos: phrase
+  notes: 'IPA: /en ˈpunto/'
+- id: lex.es.y-media
+  text: y media
+  translations:
+  - half past
+  pos: phrase
+  notes: 'IPA: /i ˈmeðja/'
+- id: lex.es.y-cuarto
+  text: y cuarto
+  translations:
+  - quarter past
+  pos: phrase
+  notes: 'IPA: /i ˈkwaɾto/'
+- id: lex.es.agua
+  text: agua
+  translations:
+  - water
+  pos: noun
+  notes: 'IPA: /ˈaɣwa/'
+- id: lex.es.pan
+  text: pan
+  translations:
+  - bread
+  pos: noun
+  notes: 'IPA: /ˈpan/'
+- id: lex.es.leche
+  text: leche
+  translations:
+  - milk
+  pos: noun
+  notes: 'IPA: /ˈletʃe/'
+- id: lex.es.queso
+  text: queso
+  translations:
+  - cheese
+  pos: noun
+  notes: 'IPA: /ˈkeso/'
+- id: lex.es.carne
+  text: carne
+  translations:
+  - meat
+  pos: noun
+  notes: 'IPA: /ˈkaɾne/'
+- id: lex.es.pescado
+  text: pescado
+  translations:
+  - fish
+  pos: noun
+  notes: 'IPA: /pesˈkaðo/'
+- id: lex.es.fruta
+  text: fruta
+  translations:
+  - fruit
+  pos: noun
+  notes: 'IPA: /ˈfɾuta/'
+- id: lex.es.verdura
+  text: verdura
+  translations:
+  - vegetable
+  pos: noun
+  notes: 'IPA: /beɾˈðuɾa/'
+- id: lex.es.arroz
+  text: arroz
+  translations:
+  - rice
+  pos: noun
+  notes: 'IPA: /aˈroθ/'
+- id: lex.es.vino
+  text: vino
+  translations:
+  - wine
+  pos: noun
+  notes: 'IPA: /ˈbino/'
+- id: lex.es.cerveza
+  text: cerveza
+  translations:
+  - beer
+  pos: noun
+  notes: 'IPA: /θeɾˈβeθa/'
+- id: lex.es.huevo
+  text: huevo
+  translations:
+  - egg
+  pos: noun
+  notes: 'IPA: /ˈweβo/'
+- id: lex.es.cine
+  text: cine
+  translations:
+  - cinema
+  - movie theater
+  pos: noun
+  notes: 'IPA: /ˈθine/'
+- id: lex.es.teatro
+  text: teatro
+  translations:
+  - theater
+  - theatre
+  pos: noun
+  notes: 'IPA: /teˈatɾo/'
+- id: lex.es.parque
+  text: parque
+  translations:
+  - park
+  pos: noun
+  notes: 'IPA: /ˈpaɾke/'
+- id: lex.es.playa
+  text: playa
+  translations:
+  - beach
+  pos: noun
+  notes: 'IPA: /ˈplaʝa/'
+- id: lex.es.deporte
+  text: deporte
+  translations:
+  - sport
+  - exercise
+  pos: noun
+  notes: 'IPA: /deˈpoɾte/'
+- id: lex.es.musica
+  text: música
+  translations:
+  - music
+  pos: noun
+  notes: 'IPA: /ˈmusika/'
+- id: lex.es.bailar
+  text: bailar
+  translations:
+  - dance
+  pos: verb
+  notes: 'IPA: /baiˈlaɾ/'
+- id: lex.es.correr
+  text: correr
+  translations:
+  - run
+  pos: verb
+  notes: 'IPA: /koˈreɾ/'
+- id: lex.es.nadar
+  text: nadar
+  translations:
+  - swim
+  pos: verb
+  notes: 'IPA: /naˈðaɾ/'
+- id: lex.es.viajar
+  text: viajar
+  translations:
+  - travel
+  pos: verb
+  notes: 'IPA: /bjaˈxaɾ/'
+- id: lex.es.supermercado
+  text: supermercado
+  translations:
+  - supermarket
+  pos: noun
+  notes: 'IPA: /supeɾmeɾˈkaðo/'
+- id: lex.es.farmacia
+  text: farmacia
+  translations:
+  - pharmacy
+  pos: noun
+  notes: 'IPA: /faɾˈmaθja/'
+- id: lex.es.hospital
+  text: hospital
+  translations:
+  - hospital
+  pos: noun
+  notes: 'IPA: /ospiˈtal/'
+- id: lex.es.banco
+  text: banco
+  translations:
+  - bank
+  pos: noun
+  notes: 'IPA: /ˈbanko/'
+- id: lex.es.estacion
+  text: estación
+  translations:
+  - station
+  pos: noun
+  notes: 'IPA: /estaˈθjon/'
+- id: lex.es.aeropuerto
+  text: aeropuerto
+  translations:
+  - airport
+  pos: noun
+  notes: 'IPA: /aeɾoˈpweɾto/'
+- id: lex.es.museo
+  text: museo
+  translations:
+  - museum
+  pos: noun
+  notes: 'IPA: /muˈseo/'
+- id: lex.es.restaurante
+  text: restaurante
+  translations:
+  - restaurant
+  pos: noun
+  notes: 'IPA: /restauˈɾante/'
+- id: lex.es.biblioteca
+  text: biblioteca
+  translations:
+  - library
+  pos: noun
+  notes: 'IPA: /biβljoˈteka/'
+- id: lex.es.iglesia
+  text: iglesia
+  translations:
+  - church
+  pos: noun
+  notes: 'IPA: /iˈɣlesja/'
+- id: lex.es.plaza
+  text: plaza
+  translations:
+  - square
+  pos: noun
+  notes: 'IPA: /ˈplaθa/'
+- id: lex.es.calle
+  text: calle
+  translations:
+  - street
+  pos: noun
+  notes: 'IPA: /ˈkaʝe/'
+- id: lex.es.derecha
+  text: derecha
+  translations:
+  - right
+  - the side opposite the left
+  pos: noun
+  notes: 'IPA: /deˈɾetʃa/'
+- id: lex.es.izquierda
+  text: izquierda
+  translations:
+  - left
+  - the side opposite the right
+  pos: noun
+  notes: 'IPA: /iθˈkjeɾða/'
+- id: lex.es.recto
+  text: recto
+  translations:
+  - straight
+  - in a straight line without veering
+  pos: adverb
+  notes: 'IPA: /ˈrekto/'
+- id: lex.es.cerca
+  text: cerca
+  translations:
+  - near
+  - a short distance away
+  pos: adverb
+  notes: 'IPA: /ˈθeɾka/'
+- id: lex.es.lejos
+  text: lejos
+  translations:
+  - far
+  - at a great distance
+  pos: adverb
+  notes: 'IPA: /ˈlexos/'
+- id: lex.es.aqui
+  text: aquí
+  translations:
+  - here
+  - in this place
+  pos: adverb
+  notes: 'IPA: /aˈki/'
+- id: lex.es.alli
+  text: allí
+  translations:
+  - there
+  - in that place
+  pos: adverb
+  notes: 'IPA: /aˈʝi/'
+- id: lex.es.cruzar
+  text: cruzar
+  translations:
+  - to cross
+  pos: verb
+  notes: 'IPA: /kɾuˈθaɾ/'
+- id: lex.es.doblar
+  text: doblar
+  translations:
+  - to turn
+  pos: verb
+  notes: 'IPA: /doˈβlaɾ/'
+- id: lex.es.seguir
+  text: seguir
+  translations:
+  - to continue
+  pos: verb
+  notes: 'IPA: /seˈɣiɾ/'
+- id: lex.es.esquina
+  text: esquina
+  translations:
+  - corner
+  - an angle of a street
+  pos: noun
+  notes: 'IPA: /esˈkina/'
+- id: lex.es.semaforo
+  text: semáforo
+  translations:
+  - traffic light
+  pos: noun
+  notes: 'IPA: /seˈmafoɾo/'
+- id: lex.es.coche
+  text: coche
+  translations:
+  - car
+  pos: noun
+  notes: 'IPA: /ˈkotʃe/'
+- id: lex.es.autobus
+  text: autobús
+  translations:
+  - bus
+  pos: noun
+  notes: 'IPA: /autoˈβus/'
+- id: lex.es.tren
+  text: tren
+  translations:
+  - train
+  pos: noun
+  notes: 'IPA: /ˈtɾen/'
+- id: lex.es.metro
+  text: metro
+  translations:
+  - subway
+  - underground train
+  pos: noun
+  notes: 'IPA: /ˈmetɾo/'
+- id: lex.es.avion
+  text: avión
+  translations:
+  - airplane
+  pos: noun
+  notes: 'IPA: /aˈβjon/'
+- id: lex.es.bicicleta
+  text: bicicleta
+  translations:
+  - bicycle
+  pos: noun
+  notes: 'IPA: /biθiˈkleta/'
+- id: lex.es.taxi
+  text: taxi
+  translations:
+  - taxi
+  pos: noun
+  notes: 'IPA: /ˈtaksi/'
+- id: lex.es.barco
+  text: barco
+  translations:
+  - boat
+  pos: noun
+  notes: 'IPA: /ˈbaɾko/'
+- id: lex.es.conducir
+  text: conducir
+  translations:
+  - to drive
+  pos: verb
+  notes: 'IPA: /konduˈθiɾ/'
+- id: lex.es.volar
+  text: volar
+  translations:
+  - to fly
+  pos: verb
+  notes: 'IPA: /boˈlaɾ/'
+- id: lex.es.billete
+  text: billete
+  translations:
+  - ticket
+  pos: noun
+  notes: 'IPA: /biˈʝete/'
+- id: lex.es.parada
+  text: parada
+  translations:
+  - stop
+  - a place where transport stops
+  pos: noun
+  notes: 'IPA: /paˈɾaða/'
+- id: lex.es.sol
+  text: sol
+  translations:
+  - sun
+  pos: noun
+  notes: 'IPA: /ˈsol/'
+- id: lex.es.lluvia
+  text: lluvia
+  translations:
+  - rain
+  pos: noun
+  notes: 'IPA: /ˈʝuβja/'
+- id: lex.es.nieve
+  text: nieve
+  translations:
+  - snow
+  pos: noun
+  notes: 'IPA: /ˈnjeβe/'
+- id: lex.es.viento
+  text: viento
+  translations:
+  - wind
+  pos: noun
+  notes: 'IPA: /ˈbjento/'
+- id: lex.es.nube
+  text: nube
+  translations:
+  - cloud
+  pos: noun
+  notes: 'IPA: /ˈnuβe/'
+- id: lex.es.calor
+  text: calor
+  translations:
+  - heat
+  pos: noun
+  notes: 'IPA: /kaˈloɾ/'
+- id: lex.es.frio
+  text: frío
+  translations:
+  - cold
+  pos: noun
+  notes: 'IPA: /ˈfɾio/'
+- id: lex.es.temperatura
+  text: temperatura
+  translations:
+  - temperature
+  pos: noun
+  notes: 'IPA: /tempeɾaˈtuɾa/'
+- id: lex.es.primavera
+  text: primavera
+  translations:
+  - spring
+  pos: noun
+  notes: 'IPA: /pɾimaˈβeɾa/'
+- id: lex.es.verano
+  text: verano
+  translations:
+  - summer
+  pos: noun
+  notes: 'IPA: /beˈɾano/'
+- id: lex.es.otono
+  text: otoño
+  translations:
+  - autumn
+  pos: noun
+  notes: 'IPA: /oˈtoɲo/'
+- id: lex.es.invierno
+  text: invierno
+  translations:
+  - winter
+  pos: noun
+  notes: 'IPA: /imˈbjeɾno/'
+- id: lex.es.rojo
+  text: rojo
+  translations:
+  - red
+  pos: adjective
+- id: lex.es.azul
+  text: azul
+  translations:
+  - blue
+  pos: adjective
+- id: lex.es.verde
+  text: verde
+  translations:
+  - green
+  pos: adjective
+- id: lex.es.amarillo
+  text: amarillo
+  translations:
+  - yellow
+  pos: adjective
+- id: lex.es.negro
+  text: negro
+  translations:
+  - black
+  pos: adjective
+- id: lex.es.blanco
+  text: blanco
+  translations:
+  - white
+  pos: adjective
+- id: lex.es.gris
+  text: gris
+  translations:
+  - gray
+  pos: adjective
+- id: lex.es.marron
+  text: marrón
+  translations:
+  - brown
+  pos: adjective
+- id: lex.es.naranja
+  text: naranja
+  translations:
+  - orange
+  pos: adjective
+- id: lex.es.rosa
+  text: rosa
+  translations:
+  - pink
+  pos: adjective
+- id: lex.es.cabeza
+  text: cabeza
+  translations:
+  - head
+  pos: noun
+- id: lex.es.cara
+  text: cara
+  translations:
+  - face
+  pos: noun
+- id: lex.es.ojo
+  text: ojo
+  translations:
+  - eye
+  pos: noun
+- id: lex.es.oreja
+  text: oreja
+  translations:
+  - ear
+  pos: noun
+- id: lex.es.nariz
+  text: nariz
+  translations:
+  - nose
+  pos: noun
+- id: lex.es.boca
+  text: boca
+  translations:
+  - mouth
+  pos: noun
+- id: lex.es.mano
+  text: mano
+  translations:
+  - hand
+  pos: noun
+- id: lex.es.brazo
+  text: brazo
+  translations:
+  - arm
+  pos: noun
+- id: lex.es.pierna
+  text: pierna
+  translations:
+  - leg
+  pos: noun
+- id: lex.es.pie
+  text: pie
+  translations:
+  - foot
+  pos: noun
+- id: lex.es.camisa
+  text: camisa
+  translations:
+  - shirt
+  pos: noun
+- id: lex.es.camiseta
+  text: camiseta
+  translations:
+  - t-shirt
+  - an informal top
+  pos: noun
+- id: lex.es.pantalones
+  text: pantalones
+  translations:
+  - pants
+  pos: noun
+- id: lex.es.vestido
+  text: vestido
+  translations:
+  - dress
+  pos: noun
+- id: lex.es.falda
+  text: falda
+  translations:
+  - skirt
+  pos: noun
+- id: lex.es.zapatos
+  text: zapatos
+  translations:
+  - shoes
+  pos: noun
+- id: lex.es.abrigo
+  text: abrigo
+  translations:
+  - coat
+  pos: noun
+- id: lex.es.chaqueta
+  text: chaqueta
+  translations:
+  - jacket
+  pos: noun
+- id: lex.es.sombrero
+  text: sombrero
+  translations:
+  - hat
+  pos: noun
+- id: lex.es.calcetines
+  text: calcetines
+  translations:
+  - socks
+  pos: noun
+- id: lex.es.casa
+  text: casa
+  translations:
+  - house
+  pos: noun
+- id: lex.es.piso
+  text: piso
+  translations:
+  - apartment
+  pos: noun
+- id: lex.es.habitacion
+  text: habitación
+  translations:
+  - room
+  pos: noun
+- id: lex.es.cocina
+  text: cocina
+  translations:
+  - kitchen
+  pos: noun
+- id: lex.es.bano
+  text: baño
+  translations:
+  - bathroom
+  pos: noun
+- id: lex.es.salon
+  text: salón
+  translations:
+  - living room
+  pos: noun
+- id: lex.es.dormitorio
+  text: dormitorio
+  translations:
+  - bedroom
+  pos: noun
+- id: lex.es.mesa
+  text: mesa
+  translations:
+  - table
+  pos: noun
+- id: lex.es.silla
+  text: silla
+  translations:
+  - chair
+  pos: noun
+- id: lex.es.cama
+  text: cama
+  translations:
+  - bed
+  pos: noun
+- id: lex.es.lunes
+  text: lunes
+  translations:
+  - Monday
+  pos: noun
+- id: lex.es.martes
+  text: martes
+  translations:
+  - Tuesday
+  pos: noun
+- id: lex.es.miercoles
+  text: miércoles
+  translations:
+  - Wednesday
+  pos: noun
+- id: lex.es.jueves
+  text: jueves
+  translations:
+  - Thursday
+  pos: noun
+- id: lex.es.viernes
+  text: viernes
+  translations:
+  - Friday
+  pos: noun
+- id: lex.es.sabado
+  text: sábado
+  translations:
+  - Saturday
+  pos: noun
+- id: lex.es.domingo
+  text: domingo
+  translations:
+  - Sunday
+  pos: noun
+- id: lex.es.enero
+  text: enero
+  translations:
+  - January
+  pos: noun
+- id: lex.es.febrero
+  text: febrero
+  translations:
+  - February
+  pos: noun
+- id: lex.es.marzo
+  text: marzo
+  translations:
+  - March
+  pos: noun
+- id: lex.es.abril
+  text: abril
+  translations:
+  - April
+  pos: noun
+- id: lex.es.mayo
+  text: mayo
+  translations:
+  - May
+  pos: noun
+- id: lex.es.junio
+  text: junio
+  translations:
+  - June
+  pos: noun
+- id: lex.es.julio
+  text: julio
+  translations:
+  - July
+  pos: noun
+- id: lex.es.agosto
+  text: agosto
+  translations:
+  - August
+  pos: noun
+- id: lex.es.septiembre
+  text: septiembre
+  translations:
+  - September
+  pos: noun
+- id: lex.es.octubre
+  text: octubre
+  translations:
+  - October
+  pos: noun
+- id: lex.es.noviembre
+  text: noviembre
+  translations:
+  - November
+  pos: noun
+- id: lex.es.diciembre
+  text: diciembre
+  translations:
+  - December
+  pos: noun
+- id: lex.es.hoy
+  text: hoy
+  translations:
+  - today
+  pos: adverb
+- id: lex.es.manana-2
+  text: mañana
+  translations:
+  - tomorrow
+  pos: adverb
+- id: lex.es.ayer
+  text: ayer
+  translations:
+  - yesterday
+  pos: adverb
+- id: lex.es.fecha
+  text: fecha
+  translations:
+  - date
+  pos: noun
+- id: lex.es.libro
+  text: libro
+  translations:
+  - book
+  pos: noun
+- id: lex.es.cuaderno
+  text: cuaderno
+  translations:
+  - notebook
+  pos: noun
+- id: lex.es.boligrafo
+  text: bolígrafo
+  translations:
+  - pen
+  pos: noun
+- id: lex.es.lapiz
+  text: lápiz
+  translations:
+  - pencil
+  pos: noun
+- id: lex.es.pagina
+  text: página
+  translations:
+  - page
+  pos: noun
+- id: lex.es.palabra
+  text: palabra
+  translations:
+  - word
+  pos: noun
+- id: lex.es.frase
+  text: frase
+  translations:
+  - sentence
+  pos: noun
+- id: lex.es.pregunta
+  text: pregunta
+  translations:
+  - question
+  pos: noun
+- id: lex.es.respuesta
+  text: respuesta
+  translations:
+  - answer
+  pos: noun
+- id: lex.es.ejercicio
+  text: ejercicio
+  translations:
+  - exercise
+  pos: noun
+- id: lex.es.persona
+  text: persona
+  translations:
+  - person
+  pos: noun
+  notes: 'IPA: /peɾˈsona/'
+- id: lex.es.amigo
+  text: amigo
+  translations:
+  - friend
+  pos: noun
+  notes: 'IPA: /aˈmiɣo/'
+- id: lex.es.escuela
+  text: escuela
+  translations:
+  - school
+  pos: noun
+  notes: 'IPA: /esˈkwela/'
+- id: lex.es.trabajo
+  text: trabajo
+  translations:
+  - work
+  pos: noun
+  notes: 'IPA: /tɾaˈβaxo/'
+- id: lex.es.familia
+  text: familia
+  translations:
+  - family
+  pos: noun
+  notes: 'IPA: /faˈmilja/'
+- id: lex.es.tiempo
+  text: tiempo
+  translations:
+  - time
+  pos: noun
+  notes: 'IPA: /ˈtjempo/'
+- id: lex.es.dinero
+  text: dinero
+  translations:
+  - money
+  pos: noun
+  notes: 'IPA: /diˈneɾo/'
+- id: lex.es.comprar
+  text: comprar
+  translations:
+  - to buy
+  pos: verb
+  notes: 'IPA: /komˈpɾaɾ/'
+- id: lex.es.hablar
+  text: hablar
+  translations:
+  - to speak
+  pos: verb
+  notes: 'IPA: /aˈβlaɾ/'
+- id: lex.es.entender
+  text: entender
+  translations:
+  - to understand
+  pos: verb
+  notes: 'IPA: /entenˈdeɾ/'
+- id: lex.es.escribir
+  text: escribir
+  translations:
+  - to write
+  pos: verb
+  notes: 'IPA: /eskɾiˈβiɾ/'

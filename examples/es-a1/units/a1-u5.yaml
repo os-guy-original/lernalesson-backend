@@ -1,0 +1,488 @@
+id: es-a1/a1/u5
+title: Likes and Preferences
+description: 'Vocabulary: Food and Drink, Leisure Activities.'
+guidebook: guidebook/a1-u5.md
+lessons:
+- id: es-a1/a1/u5/l1
+  title: Food and Drink
+  introduces:
+  - lex.es.agua
+  - sent.es.0299
+  - lex.es.pan
+  - sent.es.0300
+  - lex.es.leche
+  - sent.es.0301
+  - lex.es.queso
+  - sent.es.0302
+  - lex.es.carne
+  - sent.es.0303
+  - lex.es.pescado
+  - sent.es.0304
+  - lex.es.fruta
+  - sent.es.0305
+  - lex.es.verdura
+  - sent.es.0306
+  - lex.es.arroz
+  - sent.es.0307
+  - lex.es.vino
+  - sent.es.0308
+  - lex.es.cerveza
+  - sent.es.0309
+  - lex.es.huevo
+  - sent.es.0310
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.agua
+    choices:
+    - cousin
+    - meat
+    - water
+    answer: water
+  - type: word_bank
+    sentence: sent.es.0299
+  - type: fill_blank
+    sentence: sent.es.0299
+    answer: agua
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.pan
+    choices:
+    - The letter I
+    - bread
+    - The letter E
+    answer: bread
+  - type: word_bank
+    sentence: sent.es.0300
+  - type: fill_blank
+    sentence: sent.es.0300
+    answer: pan
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.leche
+    choices:
+    - travel
+    - milk
+    - kitchen
+    answer: milk
+  - type: word_bank
+    sentence: sent.es.0301
+  - type: fill_blank
+    sentence: sent.es.0301
+    answer: leche
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.queso
+    choices:
+    - cheese
+    - March
+    - The letter E
+    answer: cheese
+  - type: word_bank
+    sentence: sent.es.0302
+  - type: fill_blank
+    sentence: sent.es.0302
+    answer: queso
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.carne
+    choices:
+    - there
+    - The letter Q
+    - meat
+    answer: meat
+  - type: word_bank
+    sentence: sent.es.0303
+  - type: fill_blank
+    sentence: sent.es.0303
+    answer: carne
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.pescado
+    choices:
+    - snow
+    - egg
+    - fish
+    answer: fish
+  - type: word_bank
+    sentence: sent.es.0304
+  - type: fill_blank
+    sentence: sent.es.0304
+    answer: pescado
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.fruta
+    choices:
+    - fruit
+    - return
+    - meat
+    answer: fruit
+  - type: word_bank
+    sentence: sent.es.0305
+  - type: fill_blank
+    sentence: sent.es.0305
+    answer: fruta
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.verdura
+    choices:
+    - vegetable
+    - read
+    - cloud
+    answer: vegetable
+  - type: word_bank
+    sentence: sent.es.0306
+  - type: fill_blank
+    sentence: sent.es.0306
+    answer: verdura
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.arroz
+    choices:
+    - noon
+    - June
+    - rice
+    answer: rice
+  - type: word_bank
+    sentence: sent.es.0307
+  - type: fill_blank
+    sentence: sent.es.0307
+    answer: arroz
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.vino
+    choices:
+    - wine
+    - foot
+    - The letter U
+    answer: wine
+  - type: word_bank
+    sentence: sent.es.0308
+  - type: fill_blank
+    sentence: sent.es.0308
+    answer: vino
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cerveza
+    choices:
+    - The letter L
+    - August
+    - beer
+    answer: beer
+  - type: word_bank
+    sentence: sent.es.0309
+  - type: fill_blank
+    sentence: sent.es.0309
+    answer: cerveza
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.huevo
+    choices:
+    - September
+    - read
+    - egg
+    answer: egg
+  - type: word_bank
+    sentence: sent.es.0310
+  - type: match_pairs
+    lexemes:
+    - lex.es.agua
+    - lex.es.pan
+    - lex.es.leche
+    - lex.es.queso
+    - lex.es.carne
+  - type: match_pairs
+    lexemes:
+    - lex.es.pescado
+    - lex.es.fruta
+    - lex.es.verdura
+    - lex.es.arroz
+    - lex.es.vino
+  - type: match_pairs
+    lexemes:
+    - lex.es.cerveza
+    - lex.es.huevo
+- id: es-a1/a1/u5/l2
+  title: Leisure Activities
+  introduces:
+  - lex.es.cine
+  - sent.es.0311
+  - lex.es.teatro
+  - sent.es.0312
+  - lex.es.parque
+  - sent.es.0313
+  - lex.es.playa
+  - sent.es.0314
+  - lex.es.deporte
+  - sent.es.0315
+  - lex.es.musica
+  - sent.es.0316
+  - sent.es.0317
+  - lex.es.bailar
+  - sent.es.0318
+  - lex.es.correr
+  - sent.es.0319
+  - lex.es.nadar
+  - sent.es.0320
+  - lex.es.viajar
+  - sent.es.0321
+  - sent.es.0322
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cine
+    choices:
+    - cinema
+    - morning
+    - taxi
+    answer: cinema
+  - type: word_bank
+    sentence: sent.es.0311
+  - type: fill_blank
+    sentence: sent.es.0311
+    answer: cine
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.teatro
+    choices:
+    - theater
+    - to live
+    - student
+    answer: theater
+  - type: word_bank
+    sentence: sent.es.0312
+  - type: fill_blank
+    sentence: sent.es.0312
+    answer: teatro
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.parque
+    choices:
+    - today
+    - coat
+    - park
+    answer: park
+  - type: word_bank
+    sentence: sent.es.0313
+  - type: fill_blank
+    sentence: sent.es.0313
+    answer: parque
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.playa
+    choices:
+    - beach
+    - name
+    - green
+    answer: beach
+  - type: word_bank
+    sentence: sent.es.0314
+  - type: fill_blank
+    sentence: sent.es.0314
+    answer: playa
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.deporte
+    choices:
+    - Sunday
+    - sport
+    - name
+    answer: sport
+  - type: word_bank
+    sentence: sent.es.0315
+  - type: fill_blank
+    sentence: sent.es.0315
+    answer: deporte
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.musica
+    choices:
+    - The letter C
+    - music
+    - autumn
+    answer: music
+  - type: word_bank
+    sentence: sent.es.0316
+  - type: fill_blank
+    sentence: sent.es.0316
+    answer: música
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.leer
+    choices:
+    - yellow
+    - read
+    - daughter
+    answer: read
+  - type: word_bank
+    sentence: sent.es.0317
+  - type: fill_blank
+    sentence: sent.es.0317
+    answer: leer
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.bailar
+    choices:
+    - apartment
+    - travel
+    - dance
+    answer: dance
+  - type: word_bank
+    sentence: sent.es.0318
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.correr
+    choices:
+    - yesterday
+    - run
+    - beach
+    answer: run
+  - type: word_bank
+    sentence: sent.es.0319
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.nadar
+    choices:
+    - white
+    - daughter
+    - swim
+    answer: swim
+  - type: word_bank
+    sentence: sent.es.0320
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.viajar
+    choices:
+    - travel
+    - face
+    - The letter W
+    answer: travel
+  - type: word_bank
+    sentence: sent.es.0321
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.descansar
+    choices:
+    - rest
+    - Tuesday
+    - eyes
+    answer: rest
+  - type: word_bank
+    sentence: sent.es.0322
+  - type: fill_blank
+    sentence: sent.es.0322
+    answer: descansar
+  - type: match_pairs
+    lexemes:
+    - lex.es.cine
+    - lex.es.teatro
+    - lex.es.parque
+    - lex.es.playa
+    - lex.es.deporte
+  - type: match_pairs
+    lexemes:
+    - lex.es.musica
+    - lex.es.leer
+    - lex.es.bailar
+    - lex.es.correr
+    - lex.es.nadar
+  - type: match_pairs
+    lexemes:
+    - lex.es.viajar
+    - lex.es.descansar
+- id: es-a1/a1/u5/l3
+  title: 'Grammar: The verb gustar'
+  introduces:
+  - sent.es.0323
+  - sent.es.0324
+  - sent.es.0325
+  - sent.es.0326
+  exercises:
+  - type: translate
+    sentence: sent.es.0323
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0323
+    answer: gusta
+  - type: translate
+    sentence: sent.es.0324
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0324
+    answer: películas
+  - type: translate
+    sentence: sent.es.0325
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0325
+    answer: viajar
+  - type: translate
+    sentence: sent.es.0326
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0326
+    answer: encanta
+- id: es-a1/a1/u5/l4
+  title: 'Grammar: Also and neither'
+  introduces:
+  - sent.es.0327
+  - sent.es.0328
+  - sent.es.0329
+  - sent.es.0330
+  exercises:
+  - type: translate
+    sentence: sent.es.0327
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0327
+    answer: también
+  - type: translate
+    sentence: sent.es.0328
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0328
+    answer: tampoco
+  - type: translate
+    sentence: sent.es.0329
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0329
+    answer: también
+  - type: translate
+    sentence: sent.es.0330
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0330
+    answer: respuesta
+- id: es-a1/a1/u5/l5
+  title: 'Grammar: Very and much'
+  introduces:
+  - sent.es.0331
+  - sent.es.0332
+  - sent.es.0333
+  - sent.es.0334
+  exercises:
+  - type: translate
+    sentence: sent.es.0331
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0331
+    answer: interesante
+  - type: translate
+    sentence: sent.es.0332
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0332
+    answer: hambre
+  - type: translate
+    sentence: sent.es.0333
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0333
+    answer: Estudia
+  - type: translate
+    sentence: sent.es.0334
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0334
+    answer: diccionario

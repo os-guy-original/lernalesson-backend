@@ -19,3 +19,5 @@ jobs:
       - run: go build ./cmd/lernactl
       - run: ./lernactl validate examples/es-from-en
       - run: ./lernactl build examples/es-from-en -o es-from-en.lern
+      - run: ./lernactl validate examples/es-a1
+      - run: ./lernactl build examples/es-a1 -o es-a1.lern

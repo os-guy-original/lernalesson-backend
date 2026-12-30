@@ -127,6 +127,22 @@ func TestCompileExample(t *testing.T) {
 	}
 }
 
+func TestCompileSpanishA1(t *testing.T) {
+	c, err := Compile("../../examples/es-a1")
+	if err != nil {
+		t.Fatalf("Compile: %v", err)
+	}
+	if c.Manifest.ID != "es-a1" || c.Manifest.Target != "es" || c.Manifest.Base != "en" || c.Manifest.License != "AGPL-3.0-only" {
+		t.Fatalf("unexpected manifest: %+v", c.Manifest)
+	}
+	if len(c.Units) != 8 || len(c.Guidebooks) != 8 {
+		t.Fatalf("got %d units and %d guidebooks, want 8 each", len(c.Units), len(c.Guidebooks))
+	}
+	if len(c.Lexemes) < 250 || len(c.Sentences) < 300 {
+		t.Fatalf("got %d lexemes and %d sentences, want at least 250 and 300", len(c.Lexemes), len(c.Sentences))
+	}
+}
+
 func hasWarning(list []Warning, want Warning) bool {
 	for _, w := range list {
 		if w == want {

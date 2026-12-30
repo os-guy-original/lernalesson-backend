@@ -1,0 +1,22 @@
+format: 1
+id: es-a1
+name: Spanish A1
+description: Spanish A1 course for English speakers, adapted from the FreeLingo Spanish curriculum.
+target: es
+base: en
+license: AGPL-3.0-only
+version: 0.1.0
+authors:
+- Arturo Carretero Calvo
+- LernaLesson contributors
+normalization:
+  acceptMissingDiacritics: false
+units:
+- units/a1-u1.yaml
+- units/a1-u2.yaml
+- units/a1-u3.yaml
+- units/a1-u4.yaml
+- units/a1-u5.yaml
+- units/a1-u6.yaml
+- units/a1-u7.yaml
+- units/a1-u8.yaml

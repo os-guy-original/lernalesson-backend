@@ -1,0 +1,1836 @@
+id: es-a1/a1/u1
+title: Greetings and Introductions
+description: 'Vocabulary: The Alphabet, Numbers 0-20, Classroom Objects and Learning, Greetings and Courtesy, Personal Introductions.'
+guidebook: guidebook/a1-u1.md
+lessons:
+- id: es-a1/a1/u1/l1
+  title: The Alphabet, part 1
+  introduces:
+  - lex.es.a
+  - sent.es.0001
+  - lex.es.b
+  - sent.es.0002
+  - lex.es.c
+  - sent.es.0003
+  - lex.es.d
+  - sent.es.0004
+  - lex.es.e
+  - sent.es.0005
+  - lex.es.f
+  - sent.es.0006
+  - lex.es.g
+  - sent.es.0007
+  - lex.es.h
+  - sent.es.0008
+  - lex.es.i
+  - sent.es.0009
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.a
+    choices:
+    - Monday
+    - The letter A
+    - afternoon
+    answer: The letter A
+  - type: word_bank
+    sentence: sent.es.0001
+  - type: fill_blank
+    sentence: sent.es.0001
+    answer: A
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.b
+    choices:
+    - The letter B
+    - doctor
+    - grandfather
+    answer: The letter B
+  - type: word_bank
+    sentence: sent.es.0002
+  - type: fill_blank
+    sentence: sent.es.0002
+    answer: B
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.c
+    choices:
+    - The letter C
+    - run
+    - hospital
+    answer: The letter C
+  - type: word_bank
+    sentence: sent.es.0003
+  - type: fill_blank
+    sentence: sent.es.0003
+    answer: C
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.d
+    choices:
+    - swim
+    - Please
+    - The letter D
+    answer: The letter D
+  - type: word_bank
+    sentence: sent.es.0004
+  - type: fill_blank
+    sentence: sent.es.0004
+    answer: D
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.e
+    choices:
+    - temperature
+    - The letter E
+    - street
+    answer: The letter E
+  - type: word_bank
+    sentence: sent.es.0005
+  - type: fill_blank
+    sentence: sent.es.0005
+    answer: E
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.f
+    choices:
+    - The letter F
+    - friend
+    - What is your name?
+    answer: The letter F
+  - type: word_bank
+    sentence: sent.es.0006
+  - type: fill_blank
+    sentence: sent.es.0006
+    answer: F
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.g
+    choices:
+    - The letter G
+    - rice
+    - dance
+    answer: The letter G
+  - type: word_bank
+    sentence: sent.es.0007
+  - type: fill_blank
+    sentence: sent.es.0007
+    answer: G
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.h
+    choices:
+    - brother
+    - head
+    - The letter H
+    answer: The letter H
+  - type: word_bank
+    sentence: sent.es.0008
+  - type: fill_blank
+    sentence: sent.es.0008
+    answer: H
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.i
+    choices:
+    - read
+    - The letter I
+    - get up
+    answer: The letter I
+  - type: word_bank
+    sentence: sent.es.0009
+  - type: fill_blank
+    sentence: sent.es.0009
+    answer: I
+  - type: match_pairs
+    lexemes:
+    - lex.es.a
+    - lex.es.b
+    - lex.es.c
+    - lex.es.d
+    - lex.es.e
+  - type: match_pairs
+    lexemes:
+    - lex.es.f
+    - lex.es.g
+    - lex.es.h
+    - lex.es.i
+- id: es-a1/a1/u1/l2
+  title: The Alphabet, part 2
+  introduces:
+  - lex.es.j
+  - sent.es.0010
+  - lex.es.k
+  - sent.es.0011
+  - lex.es.l
+  - sent.es.0012
+  - lex.es.m
+  - sent.es.0013
+  - lex.es.n
+  - sent.es.0014
+  - lex.es.n-2
+  - sent.es.0015
+  - lex.es.o
+  - sent.es.0016
+  - lex.es.p
+  - sent.es.0017
+  - lex.es.q
+  - sent.es.0018
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.j
+    choices:
+    - The letter J
+    - nice to meet you
+    - mother
+    answer: The letter J
+  - type: word_bank
+    sentence: sent.es.0010
+  - type: fill_blank
+    sentence: sent.es.0010
+    answer: J
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.k
+    choices:
+    - hour
+    - rice
+    - The letter K
+    answer: The letter K
+  - type: word_bank
+    sentence: sent.es.0011
+  - type: fill_blank
+    sentence: sent.es.0011
+    answer: K
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.l
+    choices:
+    - midnight
+    - teacher
+    - The letter L
+    answer: The letter L
+  - type: word_bank
+    sentence: sent.es.0012
+  - type: fill_blank
+    sentence: sent.es.0012
+    answer: L
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.m
+    choices:
+    - The letter J
+    - question
+    - The letter M
+    answer: The letter M
+  - type: word_bank
+    sentence: sent.es.0013
+  - type: fill_blank
+    sentence: sent.es.0013
+    answer: M
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.n
+    choices:
+    - The letter N
+    - black
+    - airport
+    answer: The letter N
+  - type: word_bank
+    sentence: sent.es.0014
+  - type: fill_blank
+    sentence: sent.es.0014
+    answer: N
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.n-2
+    choices:
+    - brother
+    - The letter Ñ
+    - hand
+    answer: The letter Ñ
+  - type: word_bank
+    sentence: sent.es.0015
+  - type: fill_blank
+    sentence: sent.es.0015
+    answer: Ñ
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.o
+    choices:
+    - The letter O
+    - The letter F
+    - I'm sorry
+    answer: The letter O
+  - type: word_bank
+    sentence: sent.es.0016
+  - type: fill_blank
+    sentence: sent.es.0016
+    answer: O
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.p
+    choices:
+    - The letter P
+    - The letter A
+    - morning
+    answer: The letter P
+  - type: word_bank
+    sentence: sent.es.0017
+  - type: fill_blank
+    sentence: sent.es.0017
+    answer: P
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.q
+    choices:
+    - The letter Q
+    - exercise
+    - supermarket
+    answer: The letter Q
+  - type: word_bank
+    sentence: sent.es.0018
+  - type: fill_blank
+    sentence: sent.es.0018
+    answer: Q
+  - type: match_pairs
+    lexemes:
+    - lex.es.j
+    - lex.es.k
+    - lex.es.l
+    - lex.es.m
+    - lex.es.n
+  - type: match_pairs
+    lexemes:
+    - lex.es.n-2
+    - lex.es.o
+    - lex.es.p
+    - lex.es.q
+- id: es-a1/a1/u1/l3
+  title: The Alphabet, part 3
+  introduces:
+  - lex.es.r
+  - sent.es.0019
+  - lex.es.s
+  - sent.es.0020
+  - lex.es.t
+  - sent.es.0021
+  - lex.es.u
+  - sent.es.0022
+  - lex.es.v
+  - sent.es.0023
+  - lex.es.w
+  - sent.es.0024
+  - lex.es.x
+  - sent.es.0025
+  - lex.es.y
+  - sent.es.0026
+  - lex.es.z
+  - sent.es.0027
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.r
+    choices:
+    - July
+    - The letter R
+    - lawyer
+    answer: The letter R
+  - type: word_bank
+    sentence: sent.es.0019
+  - type: fill_blank
+    sentence: sent.es.0019
+    answer: R
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.s
+    choices:
+    - ugly
+    - I'm sorry
+    - The letter S
+    answer: The letter S
+  - type: word_bank
+    sentence: sent.es.0020
+  - type: fill_blank
+    sentence: sent.es.0020
+    answer: S
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.t
+    choices:
+    - The letter T
+    - supermarket
+    - Japanese
+    answer: The letter T
+  - type: word_bank
+    sentence: sent.es.0021
+  - type: fill_blank
+    sentence: sent.es.0021
+    answer: T
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.u
+    choices:
+    - green
+    - The letter U
+    - pharmacy
+    answer: The letter U
+  - type: word_bank
+    sentence: sent.es.0022
+  - type: fill_blank
+    sentence: sent.es.0022
+    answer: U
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.v
+    choices:
+    - dress
+    - square
+    - The letter V
+    answer: The letter V
+  - type: word_bank
+    sentence: sent.es.0023
+  - type: fill_blank
+    sentence: sent.es.0023
+    answer: V
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.w
+    choices:
+    - The letter W
+    - run
+    - five
+    answer: The letter W
+  - type: word_bank
+    sentence: sent.es.0024
+  - type: fill_blank
+    sentence: sent.es.0024
+    answer: W
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.x
+    choices:
+    - police officer
+    - The letter X
+    - one
+    answer: The letter X
+  - type: word_bank
+    sentence: sent.es.0025
+  - type: fill_blank
+    sentence: sent.es.0025
+    answer: X
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.y
+    choices:
+    - zero
+    - The letter Y
+    - fourteen
+    answer: The letter Y
+  - type: word_bank
+    sentence: sent.es.0026
+  - type: fill_blank
+    sentence: sent.es.0026
+    answer: Y
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.z
+    choices:
+    - student
+    - The letter Z
+    - seventeen
+    answer: The letter Z
+  - type: word_bank
+    sentence: sent.es.0027
+  - type: fill_blank
+    sentence: sent.es.0027
+    answer: Z
+  - type: match_pairs
+    lexemes:
+    - lex.es.r
+    - lex.es.s
+    - lex.es.t
+    - lex.es.u
+    - lex.es.v
+  - type: match_pairs
+    lexemes:
+    - lex.es.w
+    - lex.es.x
+    - lex.es.y
+    - lex.es.z
+- id: es-a1/a1/u1/l4
+  title: Numbers 0-20, part 1
+  introduces:
+  - lex.es.cero
+  - sent.es.0028
+  - lex.es.uno
+  - sent.es.0029
+  - lex.es.dos
+  - sent.es.0030
+  - lex.es.tres
+  - sent.es.0031
+  - lex.es.cuatro
+  - sent.es.0032
+  - lex.es.cinco
+  - sent.es.0033
+  - lex.es.seis
+  - sent.es.0034
+  - lex.es.siete
+  - sent.es.0035
+  - lex.es.ocho
+  - sent.es.0036
+  - lex.es.nueve
+  - sent.es.0037
+  - lex.es.diez
+  - sent.es.0038
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cero
+    choices:
+    - eyes
+    - zero
+    - bicycle
+    answer: zero
+  - type: word_bank
+    sentence: sent.es.0028
+  - type: fill_blank
+    sentence: sent.es.0028
+    answer: cero
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.uno
+    choices:
+    - one
+    - there
+    - police officer
+    answer: one
+  - type: word_bank
+    sentence: sent.es.0029
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.dos
+    choices:
+    - Hello
+    - age
+    - two
+    answer: two
+  - type: word_bank
+    sentence: sent.es.0030
+  - type: fill_blank
+    sentence: sent.es.0030
+    answer: dos
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.tres
+    choices:
+    - to drive
+    - three
+    - two
+    answer: three
+  - type: word_bank
+    sentence: sent.es.0031
+  - type: fill_blank
+    sentence: sent.es.0031
+    answer: tres
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cuatro
+    choices:
+    - surname
+    - four
+    - friend
+    answer: four
+  - type: word_bank
+    sentence: sent.es.0032
+  - type: fill_blank
+    sentence: sent.es.0032
+    answer: cuatro
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cinco
+    choices:
+    - five
+    - The letter Y
+    - coat
+    answer: five
+  - type: word_bank
+    sentence: sent.es.0033
+  - type: fill_blank
+    sentence: sent.es.0033
+    answer: cinco
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.seis
+    choices:
+    - six
+    - eleven
+    - sixteen
+    answer: six
+  - type: word_bank
+    sentence: sent.es.0034
+  - type: fill_blank
+    sentence: sent.es.0034
+    answer: seis
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.siete
+    choices:
+    - seven
+    - there
+    - The letter U
+    answer: seven
+  - type: word_bank
+    sentence: sent.es.0035
+  - type: fill_blank
+    sentence: sent.es.0035
+    answer: siete
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ocho
+    choices:
+    - eight
+    - to live
+    - traffic light
+    answer: eight
+  - type: word_bank
+    sentence: sent.es.0036
+  - type: fill_blank
+    sentence: sent.es.0036
+    answer: ocho
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.nueve
+    choices:
+    - restaurant
+    - nine
+    - second
+    answer: nine
+  - type: word_bank
+    sentence: sent.es.0037
+  - type: fill_blank
+    sentence: sent.es.0037
+    answer: nueve
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.diez
+    choices:
+    - question
+    - ten
+    - January
+    answer: ten
+  - type: word_bank
+    sentence: sent.es.0038
+  - type: fill_blank
+    sentence: sent.es.0038
+    answer: diez
+  - type: match_pairs
+    lexemes:
+    - lex.es.cero
+    - lex.es.uno
+    - lex.es.dos
+    - lex.es.tres
+    - lex.es.cuatro
+  - type: match_pairs
+    lexemes:
+    - lex.es.cinco
+    - lex.es.seis
+    - lex.es.siete
+    - lex.es.ocho
+    - lex.es.nueve
+- id: es-a1/a1/u1/l5
+  title: Numbers 0-20, part 2
+  introduces:
+  - lex.es.once
+  - sent.es.0039
+  - lex.es.doce
+  - sent.es.0040
+  - lex.es.trece
+  - sent.es.0041
+  - lex.es.catorce
+  - sent.es.0042
+  - lex.es.quince
+  - sent.es.0043
+  - lex.es.dieciseis
+  - sent.es.0044
+  - lex.es.diecisiete
+  - sent.es.0045
+  - lex.es.dieciocho
+  - sent.es.0046
+  - lex.es.diecinueve
+  - sent.es.0047
+  - lex.es.veinte
+  - sent.es.0048
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.once
+    choices:
+    - shopkeeper
+    - foot
+    - eleven
+    answer: eleven
+  - type: word_bank
+    sentence: sent.es.0039
+  - type: fill_blank
+    sentence: sent.es.0039
+    answer: once
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.doce
+    choices:
+    - twelve
+    - English
+    - library
+    answer: twelve
+  - type: word_bank
+    sentence: sent.es.0040
+  - type: fill_blank
+    sentence: sent.es.0040
+    answer: doce
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.trece
+    choices:
+    - thirteen
+    - head
+    - spring
+    answer: thirteen
+  - type: word_bank
+    sentence: sent.es.0041
+  - type: fill_blank
+    sentence: sent.es.0041
+    answer: trece
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.catorce
+    choices:
+    - green
+    - fourteen
+    - today
+    answer: fourteen
+  - type: word_bank
+    sentence: sent.es.0042
+  - type: fill_blank
+    sentence: sent.es.0042
+    answer: catorce
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.quince
+    choices:
+    - traffic light
+    - fifteen
+    - book
+    answer: fifteen
+  - type: word_bank
+    sentence: sent.es.0043
+  - type: fill_blank
+    sentence: sent.es.0043
+    answer: quince
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.dieciseis
+    choices:
+    - spring
+    - sixteen
+    - six
+    answer: sixteen
+  - type: word_bank
+    sentence: sent.es.0044
+  - type: fill_blank
+    sentence: sent.es.0044
+    answer: dieciséis
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.diecisiete
+    choices:
+    - seventeen
+    - to be called
+    - eighteen
+    answer: seventeen
+  - type: word_bank
+    sentence: sent.es.0045
+  - type: fill_blank
+    sentence: sent.es.0045
+    answer: diecisiete
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.dieciocho
+    choices:
+    - eighteen
+    - shopkeeper
+    - The letter O
+    answer: eighteen
+  - type: word_bank
+    sentence: sent.es.0046
+  - type: fill_blank
+    sentence: sent.es.0046
+    answer: dieciocho
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.diecinueve
+    choices:
+    - nineteen
+    - The letter F
+    - pants
+    answer: nineteen
+  - type: word_bank
+    sentence: sent.es.0047
+  - type: fill_blank
+    sentence: sent.es.0047
+    answer: diecinueve
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.veinte
+    choices:
+    - February
+    - twenty
+    - The letter T
+    answer: twenty
+  - type: word_bank
+    sentence: sent.es.0048
+  - type: fill_blank
+    sentence: sent.es.0048
+    answer: veinte
+  - type: match_pairs
+    lexemes:
+    - lex.es.once
+    - lex.es.doce
+    - lex.es.trece
+    - lex.es.catorce
+    - lex.es.quince
+  - type: match_pairs
+    lexemes:
+    - lex.es.dieciseis
+    - lex.es.diecisiete
+    - lex.es.dieciocho
+    - lex.es.diecinueve
+    - lex.es.veinte
+- id: es-a1/a1/u1/l6
+  title: Classroom Objects and Learning
+  introduces:
+  - lex.es.libro
+  - sent.es.0049
+  - lex.es.cuaderno
+  - sent.es.0050
+  - lex.es.boligrafo
+  - sent.es.0051
+  - lex.es.lapiz
+  - sent.es.0052
+  - lex.es.pagina
+  - sent.es.0053
+  - lex.es.palabra
+  - sent.es.0054
+  - lex.es.frase
+  - sent.es.0055
+  - lex.es.pregunta
+  - sent.es.0056
+  - lex.es.respuesta
+  - sent.es.0057
+  - lex.es.ejercicio
+  - sent.es.0058
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.libro
+    choices:
+    - son
+    - house
+    - book
+    answer: book
+  - type: word_bank
+    sentence: sent.es.0049
+  - type: fill_blank
+    sentence: sent.es.0049
+    answer: libro
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cuaderno
+    choices:
+    - on the dot
+    - eleven
+    - notebook
+    answer: notebook
+  - type: word_bank
+    sentence: sent.es.0050
+  - type: fill_blank
+    sentence: sent.es.0050
+    answer: cuaderno
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.boligrafo
+    choices:
+    - bed
+    - six
+    - pen
+    answer: pen
+  - type: word_bank
+    sentence: sent.es.0051
+  - type: fill_blank
+    sentence: sent.es.0051
+    answer: bolígrafo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.lapiz
+    choices:
+    - pencil
+    - Good morning
+    - friend
+    answer: pencil
+  - type: word_bank
+    sentence: sent.es.0052
+  - type: fill_blank
+    sentence: sent.es.0052
+    answer: lápiz
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.pagina
+    choices:
+    - page
+    - eighteen
+    - cheese
+    answer: page
+  - type: word_bank
+    sentence: sent.es.0053
+  - type: fill_blank
+    sentence: sent.es.0053
+    answer: página
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.palabra
+    choices:
+    - age
+    - The letter T
+    - word
+    answer: word
+  - type: word_bank
+    sentence: sent.es.0054
+  - type: fill_blank
+    sentence: sent.es.0054
+    answer: palabra
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.frase
+    choices:
+    - sentence
+    - second
+    - architect
+    answer: sentence
+  - type: word_bank
+    sentence: sent.es.0055
+  - type: fill_blank
+    sentence: sent.es.0055
+    answer: frase
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.pregunta
+    choices:
+    - egg
+    - question
+    - February
+    answer: question
+  - type: word_bank
+    sentence: sent.es.0056
+  - type: fill_blank
+    sentence: sent.es.0056
+    answer: pregunta
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.respuesta
+    choices:
+    - answer
+    - pants
+    - airport
+    answer: answer
+  - type: word_bank
+    sentence: sent.es.0057
+  - type: fill_blank
+    sentence: sent.es.0057
+    answer: respuesta
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ejercicio
+    choices:
+    - exercise
+    - The letter Ñ
+    - The letter X
+    answer: exercise
+  - type: word_bank
+    sentence: sent.es.0058
+  - type: fill_blank
+    sentence: sent.es.0058
+    answer: ejercicio
+  - type: match_pairs
+    lexemes:
+    - lex.es.libro
+    - lex.es.cuaderno
+    - lex.es.boligrafo
+    - lex.es.lapiz
+    - lex.es.pagina
+  - type: match_pairs
+    lexemes:
+    - lex.es.palabra
+    - lex.es.frase
+    - lex.es.pregunta
+    - lex.es.respuesta
+    - lex.es.ejercicio
+- id: es-a1/a1/u1/l7
+  title: Greetings and Courtesy
+  introduces:
+  - lex.es.hola
+  - sent.es.0059
+  - lex.es.adios
+  - sent.es.0060
+  - lex.es.buenos-dias
+  - sent.es.0061
+  - lex.es.buenas-tardes
+  - sent.es.0062
+  - lex.es.buenas-noches
+  - sent.es.0063
+  - lex.es.hasta-luego
+  - sent.es.0064
+  - lex.es.hasta-manana
+  - sent.es.0065
+  - lex.es.por-favor
+  - sent.es.0066
+  - lex.es.gracias
+  - sent.es.0067
+  - lex.es.de-nada
+  - sent.es.0068
+  - lex.es.perdon
+  - sent.es.0069
+  - lex.es.lo-siento
+  - sent.es.0070
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hola
+    choices:
+    - Hello
+    - son
+    - blonde
+    answer: Hello
+  - type: word_bank
+    sentence: sent.es.0059
+  - type: fill_blank
+    sentence: sent.es.0059
+    answer: Hola
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.adios
+    choices:
+    - Goodbye
+    - egg
+    - The letter I
+    answer: Goodbye
+  - type: word_bank
+    sentence: sent.es.0060
+  - type: fill_blank
+    sentence: sent.es.0060
+    answer: Adiós
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.buenos-dias
+    choices:
+    - beer
+    - summer
+    - Good morning
+    answer: Good morning
+  - type: word_bank
+    sentence: sent.es.0061
+  - type: fill_blank
+    sentence: sent.es.0061
+    answer: Buenos días
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.buenas-tardes
+    choices:
+    - Good afternoon
+    - February
+    - rain
+    answer: Good afternoon
+  - type: word_bank
+    sentence: sent.es.0062
+  - type: fill_blank
+    sentence: sent.es.0062
+    answer: Buenas tardes
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.buenas-noches
+    choices:
+    - subway
+    - Good night
+    - student
+    answer: Good night
+  - type: word_bank
+    sentence: sent.es.0063
+  - type: fill_blank
+    sentence: sent.es.0063
+    answer: Buenas noches
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hasta-luego
+    choices:
+    - Please
+    - to continue
+    - See you later
+    answer: See you later
+  - type: word_bank
+    sentence: sent.es.0064
+  - type: fill_blank
+    sentence: sent.es.0064
+    answer: Hasta luego
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hasta-manana
+    choices:
+    - nurse
+    - subway
+    - See you tomorrow
+    answer: See you tomorrow
+  - type: word_bank
+    sentence: sent.es.0065
+  - type: fill_blank
+    sentence: sent.es.0065
+    answer: Hasta mañana
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.por-favor
+    choices:
+    - Please
+    - name
+    - French
+    answer: Please
+  - type: word_bank
+    sentence: sent.es.0066
+  - type: fill_blank
+    sentence: sent.es.0066
+    answer: por favor
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.gracias
+    choices:
+    - Thank you
+    - Italian
+    - hair
+    answer: Thank you
+  - type: word_bank
+    sentence: sent.es.0067
+  - type: fill_blank
+    sentence: sent.es.0067
+    answer: gracias
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.de-nada
+    choices:
+    - You're welcome
+    - twenty
+    - to continue
+    answer: You're welcome
+  - type: word_bank
+    sentence: sent.es.0068
+  - type: fill_blank
+    sentence: sent.es.0068
+    answer: De nada
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.perdon
+    choices:
+    - head
+    - Goodbye
+    - Sorry
+    answer: Sorry
+  - type: word_bank
+    sentence: sent.es.0069
+  - type: fill_blank
+    sentence: sent.es.0069
+    answer: Perdón
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.lo-siento
+    choices:
+    - wind
+    - I'm sorry
+    - Sunday
+    answer: I'm sorry
+  - type: word_bank
+    sentence: sent.es.0070
+  - type: fill_blank
+    sentence: sent.es.0070
+    answer: Lo siento
+  - type: match_pairs
+    lexemes:
+    - lex.es.hola
+    - lex.es.adios
+    - lex.es.buenos-dias
+    - lex.es.buenas-tardes
+    - lex.es.buenas-noches
+  - type: match_pairs
+    lexemes:
+    - lex.es.hasta-luego
+    - lex.es.hasta-manana
+    - lex.es.por-favor
+    - lex.es.gracias
+    - lex.es.de-nada
+  - type: match_pairs
+    lexemes:
+    - lex.es.perdon
+    - lex.es.lo-siento
+- id: es-a1/a1/u1/l8
+  title: Personal Introductions
+  introduces:
+  - lex.es.nombre
+  - sent.es.0071
+  - lex.es.apellido
+  - sent.es.0072
+  - lex.es.edad
+  - sent.es.0073
+  - lex.es.nacionalidad
+  - sent.es.0074
+  - lex.es.llamarse
+  - sent.es.0075
+  - lex.es.ser
+  - sent.es.0076
+  - lex.es.tener
+  - sent.es.0077
+  - lex.es.vivir
+  - sent.es.0078
+  - lex.es.presentar
+  - sent.es.0079
+  - lex.es.encantado
+  - sent.es.0080
+  - lex.es.mucho-gusto
+  - sent.es.0081
+  - lex.es.como-te-llamas
+  - sent.es.0082
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.nombre
+    choices:
+    - dress
+    - name
+    - Tuesday
+    answer: name
+  - type: word_bank
+    sentence: sent.es.0071
+  - type: fill_blank
+    sentence: sent.es.0071
+    answer: nombre
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.apellido
+    choices:
+    - nineteen
+    - meat
+    - surname
+    answer: surname
+  - type: word_bank
+    sentence: sent.es.0072
+  - type: fill_blank
+    sentence: sent.es.0072
+    answer: apellido
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.edad
+    choices:
+    - far
+    - age
+    - answer
+    answer: age
+  - type: word_bank
+    sentence: sent.es.0073
+  - type: fill_blank
+    sentence: sent.es.0073
+    answer: edad
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.nacionalidad
+    choices:
+    - far
+    - afternoon
+    - nationality
+    answer: nationality
+  - type: word_bank
+    sentence: sent.es.0074
+  - type: fill_blank
+    sentence: sent.es.0074
+    answer: nacionalidad
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.llamarse
+    choices:
+    - notebook
+    - to be called
+    - taxi
+    answer: to be called
+  - type: word_bank
+    sentence: sent.es.0075
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ser
+    choices:
+    - leg
+    - sport
+    - to be
+    answer: to be
+  - type: word_bank
+    sentence: sent.es.0076
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.tener
+    choices:
+    - nineteen
+    - skirt
+    - to have
+    answer: to have
+  - type: word_bank
+    sentence: sent.es.0077
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.vivir
+    choices:
+    - to be called
+    - hand
+    - to live
+    answer: to live
+  - type: word_bank
+    sentence: sent.es.0078
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.presentar
+    choices:
+    - to introduce
+    - nice to meet you
+    - police officer
+    answer: to introduce
+  - type: word_bank
+    sentence: sent.es.0079
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.encantado
+    choices:
+    - return
+    - delighted
+    - The letter N
+    answer: delighted
+  - type: word_bank
+    sentence: sent.es.0080
+  - type: fill_blank
+    sentence: sent.es.0080
+    answer: Encantado
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.mucho-gusto
+    choices:
+    - park
+    - nice to meet you
+    - May
+    answer: nice to meet you
+  - type: word_bank
+    sentence: sent.es.0081
+  - type: fill_blank
+    sentence: sent.es.0081
+    answer: Mucho gusto
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.como-te-llamas
+    choices:
+    - What is your name?
+    - kitchen
+    - The letter A
+    answer: What is your name?
+  - type: word_bank
+    sentence: sent.es.0082
+  - type: fill_blank
+    sentence: sent.es.0082
+    answer: ¿cómo te llamas?
+  - type: match_pairs
+    lexemes:
+    - lex.es.nombre
+    - lex.es.apellido
+    - lex.es.edad
+    - lex.es.nacionalidad
+    - lex.es.llamarse
+  - type: match_pairs
+    lexemes:
+    - lex.es.ser
+    - lex.es.tener
+    - lex.es.vivir
+    - lex.es.presentar
+    - lex.es.encantado
+  - type: match_pairs
+    lexemes:
+    - lex.es.mucho-gusto
+    - lex.es.como-te-llamas
+- id: es-a1/a1/u1/l9
+  title: Greetings and Introductions, part 1
+  introduces:
+  - sent.es.0083
+  - sent.es.0084
+  - sent.es.0085
+  - sent.es.0086
+  - sent.es.0087
+  - sent.es.0088
+  - sent.es.0089
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0083
+    choices:
+    - What does [word] mean?
+    - Can you repeat, please?
+    - Hello!
+    answer: Hello!
+  - type: translate
+    sentence: sent.es.0083
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0083
+    answer: Hola
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0084
+    choices:
+    - Good night.
+    - See you!
+    - Good morning.
+    answer: Good morning.
+  - type: translate
+    sentence: sent.es.0084
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0084
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0085
+    choices:
+    - Can I try it on?
+    - Good afternoon.
+    - It is half past [time].
+    answer: Good afternoon.
+  - type: translate
+    sentence: sent.es.0085
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0085
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0086
+    choices:
+    - It's too expensive.
+    - Good night.
+    - What time is it?
+    answer: Good night.
+  - type: translate
+    sentence: sent.es.0086
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0086
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0087
+    choices:
+    - See you later.
+    - How are you?
+    - Sorry / Excuse me.
+    answer: How are you?
+  - type: translate
+    sentence: sent.es.0087
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0087
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0088
+    choices:
+    - How are you?
+    - Sorry, I don't know.
+    - It is a five-minute walk away.
+    answer: How are you?
+  - type: translate
+    sentence: sent.es.0088
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0088
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0089
+    choices:
+    - Pleased to meet you.
+    - What does [word] mean?
+    - How are you?
+    answer: How are you?
+  - type: translate
+    sentence: sent.es.0089
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0089
+- id: es-a1/a1/u1/l10
+  title: Greetings and Introductions, part 2
+  introduces:
+  - sent.es.0090
+  - sent.es.0091
+  - sent.es.0092
+  - sent.es.0093
+  - sent.es.0094
+  - sent.es.0095
+  - sent.es.0096
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0090
+    choices:
+    - Fine, thanks. And you?
+    - Cross the street.
+    - What time is it?
+    answer: Fine, thanks. And you?
+  - type: translate
+    sentence: sent.es.0090
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0090
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0091
+    choices:
+    - Very well, and you?
+    - Can you help me, please?
+    - You're welcome.
+    answer: Very well, and you?
+  - type: translate
+    sentence: sent.es.0091
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0091
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0092
+    choices:
+    - Nice to meet you.
+    - Take the first right.
+    - Sorry / Excuse me.
+    answer: Nice to meet you.
+  - type: translate
+    sentence: sent.es.0092
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0092
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0093
+    choices:
+    - Pleased to meet you.
+    - It is to the right.
+    - Excuse me, where is [place]?
+    answer: Pleased to meet you.
+  - type: translate
+    sentence: sent.es.0093
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0093
+    answer: Encantado
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0094
+    choices:
+    - My name is [name].
+    - How do you get to [place]?
+    - It is a five-minute walk away.
+    answer: My name is [name].
+  - type: translate
+    sentence: sent.es.0094
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0094
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0095
+    choices:
+    - Where are you from?
+    - I am from [country/city].
+    - It's one o'clock.
+    answer: I am from [country/city].
+  - type: translate
+    sentence: sent.es.0095
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0095
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0096
+    choices:
+    - Can I have the check, please?
+    - Can I have a receipt?
+    - See you later.
+    answer: See you later.
+  - type: translate
+    sentence: sent.es.0096
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0096
+- id: es-a1/a1/u1/l11
+  title: Greetings and Introductions, part 3
+  introduces:
+  - sent.es.0097
+  - sent.es.0098
+  - sent.es.0099
+  - sent.es.0100
+  - sent.es.0101
+  - sent.es.0102
+  - sent.es.0103
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0097
+    choices:
+    - Don't mention it.
+    - Bye!
+    - Goodbye.
+    answer: Goodbye.
+  - type: translate
+    sentence: sent.es.0097
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0097
+    answer: Adiós
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0098
+    choices:
+    - Bye!
+    - How do you get to [place]?
+    - Is it far from here?
+    answer: Bye!
+  - type: translate
+    sentence: sent.es.0098
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0098
+    answer: Chao
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0099
+    choices:
+    - Sorry, I don't know.
+    - See you!
+    - Hello!
+    answer: See you!
+  - type: translate
+    sentence: sent.es.0099
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0099
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0100
+    choices:
+    - It's one o'clock.
+    - Don't mention it.
+    - Take care.
+    answer: Take care.
+  - type: translate
+    sentence: sent.es.0100
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0100
+    answer: Cuídate
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0101
+    choices:
+    - My name is [name].
+    - Have a good day.
+    - Very well, and you?
+    answer: Have a good day.
+  - type: translate
+    sentence: sent.es.0101
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0101
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0102
+    choices:
+    - Very well, and you?
+    - Take the first right.
+    - Where are you from?
+    answer: Where are you from?
+  - type: translate
+    sentence: sent.es.0102
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0102
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0103
+    choices:
+    - I don't understand.
+    - Bye!
+    - Sorry, what's your name?
+    answer: Sorry, what's your name?
+  - type: translate
+    sentence: sent.es.0103
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0103
+- id: es-a1/a1/u1/l12
+  title: 'Grammar: The verb ser'
+  introduces:
+  - sent.es.0104
+  - sent.es.0105
+  - sent.es.0106
+  - sent.es.0107
+  exercises:
+  - type: translate
+    sentence: sent.es.0104
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0104
+    answer: estudiante
+  - type: translate
+    sentence: sent.es.0105
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0105
+    answer: Argentina
+  - type: translate
+    sentence: sent.es.0106
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0106
+    answer: hermanos
+  - type: translate
+    sentence: sent.es.0107
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0107
+    answer: media
+- id: es-a1/a1/u1/l13
+  title: 'Grammar: The verb tener'
+  introduces:
+  - sent.es.0108
+  - sent.es.0109
+  - sent.es.0110
+  - sent.es.0111
+  exercises:
+  - type: translate
+    sentence: sent.es.0108
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0108
+    answer: hermanos
+  - type: translate
+    sentence: sent.es.0109
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0109
+    answer: Cuántos
+  - type: translate
+    sentence: sent.es.0110
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0110
+    answer: Tenemos
+  - type: translate
+    sentence: sent.es.0111
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0111
+    answer: Tienes
+- id: es-a1/a1/u1/l14
+  title: 'Grammar: Subject pronouns'
+  introduces:
+  - sent.es.0112
+  - sent.es.0113
+  - sent.es.0114
+  - sent.es.0115
+  exercises:
+  - type: translate
+    sentence: sent.es.0112
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0112
+    answer: Barcelona
+  - type: translate
+    sentence: sent.es.0113
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0113
+    answer: opinas
+  - type: translate
+    sentence: sent.es.0114
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0114
+    answer: Ustedes
+  - type: translate
+    sentence: sent.es.0115
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0115
+    answer: Vosotros
+- id: es-a1/a1/u1/l15
+  title: 'Grammar: Definite articles'
+  introduces:
+  - sent.es.0116
+  - sent.es.0117
+  - sent.es.0118
+  - sent.es.0119
+  exercises:
+  - type: translate
+    sentence: sent.es.0116
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0116
+    answer: libro
+  - type: translate
+    sentence: sent.es.0117
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0117
+    answer: juegan
+  - type: translate
+    sentence: sent.es.0118
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0118
+    answer: sábados
+  - type: translate
+    sentence: sent.es.0119
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0119
+    answer: difícil
+- id: es-a1/a1/u1/l16
+  title: 'Grammar: Question and exclamation marks'
+  introduces:
+  - sent.es.0120
+  - sent.es.0121
+  - sent.es.0122
+  exercises:
+  - type: translate
+    sentence: sent.es.0102
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0102
+    answer: dónde
+  - type: translate
+    sentence: sent.es.0120
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0120
+    answer: frío
+  - type: translate
+    sentence: sent.es.0121
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0121
+    answer: Perdona
+  - type: translate
+    sentence: sent.es.0122
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0122
+    answer: pregunto

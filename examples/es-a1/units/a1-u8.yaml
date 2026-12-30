@@ -1,0 +1,439 @@
+id: es-a1/a1/u8
+title: A1 Consolidation
+description: 'Vocabulary: Review A1.'
+guidebook: guidebook/a1-u8.md
+lessons:
+- id: es-a1/a1/u8/l1
+  title: Review A1
+  introduces:
+  - lex.es.persona
+  - sent.es.0454
+  - lex.es.amigo
+  - sent.es.0455
+  - sent.es.0456
+  - lex.es.escuela
+  - sent.es.0457
+  - lex.es.trabajo
+  - sent.es.0458
+  - lex.es.familia
+  - sent.es.0459
+  - lex.es.tiempo
+  - sent.es.0460
+  - lex.es.dinero
+  - sent.es.0461
+  - lex.es.comprar
+  - sent.es.0462
+  - lex.es.hablar
+  - sent.es.0463
+  - lex.es.entender
+  - sent.es.0464
+  - lex.es.escribir
+  - sent.es.0465
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.persona
+    choices:
+    - person
+    - work
+    - bathroom
+    answer: person
+  - type: word_bank
+    sentence: sent.es.0454
+  - type: fill_blank
+    sentence: sent.es.0454
+    answer: persona
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.amigo
+    choices:
+    - friend
+    - Thursday
+    - hour
+    answer: friend
+  - type: word_bank
+    sentence: sent.es.0455
+  - type: fill_blank
+    sentence: sent.es.0455
+    answer: amigo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.casa
+    choices:
+    - winter
+    - June
+    - house
+    answer: house
+  - type: word_bank
+    sentence: sent.es.0456
+  - type: fill_blank
+    sentence: sent.es.0456
+    answer: casa
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.escuela
+    choices:
+    - page
+    - school
+    - have breakfast
+    answer: school
+  - type: word_bank
+    sentence: sent.es.0457
+  - type: fill_blank
+    sentence: sent.es.0457
+    answer: escuela
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.trabajo
+    choices:
+    - work
+    - The letter J
+    - Good night
+    answer: work
+  - type: word_bank
+    sentence: sent.es.0458
+  - type: fill_blank
+    sentence: sent.es.0458
+    answer: trabajo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.familia
+    choices:
+    - family
+    - take a shower
+    - cousin
+    answer: family
+  - type: word_bank
+    sentence: sent.es.0459
+  - type: fill_blank
+    sentence: sent.es.0459
+    answer: familia
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.tiempo
+    choices:
+    - train
+    - autumn
+    - time
+    answer: time
+  - type: word_bank
+    sentence: sent.es.0460
+  - type: fill_blank
+    sentence: sent.es.0460
+    answer: tiempo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.dinero
+    choices:
+    - read
+    - money
+    - work
+    answer: money
+  - type: word_bank
+    sentence: sent.es.0461
+  - type: fill_blank
+    sentence: sent.es.0461
+    answer: dinero
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.comprar
+    choices:
+    - taxi
+    - rain
+    - to buy
+    answer: to buy
+  - type: word_bank
+    sentence: sent.es.0462
+  - type: fill_blank
+    sentence: sent.es.0462
+    answer: comprar
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hablar
+    choices:
+    - to speak
+    - run
+    - bank
+    answer: to speak
+  - type: word_bank
+    sentence: sent.es.0463
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.entender
+    choices:
+    - to understand
+    - taxi
+    - minute
+    answer: to understand
+  - type: word_bank
+    sentence: sent.es.0464
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.escribir
+    choices:
+    - The letter O
+    - to write
+    - thin
+    answer: to write
+  - type: word_bank
+    sentence: sent.es.0465
+  - type: match_pairs
+    lexemes:
+    - lex.es.persona
+    - lex.es.amigo
+    - lex.es.casa
+    - lex.es.escuela
+    - lex.es.trabajo
+  - type: match_pairs
+    lexemes:
+    - lex.es.familia
+    - lex.es.tiempo
+    - lex.es.dinero
+    - lex.es.comprar
+    - lex.es.hablar
+  - type: match_pairs
+    lexemes:
+    - lex.es.entender
+    - lex.es.escribir
+- id: es-a1/a1/u8/l2
+  title: A1 review
+  exercises:
+  - type: multiple_choice
+    prompt:
+      text: 'Choose the correct form: Yo ___ de Madrid.'
+    choices:
+    - eres
+    - es
+    - soy
+    - son
+    answer: soy
+    explanation: 'Grammar review: The verb ser.'
+  - type: multiple_choice
+    prompt:
+      text: 'Complete: ¿Cómo ___ llamas?'
+    choices:
+    - se
+    - me
+    - le
+    - te
+    answer: te
+    explanation: 'Grammar review: Subject pronouns.'
+  - type: multiple_choice
+    prompt:
+      text: 'Choose the correct article: ___ casa es grande.'
+    choices:
+    - El
+    - La
+    - Los
+    - Las
+    answer: La
+    explanation: 'Grammar review: Definite articles.'
+  - type: multiple_choice
+    prompt:
+      text: 'Complete: María ___ italiana.'
+    choices:
+    - soy
+    - eres
+    - es
+    - somos
+    answer: es
+    explanation: 'Grammar review: Ser + nationality and origin.'
+  - type: multiple_choice
+    prompt:
+      text: 'Choose the correct indefinite article: ___ libro está en la mesa.'
+    choices:
+    - Una
+    - Unos
+    - Unas
+    - Un
+    answer: Un
+    explanation: 'Grammar review: Indefinite Articles.'
+  - type: multiple_choice
+    prompt:
+      text: 'Complete: Yo ___ dos hermanos.'
+    choices:
+    - tienes
+    - tengo
+    - tiene
+    - tenemos
+    answer: tengo
+    explanation: 'Grammar review: The verb tener.'
+  - type: multiple_choice
+    prompt:
+      text: 'You are talking about your own mother. Complete: ___ madre se llama Carmen.'
+    choices:
+    - Mi
+    - Tu
+    - Su
+    - Nuestro
+    answer: Mi
+    explanation: 'Grammar review: Possessive Adjectives.'
+  - type: multiple_choice
+    prompt:
+      text: 'Complete with levantarse: Ella ___ todos los días a las siete.'
+    choices:
+    - levanta
+    - levanto
+    - se levanta
+    - te levantas
+    answer: se levanta
+    explanation: 'Grammar review: Reflexive verbs.'
+  - type: multiple_choice
+    prompt:
+      text: Which is correct? A mí ___ el chocolate.
+    choices:
+    - gusta
+    - gusto
+    - me gusto
+    - me gusta
+    answer: me gusta
+    explanation: 'Grammar review: The verb gustar.'
+  - type: multiple_choice
+    prompt:
+      text: 'Choose the correct form: ___ las tres de la tarde.'
+    choices:
+    - Es
+    - Son
+    - Está
+    - Están
+    answer: Son
+    explanation: 'Grammar review: The time.'
+  - type: multiple_choice
+    prompt:
+      text: Which greeting specifically mentions the morning?
+    choices:
+    - Buenas noches
+    - Buenos días
+    - Buenas tardes
+    - Hola
+    answer: Buenos días
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Pablo is another son of my parents. What is Pablo to me?
+    choices:
+    - Hermana
+    - Padre
+    - Hermano
+    - Primo
+    answer: Hermano
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Which number is "cinco"?
+    choices:
+    - '4'
+    - '6'
+    - '7'
+    - '5'
+    answer: '5'
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: What color is human blood?
+    choices:
+    - Rojo
+    - Azul
+    - Verde
+    - Amarillo
+    answer: Rojo
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Which profession treats patients in consultation?
+    choices:
+    - Profesor
+    - Médico
+    - Abogado
+    - Ingeniero
+    answer: Médico
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Which word names the essential liquid for drinking?
+    choices:
+    - Vino
+    - Leche
+    - Agua
+    - Zumo
+    answer: Agua
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Which day comes after Sunday?
+    choices:
+    - Martes
+    - Miércoles
+    - Domingo
+    - Lunes
+    answer: Lunes
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Which part of the body has palms and fingers?
+    choices:
+    - Mano
+    - Cabeza
+    - Pie
+    - Brazo
+    answer: Mano
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: What is the first meal of the day, which we usually take when getting up?
+    choices:
+    - Cena
+    - Desayuno
+    - Almuerzo
+    - Merienda
+    answer: Desayuno
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: Which word names the domestic animal that barks?
+    choices:
+    - Gato
+    - Pájaro
+    - Perro
+    - Pez
+    answer: Perro
+    explanation: Vocabulary review.
+  - type: multiple_choice
+    prompt:
+      text: 'Read the text: "Me llamo Ana. Soy de Barcelona. Tengo 25 años y soy profesora."
+
+
+        What is Ana''s profession?'
+    choices:
+    - Médica
+    - Estudiante
+    - Abogada
+    - Profesora
+    answer: Profesora
+    explanation: Reading review.
+  - type: multiple_choice
+    prompt:
+      text: 'Read: "Los lunes voy al gimnasio y los miércoles estudio inglés."
+
+
+        What does the speaker do on Mondays?'
+    choices:
+    - Va al gimnasio
+    - Estudia inglés
+    - Va al cine
+    - Trabaja
+    answer: Va al gimnasio
+    explanation: Reading review.
+  - type: multiple_choice
+    prompt:
+      text: 'Read: "Tengo dos hermanos: Pablo y Lucía. Pablo tiene 20 años y Lucía tiene 15."
+
+
+        How old is Pablo?'
+    choices:
+    - '15'
+    - '20'
+    - '25'
+    - '10'
+    answer: '20'
+    explanation: Reading review.

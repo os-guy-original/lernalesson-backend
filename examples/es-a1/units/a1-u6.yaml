@@ -1,0 +1,865 @@
+id: es-a1/a1/u6
+title: Places and Directions
+description: 'Vocabulary: Places in the City, Directions, House and Rooms.'
+guidebook: guidebook/a1-u6.md
+lessons:
+- id: es-a1/a1/u6/l1
+  title: Places in the City
+  introduces:
+  - lex.es.supermercado
+  - sent.es.0335
+  - lex.es.farmacia
+  - sent.es.0336
+  - lex.es.hospital
+  - sent.es.0337
+  - lex.es.banco
+  - sent.es.0338
+  - lex.es.estacion
+  - sent.es.0339
+  - lex.es.aeropuerto
+  - sent.es.0340
+  - lex.es.museo
+  - sent.es.0341
+  - lex.es.restaurante
+  - sent.es.0342
+  - lex.es.biblioteca
+  - sent.es.0343
+  - lex.es.iglesia
+  - sent.es.0344
+  - lex.es.plaza
+  - sent.es.0345
+  - lex.es.calle
+  - sent.es.0346
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.supermercado
+    choices:
+    - supermarket
+    - yesterday
+    - The letter L
+    answer: supermarket
+  - type: word_bank
+    sentence: sent.es.0335
+  - type: fill_blank
+    sentence: sent.es.0335
+    answer: supermercado
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.farmacia
+    choices:
+    - three
+    - pharmacy
+    - four
+    answer: pharmacy
+  - type: word_bank
+    sentence: sent.es.0336
+  - type: fill_blank
+    sentence: sent.es.0336
+    answer: farmacia
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hospital
+    choices:
+    - nose
+    - chair
+    - hospital
+    answer: hospital
+  - type: word_bank
+    sentence: sent.es.0337
+  - type: fill_blank
+    sentence: sent.es.0337
+    answer: hospital
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.banco
+    choices:
+    - bank
+    - yesterday
+    - coat
+    answer: bank
+  - type: word_bank
+    sentence: sent.es.0338
+  - type: fill_blank
+    sentence: sent.es.0338
+    answer: banco
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.estacion
+    choices:
+    - red
+    - The letter V
+    - station
+    answer: station
+  - type: word_bank
+    sentence: sent.es.0339
+  - type: fill_blank
+    sentence: sent.es.0339
+    answer: estación
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.aeropuerto
+    choices:
+    - airport
+    - family
+    - cold
+    answer: airport
+  - type: word_bank
+    sentence: sent.es.0340
+  - type: fill_blank
+    sentence: sent.es.0340
+    answer: aeropuerto
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.museo
+    choices:
+    - yellow
+    - museum
+    - have breakfast
+    answer: museum
+  - type: word_bank
+    sentence: sent.es.0341
+  - type: fill_blank
+    sentence: sent.es.0341
+    answer: museo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.restaurante
+    choices:
+    - on the dot
+    - restaurant
+    - tall
+    answer: restaurant
+  - type: word_bank
+    sentence: sent.es.0342
+  - type: fill_blank
+    sentence: sent.es.0342
+    answer: restaurante
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.biblioteca
+    choices:
+    - ticket
+    - traffic light
+    - library
+    answer: library
+  - type: word_bank
+    sentence: sent.es.0343
+  - type: fill_blank
+    sentence: sent.es.0343
+    answer: biblioteca
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.iglesia
+    choices:
+    - journalist
+    - church
+    - hair
+    answer: church
+  - type: word_bank
+    sentence: sent.es.0344
+  - type: fill_blank
+    sentence: sent.es.0344
+    answer: iglesia
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.plaza
+    choices:
+    - square
+    - foot
+    - winter
+    answer: square
+  - type: word_bank
+    sentence: sent.es.0345
+  - type: fill_blank
+    sentence: sent.es.0345
+    answer: plaza
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.calle
+    choices:
+    - fourteen
+    - street
+    - train
+    answer: street
+  - type: word_bank
+    sentence: sent.es.0346
+  - type: fill_blank
+    sentence: sent.es.0346
+    answer: calle
+  - type: match_pairs
+    lexemes:
+    - lex.es.supermercado
+    - lex.es.farmacia
+    - lex.es.hospital
+    - lex.es.banco
+    - lex.es.estacion
+  - type: match_pairs
+    lexemes:
+    - lex.es.aeropuerto
+    - lex.es.museo
+    - lex.es.restaurante
+    - lex.es.biblioteca
+    - lex.es.iglesia
+  - type: match_pairs
+    lexemes:
+    - lex.es.plaza
+    - lex.es.calle
+- id: es-a1/a1/u6/l2
+  title: Directions
+  introduces:
+  - lex.es.derecha
+  - sent.es.0347
+  - lex.es.izquierda
+  - sent.es.0348
+  - lex.es.recto
+  - sent.es.0349
+  - lex.es.cerca
+  - sent.es.0350
+  - lex.es.lejos
+  - sent.es.0351
+  - lex.es.aqui
+  - sent.es.0352
+  - lex.es.alli
+  - sent.es.0353
+  - lex.es.cruzar
+  - sent.es.0354
+  - lex.es.doblar
+  - sent.es.0355
+  - lex.es.seguir
+  - sent.es.0356
+  - lex.es.esquina
+  - sent.es.0357
+  - lex.es.semaforo
+  - sent.es.0358
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.derecha
+    choices:
+    - daughter
+    - right
+    - twenty
+    answer: right
+  - type: word_bank
+    sentence: sent.es.0347
+  - type: fill_blank
+    sentence: sent.es.0347
+    answer: derecha
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.izquierda
+    choices:
+    - one
+    - take a shower
+    - left
+    answer: left
+  - type: word_bank
+    sentence: sent.es.0348
+  - type: fill_blank
+    sentence: sent.es.0348
+    answer: izquierda
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.recto
+    choices:
+    - See you later
+    - straight
+    - teacher
+    answer: straight
+  - type: word_bank
+    sentence: sent.es.0349
+  - type: fill_blank
+    sentence: sent.es.0349
+    answer: recto
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cerca
+    choices:
+    - get up
+    - table
+    - near
+    answer: near
+  - type: word_bank
+    sentence: sent.es.0350
+  - type: fill_blank
+    sentence: sent.es.0350
+    answer: cerca
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.lejos
+    choices:
+    - money
+    - far
+    - sixteen
+    answer: far
+  - type: word_bank
+    sentence: sent.es.0351
+  - type: fill_blank
+    sentence: sent.es.0351
+    answer: lejos
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.aqui
+    choices:
+    - here
+    - father
+    - second
+    answer: here
+  - type: word_bank
+    sentence: sent.es.0352
+  - type: fill_blank
+    sentence: sent.es.0352
+    answer: aquí
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.alli
+    choices:
+    - sixteen
+    - to turn
+    - there
+    answer: there
+  - type: word_bank
+    sentence: sent.es.0353
+  - type: fill_blank
+    sentence: sent.es.0353
+    answer: allí
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cruzar
+    choices:
+    - May
+    - to cross
+    - thirteen
+    answer: to cross
+  - type: word_bank
+    sentence: sent.es.0354
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.doblar
+    choices:
+    - living room
+    - to turn
+    - daughter
+    answer: to turn
+  - type: word_bank
+    sentence: sent.es.0355
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.seguir
+    choices:
+    - street
+    - minute
+    - to continue
+    answer: to continue
+  - type: word_bank
+    sentence: sent.es.0356
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.esquina
+    choices:
+    - kitchen
+    - corner
+    - Argentine
+    answer: corner
+  - type: word_bank
+    sentence: sent.es.0357
+  - type: fill_blank
+    sentence: sent.es.0357
+    answer: esquina
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.semaforo
+    choices:
+    - right
+    - traffic light
+    - nineteen
+    answer: traffic light
+  - type: word_bank
+    sentence: sent.es.0358
+  - type: fill_blank
+    sentence: sent.es.0358
+    answer: semáforo
+  - type: match_pairs
+    lexemes:
+    - lex.es.derecha
+    - lex.es.izquierda
+    - lex.es.recto
+    - lex.es.cerca
+    - lex.es.lejos
+  - type: match_pairs
+    lexemes:
+    - lex.es.aqui
+    - lex.es.alli
+    - lex.es.cruzar
+    - lex.es.doblar
+    - lex.es.seguir
+  - type: match_pairs
+    lexemes:
+    - lex.es.esquina
+    - lex.es.semaforo
+- id: es-a1/a1/u6/l3
+  title: House and Rooms
+  introduces:
+  - lex.es.casa
+  - sent.es.0359
+  - lex.es.piso
+  - sent.es.0360
+  - lex.es.habitacion
+  - sent.es.0361
+  - lex.es.cocina
+  - sent.es.0362
+  - lex.es.bano
+  - sent.es.0363
+  - lex.es.salon
+  - sent.es.0364
+  - lex.es.dormitorio
+  - sent.es.0365
+  - lex.es.mesa
+  - sent.es.0366
+  - lex.es.silla
+  - sent.es.0367
+  - lex.es.cama
+  - sent.es.0368
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.casa
+    choices:
+    - house
+    - exercise
+    - sport
+    answer: house
+  - type: word_bank
+    sentence: sent.es.0359
+  - type: fill_blank
+    sentence: sent.es.0359
+    answer: casa
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.piso
+    choices:
+    - apartment
+    - snow
+    - father
+    answer: apartment
+  - type: word_bank
+    sentence: sent.es.0360
+  - type: fill_blank
+    sentence: sent.es.0360
+    answer: piso
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.habitacion
+    choices:
+    - The letter Ñ
+    - room
+    - seventeen
+    answer: room
+  - type: word_bank
+    sentence: sent.es.0361
+  - type: fill_blank
+    sentence: sent.es.0361
+    answer: habitación
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cocina
+    choices:
+    - The letter A
+    - Sorry
+    - kitchen
+    answer: kitchen
+  - type: word_bank
+    sentence: sent.es.0362
+  - type: fill_blank
+    sentence: sent.es.0362
+    answer: cocina
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.bano
+    choices:
+    - bathroom
+    - straight
+    - eye
+    answer: bathroom
+  - type: word_bank
+    sentence: sent.es.0363
+  - type: fill_blank
+    sentence: sent.es.0363
+    answer: baño
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.salon
+    choices:
+    - yellow
+    - Thursday
+    - living room
+    answer: living room
+  - type: word_bank
+    sentence: sent.es.0364
+  - type: fill_blank
+    sentence: sent.es.0364
+    answer: salón
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.dormitorio
+    choices:
+    - bedroom
+    - midnight
+    - Chilean
+    answer: bedroom
+  - type: word_bank
+    sentence: sent.es.0365
+  - type: fill_blank
+    sentence: sent.es.0365
+    answer: dormitorio
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.mesa
+    choices:
+    - table
+    - two
+    - ticket
+    answer: table
+  - type: word_bank
+    sentence: sent.es.0366
+  - type: fill_blank
+    sentence: sent.es.0366
+    answer: mesa
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.silla
+    choices:
+    - chair
+    - corner
+    - park
+    answer: chair
+  - type: word_bank
+    sentence: sent.es.0367
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cama
+    choices:
+    - bed
+    - handsome
+    - The letter L
+    answer: bed
+  - type: word_bank
+    sentence: sent.es.0368
+  - type: fill_blank
+    sentence: sent.es.0368
+    answer: cama
+  - type: match_pairs
+    lexemes:
+    - lex.es.casa
+    - lex.es.piso
+    - lex.es.habitacion
+    - lex.es.cocina
+    - lex.es.bano
+  - type: match_pairs
+    lexemes:
+    - lex.es.salon
+    - lex.es.dormitorio
+    - lex.es.mesa
+    - lex.es.silla
+    - lex.es.cama
+- id: es-a1/a1/u6/l4
+  title: Asking and Giving Directions, part 1
+  introduces:
+  - sent.es.0369
+  - sent.es.0370
+  - sent.es.0371
+  - sent.es.0372
+  - sent.es.0373
+  - sent.es.0374
+  - sent.es.0375
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0369
+    choices:
+    - Excuse me, where is [place]?
+    - Can I have the check, please?
+    - Pleased to meet you.
+    answer: Excuse me, where is [place]?
+  - type: translate
+    sentence: sent.es.0369
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0369
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0370
+    choices:
+    - It is a quarter to [time].
+    - How do you get to [place]?
+    - Where are you from?
+    answer: How do you get to [place]?
+  - type: translate
+    sentence: sent.es.0370
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0370
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0371
+    choices:
+    - Thank you very much.
+    - Turn left.
+    - Is it far from here?
+    answer: Is it far from here?
+  - type: translate
+    sentence: sent.es.0371
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0371
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0372
+    choices:
+    - It costs [amount] euros.
+    - Turn right.
+    - How much does this cost?
+    answer: Turn right.
+  - type: translate
+    sentence: sent.es.0372
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0372
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0373
+    choices:
+    - It is to the right.
+    - Turn left.
+    - Where are you from?
+    answer: Turn left.
+  - type: translate
+    sentence: sent.es.0373
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0373
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0374
+    choices:
+    - What does [word] mean?
+    - Go straight.
+    - It is to the right.
+    answer: Go straight.
+  - type: translate
+    sentence: sent.es.0374
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0374
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0375
+    choices:
+    - It is to the right.
+    - Can you help me, please?
+    - It's too big / too small.
+    answer: It is to the right.
+  - type: translate
+    sentence: sent.es.0375
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0375
+- id: es-a1/a1/u6/l5
+  title: Asking and Giving Directions, part 2
+  introduces:
+  - sent.es.0376
+  - sent.es.0377
+  - sent.es.0378
+  - sent.es.0379
+  - sent.es.0380
+  - sent.es.0381
+  - sent.es.0382
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0376
+    choices:
+    - It is to the left.
+    - It is next to [place].
+    - It is a quarter past [time].
+    answer: It is to the left.
+  - type: translate
+    sentence: sent.es.0376
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0376
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0377
+    choices:
+    - It is next to [place].
+    - Can you speak more slowly?
+    - Where are you from?
+    answer: It is next to [place].
+  - type: translate
+    sentence: sent.es.0377
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0377
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0378
+    choices:
+    - It is in front of [place].
+    - Can I pay by card?
+    - Can I have the check, please?
+    answer: It is in front of [place].
+  - type: translate
+    sentence: sent.es.0378
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0378
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0379
+    choices:
+    - Good night.
+    - It is near [place].
+    - I don't understand.
+    answer: It is near [place].
+  - type: translate
+    sentence: sent.es.0379
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0379
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0380
+    choices:
+    - Good night.
+    - Cross the street.
+    - It is near [place].
+    answer: Cross the street.
+  - type: translate
+    sentence: sent.es.0380
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0380
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0381
+    choices:
+    - Take the first right.
+    - Can you repeat, please?
+    - It is a quarter to [time].
+    answer: Take the first right.
+  - type: translate
+    sentence: sent.es.0381
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0381
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0382
+    choices:
+    - I would like [product], please.
+    - It is a five-minute walk away.
+    - Can I have a bag, please?
+    answer: It is a five-minute walk away.
+  - type: translate
+    sentence: sent.es.0382
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0382
+- id: es-a1/a1/u6/l6
+  title: 'Grammar: The verb estar'
+  introduces:
+  - sent.es.0383
+  - sent.es.0384
+  - sent.es.0385
+  - sent.es.0386
+  exercises:
+  - type: translate
+    sentence: sent.es.0383
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0383
+    answer: supermercado
+  - type: translate
+    sentence: sent.es.0384
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0384
+    answer: contento
+  - type: translate
+    sentence: sent.es.0385
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0385
+    answer: aprendiendo
+  - type: translate
+    sentence: sent.es.0386
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0386
+    answer: abierta
+- id: es-a1/a1/u6/l7
+  title: 'Grammar: Hay (impersonal haber)'
+  introduces:
+  - sent.es.0387
+  - sent.es.0388
+  - sent.es.0389
+  - sent.es.0390
+  exercises:
+  - type: translate
+    sentence: sent.es.0387
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0387
+    answer: farmacia
+  - type: translate
+    sentence: sent.es.0388
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0388
+    answer: nevera
+  - type: translate
+    sentence: sent.es.0389
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0389
+    answer: opciones
+  - type: translate
+    sentence: sent.es.0390
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0390
+    answer: jugando
+- id: es-a1/a1/u6/l8
+  title: 'Grammar: Prepositions of place'
+  introduces:
+  - sent.es.0391
+  - sent.es.0392
+  - sent.es.0393
+  - sent.es.0394
+  exercises:
+  - type: translate
+    sentence: sent.es.0391
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0391
+    answer: debajo
+  - type: translate
+    sentence: sent.es.0392
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0392
+    answer: colegio
+  - type: translate
+    sentence: sent.es.0393
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0393
+    answer: farmacia
+  - type: translate
+    sentence: sent.es.0394
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0394
+    answer: llaves

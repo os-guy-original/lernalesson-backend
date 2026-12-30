@@ -1,0 +1,2799 @@
+sentences:
+- id: sent.es.0001
+  text: A es la primera letra de Ana.
+  translations:
+  - A is the first letter of Ana.
+- id: sent.es.0002
+  text: B es la primera letra de Barcelona.
+  translations:
+  - B is the first letter of Barcelona.
+- id: sent.es.0003
+  text: C es la primera letra de casa.
+  translations:
+  - C is the first letter of "casa" (house).
+  lexemes:
+  - lex.es.casa
+- id: sent.es.0004
+  text: D es la primera letra de día.
+  translations:
+  - D is the first letter of "día" (day).
+- id: sent.es.0005
+  text: E es la primera letra de Elena.
+  translations:
+  - E is the first letter of Elena.
+- id: sent.es.0006
+  text: F es la primera letra de familia.
+  translations:
+  - F is the first letter of "familia" (family).
+  lexemes:
+  - lex.es.familia
+- id: sent.es.0007
+  text: G es la primera letra de gato.
+  translations:
+  - G is the first letter of "gato" (cat).
+- id: sent.es.0008
+  text: H es la primera letra de hola.
+  translations:
+  - H is the first letter of "hola" (hello).
+  lexemes:
+  - lex.es.hola
+- id: sent.es.0009
+  text: I es la primera letra de Irene.
+  translations:
+  - I is the first letter of Irene.
+- id: sent.es.0010
+  text: J es la primera letra de julio.
+  translations:
+  - J is the first letter of "julio" (July).
+  lexemes:
+  - lex.es.julio
+- id: sent.es.0011
+  text: K es la primera letra de kilo.
+  translations:
+  - K is the first letter of kilo.
+- id: sent.es.0012
+  text: L es la primera letra de lunes.
+  translations:
+  - L is the first letter of "lunes" (Monday).
+  lexemes:
+  - lex.es.lunes
+- id: sent.es.0013
+  text: M es la primera letra de Madrid.
+  translations:
+  - M is the first letter of Madrid.
+- id: sent.es.0014
+  text: N es la primera letra de nombre.
+  translations:
+  - N is the first letter of "nombre" (name).
+  lexemes:
+  - lex.es.nombre
+- id: sent.es.0015
+  text: Ñ aparece en la palabra España.
+  translations:
+  - Ñ appears in the word "España" (Spain).
+  lexemes:
+  - lex.es.palabra
+- id: sent.es.0016
+  text: O es la primera letra de ocho.
+  translations:
+  - O is the first letter of "ocho" (eight).
+  lexemes:
+  - lex.es.ocho
+- id: sent.es.0017
+  text: P es la primera letra de persona.
+  translations:
+  - P is the first letter of "persona" (person).
+  lexemes:
+  - lex.es.persona
+- id: sent.es.0018
+  text: Q aparece en la palabra queso.
+  translations:
+  - Q appears in the word "queso" (cheese).
+  lexemes:
+  - lex.es.palabra
+  - lex.es.queso
+- id: sent.es.0019
+  text: R es la primera letra de rojo.
+  translations:
+  - R is the first letter of "rojo" (red).
+  lexemes:
+  - lex.es.rojo
+- id: sent.es.0020
+  text: S es la primera letra de saludo.
+  translations:
+  - S is the first letter of "saludo" (greeting).
+- id: sent.es.0021
+  text: T es la primera letra de tarde.
+  translations:
+  - T is the first letter of "tarde" (afternoon).
+  lexemes:
+  - lex.es.tarde
+- id: sent.es.0022
+  text: U es la primera letra de uno.
+  translations:
+  - U is the first letter of "uno" (one).
+  lexemes:
+  - lex.es.uno
+- id: sent.es.0023
+  text: V es la primera letra de viernes.
+  translations:
+  - V is the first letter of "viernes" (Friday).
+  lexemes:
+  - lex.es.viernes
+- id: sent.es.0024
+  text: W aparece en palabras como web.
+  translations:
+  - W appears in words like web.
+- id: sent.es.0025
+  text: X aparece en la palabra taxi.
+  translations:
+  - X appears in the word taxi.
+  lexemes:
+  - lex.es.palabra
+  - lex.es.taxi
+- id: sent.es.0026
+  text: Y es la primera letra de yo.
+  translations:
+  - Y is the first letter of "yo" (I).
+- id: sent.es.0027
+  text: Z es la primera letra de zapato.
+  translations:
+  - Z is the first letter of "zapato" (shoe).
+- id: sent.es.0028
+  text: Tengo cero errores.
+  translations:
+  - I have zero errors.
+  lexemes:
+  - lex.es.cero
+- id: sent.es.0029
+  text: Tengo un hermano.
+  translations:
+  - I have one brother.
+  lexemes:
+  - lex.es.hermano
+- id: sent.es.0030
+  text: Tengo dos libros.
+  translations:
+  - I have two books.
+  lexemes:
+  - lex.es.dos
+- id: sent.es.0031
+  text: Hay tres personas.
+  translations:
+  - There are three people.
+  lexemes:
+  - lex.es.tres
+- id: sent.es.0032
+  text: Son las cuatro.
+  translations:
+  - It is four o'clock.
+  lexemes:
+  - lex.es.cuatro
+- id: sent.es.0033
+  text: Tengo cinco euros.
+  translations:
+  - I have five euros.
+  lexemes:
+  - lex.es.cinco
+- id: sent.es.0034
+  text: La clase empieza a las seis.
+  translations:
+  - The class starts at six.
+  lexemes:
+  - lex.es.seis
+- id: sent.es.0035
+  text: Vivo en el piso siete.
+  translations:
+  - I live on floor seven.
+  lexemes:
+  - lex.es.piso
+  - lex.es.siete
+- id: sent.es.0036
+  text: Son las ocho.
+  translations:
+  - It is eight o'clock.
+  lexemes:
+  - lex.es.ocho
+- id: sent.es.0037
+  text: Tengo nueve años.
+  translations:
+  - I am nine years old.
+  lexemes:
+  - lex.es.nueve
+- id: sent.es.0038
+  text: La prueba tiene diez preguntas.
+  translations:
+  - The test has ten questions.
+  lexemes:
+  - lex.es.diez
+- id: sent.es.0039
+  text: Llegamos a las once.
+  translations:
+  - We arrived at eleven.
+  lexemes:
+  - lex.es.once
+- id: sent.es.0040
+  text: El año tiene doce meses.
+  translations:
+  - The year has twelve months.
+  lexemes:
+  - lex.es.doce
+- id: sent.es.0041
+  text: Tiene trece años.
+  translations:
+  - He is thirteen years old.
+  lexemes:
+  - lex.es.trece
+- id: sent.es.0042
+  text: Hay catorce estudiantes.
+  translations:
+  - There are fourteen students.
+  lexemes:
+  - lex.es.catorce
+- id: sent.es.0043
+  text: Necesito quince minutos.
+  translations:
+  - I need fifteen minutes.
+  lexemes:
+  - lex.es.quince
+- id: sent.es.0044
+  text: Tengo dieciséis años.
+  translations:
+  - I am sixteen years old.
+  lexemes:
+  - lex.es.dieciseis
+- id: sent.es.0045
+  text: Son diecisiete euros.
+  translations:
+  - There are seventeen euros.
+  lexemes:
+  - lex.es.diecisiete
+- id: sent.es.0046
+  text: Cumple dieciocho años.
+  translations:
+  - He is eighteen years old.
+  lexemes:
+  - lex.es.dieciocho
+- id: sent.es.0047
+  text: Hay diecinueve sillas.
+  translations:
+  - There are nineteen chairs.
+  lexemes:
+  - lex.es.diecinueve
+- id: sent.es.0048
+  text: Tengo veinte años.
+  translations:
+  - I am twenty years old.
+  lexemes:
+  - lex.es.veinte
+- id: sent.es.0049
+  text: Abre el libro, por favor.
+  translations:
+  - Open the book, please.
+  lexemes:
+  - lex.es.libro
+  - lex.es.por-favor
+- id: sent.es.0050
+  text: Escribo palabras nuevas en mi cuaderno.
+  translations:
+  - I write new words in my notebook.
+  lexemes:
+  - lex.es.cuaderno
+- id: sent.es.0051
+  text: ¿Tienes un bolígrafo?
+  translations:
+  - Do you have a pen?
+  lexemes:
+  - lex.es.boligrafo
+- id: sent.es.0052
+  text: Escribe la respuesta con lápiz.
+  translations:
+  - Write the answer with a pencil.
+  lexemes:
+  - lex.es.respuesta
+  - lex.es.lapiz
+- id: sent.es.0053
+  text: Lee la página diez.
+  translations:
+  - Read page ten.
+  lexemes:
+  - lex.es.pagina
+  - lex.es.diez
+- id: sent.es.0054
+  text: Esta palabra es nueva para mí.
+  translations:
+  - This word is new to me.
+  lexemes:
+  - lex.es.palabra
+- id: sent.es.0055
+  text: Escribe una frase.
+  translations:
+  - Write a sentence.
+  lexemes:
+  - lex.es.frase
+- id: sent.es.0056
+  text: Tengo una pregunta.
+  translations:
+  - I have a question.
+  lexemes:
+  - lex.es.pregunta
+- id: sent.es.0057
+  text: Escribe la respuesta aquí.
+  translations:
+  - Write the answer here.
+  lexemes:
+  - lex.es.respuesta
+  - lex.es.aqui
+- id: sent.es.0058
+  text: Este ejercicio es fácil.
+  translations:
+  - This exercise is easy.
+  lexemes:
+  - lex.es.ejercicio
+- id: sent.es.0059
+  text: ¡Hola! ¿Qué tal estás?
+  translations:
+  - Hi! How are you?
+  lexemes:
+  - lex.es.hola
+- id: sent.es.0060
+  text: Adiós, nos vemos mañana.
+  translations:
+  - Goodbye, see you tomorrow.
+  lexemes:
+  - lex.es.adios
+  - lex.es.manana
+  - lex.es.manana-2
+- id: sent.es.0061
+  text: Buenos días, ¿cómo amaneció?
+  translations:
+  - Good morning, how are you?
+  lexemes:
+  - lex.es.buenos-dias
+- id: sent.es.0062
+  text: Buenas tardes, ¿me puede ayudar?
+  translations:
+  - Good afternoon, can you help me?
+  lexemes:
+  - lex.es.buenas-tardes
+- id: sent.es.0063
+  text: Buenas noches, que descanses.
+  translations:
+  - Good night, rest well.
+  lexemes:
+  - lex.es.buenas-noches
+- id: sent.es.0064
+  text: Hasta luego, fue un placer.
+  translations:
+  - See you later, it was a pleasure.
+  lexemes:
+  - lex.es.hasta-luego
+- id: sent.es.0065
+  text: Hasta mañana en la oficina.
+  translations:
+  - See you tomorrow at the office.
+  lexemes:
+  - lex.es.hasta-manana
+  - lex.es.manana
+  - lex.es.manana-2
+- id: sent.es.0066
+  text: Un café, por favor.
+  translations:
+  - A coffee, please.
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0067
+  text: Muchas gracias por tu ayuda.
+  translations:
+  - Thank you very much for your help.
+  lexemes:
+  - lex.es.gracias
+- id: sent.es.0068
+  text: De nada, cuando quieras.
+  translations:
+  - You're welcome, whenever you want.
+  lexemes:
+  - lex.es.de-nada
+- id: sent.es.0069
+  text: Perdón, no te había visto.
+  translations:
+  - Sorry, I hadn't seen you.
+  lexemes:
+  - lex.es.perdon
+- id: sent.es.0070
+  text: Lo siento mucho, me equivoqué.
+  translations:
+  - I'm very sorry, I made a mistake.
+  lexemes:
+  - lex.es.lo-siento
+- id: sent.es.0071
+  text: Mi nombre es Carlos.
+  translations:
+  - My name is Carlos.
+  lexemes:
+  - lex.es.nombre
+- id: sent.es.0072
+  text: Mi apellido es García.
+  translations:
+  - My surname is García.
+  lexemes:
+  - lex.es.apellido
+- id: sent.es.0073
+  text: Tengo veinticinco años de edad.
+  translations:
+  - I am twenty-five years old.
+  lexemes:
+  - lex.es.edad
+- id: sent.es.0074
+  text: Mi nacionalidad es mexicana.
+  translations:
+  - My nationality is Mexican.
+  lexemes:
+  - lex.es.nacionalidad
+- id: sent.es.0075
+  text: ¿Cómo se llama usted?
+  translations:
+  - What is your name?
+- id: sent.es.0076
+  text: Yo soy profesor.
+  translations:
+  - I am a teacher.
+  lexemes:
+  - lex.es.profesor
+- id: sent.es.0077
+  text: Ella tiene treinta años.
+  translations:
+  - She is thirty years old.
+- id: sent.es.0078
+  text: Vivo en Barcelona.
+  translations:
+  - I live in Barcelona.
+- id: sent.es.0079
+  text: Te presento a mi amiga Laura.
+  translations:
+  - I introduce you to my friend Laura.
+- id: sent.es.0080
+  text: Encantado de conocerte.
+  translations:
+  - Delighted to meet you.
+  lexemes:
+  - lex.es.encantado
+- id: sent.es.0081
+  text: Mucho gusto, soy Ana.
+  translations:
+  - Nice to meet you, I am Ana.
+  lexemes:
+  - lex.es.mucho-gusto
+- id: sent.es.0082
+  text: Hola, ¿cómo te llamas?
+  translations:
+  - Hello, what is your name?
+  lexemes:
+  - lex.es.hola
+  - lex.es.como-te-llamas
+- id: sent.es.0083
+  text: ¡Hola!
+  translations:
+  - Hello!
+  notes: 'Informal greeting. Register: informal.'
+  lexemes:
+  - lex.es.hola
+- id: sent.es.0084
+  text: Buenos días.
+  translations:
+  - Good morning.
+  notes: 'Greeting in the morning. Register: neutral.'
+  lexemes:
+  - lex.es.buenos-dias
+- id: sent.es.0085
+  text: Buenas tardes.
+  translations:
+  - Good afternoon.
+  notes: 'Greeting from midday to evening. Register: neutral.'
+  lexemes:
+  - lex.es.buenas-tardes
+- id: sent.es.0086
+  text: Buenas noches.
+  translations:
+  - Good night.
+  notes: 'Greeting or farewell at night. Register: neutral.'
+  lexemes:
+  - lex.es.buenas-noches
+- id: sent.es.0087
+  text: ¿Qué tal?
+  translations:
+  - How are you?
+  notes: 'Ask how someone is. Register: neutral.'
+- id: sent.es.0088
+  text: ¿Cómo estás?
+  translations:
+  - How are you?
+  notes: 'Ask about someone''s state (informal). Register: informal.'
+- id: sent.es.0089
+  text: ¿Cómo está?
+  translations:
+  - How are you?
+  notes: 'Ask about someone''s state (formal). Register: formal.'
+- id: sent.es.0090
+  text: Bien, gracias. ¿Y tú?
+  translations:
+  - Fine, thanks. And you?
+  notes: 'Answer and return the question (informal). Register: informal.'
+  lexemes:
+  - lex.es.gracias
+- id: sent.es.0091
+  text: Muy bien, ¿y usted?
+  translations:
+  - Very well, and you?
+  notes: 'Answer and return the question (formal). Register: formal.'
+- id: sent.es.0092
+  text: Mucho gusto.
+  translations:
+  - Nice to meet you.
+  notes: 'When meeting someone. Register: neutral.'
+  lexemes:
+  - lex.es.mucho-gusto
+- id: sent.es.0093
+  text: Encantado/a.
+  translations:
+  - Pleased to meet you.
+  notes: 'When meeting someone. Register: neutral.'
+  lexemes:
+  - lex.es.encantado
+- id: sent.es.0094
+  text: Me llamo [nombre].
+  translations:
+  - My name is [name].
+  notes: 'Introduce yourself. Register: neutral.'
+  lexemes:
+  - lex.es.nombre
+- id: sent.es.0095
+  text: Soy de [país/ciudad].
+  translations:
+  - I am from [country/city].
+  notes: 'Say where you are from. Register: neutral.'
+- id: sent.es.0096
+  text: ¡Hasta luego!
+  translations:
+  - See you later.
+  notes: 'Everyday farewell. Register: neutral.'
+  lexemes:
+  - lex.es.hasta-luego
+- id: sent.es.0097
+  text: Adiós.
+  translations:
+  - Goodbye.
+  notes: 'General farewell. Register: neutral.'
+  lexemes:
+  - lex.es.adios
+- id: sent.es.0098
+  text: ¡Chao!
+  translations:
+  - Bye!
+  notes: 'Very informal farewell (common in Latin America). Register: informal.'
+- id: sent.es.0099
+  text: ¡Nos vemos!
+  translations:
+  - See you!
+  notes: 'Informal farewell. Register: informal.'
+- id: sent.es.0100
+  text: Cuídate.
+  translations:
+  - Take care.
+  notes: 'Affectionate farewell. Register: neutral.'
+- id: sent.es.0101
+  text: Que tengas buen día.
+  translations:
+  - Have a good day.
+  notes: 'Cordial farewell. Register: neutral.'
+- id: sent.es.0102
+  text: ¿De dónde eres?
+  translations:
+  - Where are you from?
+  notes: 'Ask the origin of someone. Register: informal.'
+- id: sent.es.0103
+  text: Perdona, ¿cómo te llamas?
+  translations:
+  - Sorry, what's your name?
+  notes: 'Ask someone''s name. Register: neutral.'
+  lexemes:
+  - lex.es.como-te-llamas
+- id: sent.es.0104
+  text: Soy estudiante de español.
+  translations:
+  - I am a student of Spanish.
+  lexemes:
+  - lex.es.estudiante
+  - lex.es.espanol
+- id: sent.es.0105
+  text: ¿Eres de Argentina?
+  translations:
+  - Are you from Argentina?
+- id: sent.es.0106
+  text: Somos hermanos.
+  translations:
+  - We are brothers.
+- id: sent.es.0107
+  text: Son las dos y media.
+  translations:
+  - It is two thirty.
+  notes: hour
+  lexemes:
+  - lex.es.dos
+  - lex.es.y-media
+- id: sent.es.0108
+  text: Tengo dos hermanos.
+  translations:
+  - I have two brothers.
+  lexemes:
+  - lex.es.dos
+- id: sent.es.0109
+  text: ¿Cuántos años tienes?
+  translations:
+  - How old are you?
+- id: sent.es.0110
+  text: Tenemos hambre.
+  translations:
+  - We are hungry.
+- id: sent.es.0111
+  text: Tienes razón.
+  translations:
+  - You are right.
+- id: sent.es.0112
+  text: Yo vivo en Barcelona.
+  translations:
+  - I live in Barcelona.
+  notes: emphasis
+- id: sent.es.0113
+  text: ¿Tú qué opinas?
+  translations:
+  - What do you think?
+  notes: contrast
+- id: sent.es.0114
+  text: Ustedes son muy amables.
+  translations:
+  - You are very kind.
+  notes: Latin America
+- id: sent.es.0115
+  text: Vosotros tenéis razón.
+  translations:
+  - You all are right.
+  notes: Spain
+- id: sent.es.0116
+  text: El libro está en la mesa.
+  translations:
+  - The book is on the table.
+  lexemes:
+  - lex.es.libro
+  - lex.es.mesa
+- id: sent.es.0117
+  text: Los niños juegan en el parque.
+  translations:
+  - The children are playing in the park.
+  lexemes:
+  - lex.es.parque
+- id: sent.es.0118
+  text: Voy al cine los sábados.
+  translations:
+  - I go to the cinema on Saturdays.
+  notes: the al contraction
+  lexemes:
+  - lex.es.cine
+- id: sent.es.0119
+  text: Lo difícil es empezar.
+  translations:
+  - The difficult thing is to start.
+  notes: the neuter article lo
+- id: sent.es.0120
+  text: ¡Qué frío hace hoy!
+  translations:
+  - It is very cold today!
+  lexemes:
+  - lex.es.frio
+  - lex.es.hoy
+- id: sent.es.0121
+  text: Perdona, ¿a qué hora empieza la clase?
+  translations:
+  - Excuse me, at what time does the class start?
+  lexemes:
+  - lex.es.hora
+- id: sent.es.0122
+  text: Me pregunto qué hora es.
+  translations:
+  - I wonder what time it is.
+  notes: indirect question, without marks
+  lexemes:
+  - lex.es.hora
+- id: sent.es.0123
+  text: Mi profesor es español.
+  translations:
+  - My teacher is Spanish.
+  lexemes:
+  - lex.es.profesor
+  - lex.es.espanol
+- id: sent.es.0124
+  text: La comida mexicana es deliciosa.
+  translations:
+  - Mexican food is delicious.
+- id: sent.es.0125
+  text: El tango es argentino.
+  translations:
+  - The tango is Argentine.
+  lexemes:
+  - lex.es.argentino
+- id: sent.es.0126
+  text: Mi amigo es colombiano.
+  translations:
+  - My friend is Colombian.
+  lexemes:
+  - lex.es.amigo
+  - lex.es.colombiano
+- id: sent.es.0127
+  text: El vino chileno es famoso.
+  translations:
+  - The Chilean wine is famous.
+  lexemes:
+  - lex.es.vino
+  - lex.es.chileno
+- id: sent.es.0128
+  text: El queso francés es muy bueno.
+  translations:
+  - French cheese is very good.
+  lexemes:
+  - lex.es.queso
+  - lex.es.frances
+- id: sent.es.0129
+  text: Ella habla inglés perfectamente.
+  translations:
+  - She speaks English perfectly.
+  lexemes:
+  - lex.es.ingles
+- id: sent.es.0130
+  text: El restaurante italiano está cerca.
+  translations:
+  - The Italian restaurant is nearby.
+  lexemes:
+  - lex.es.restaurante
+  - lex.es.italiano
+  - lex.es.cerca
+- id: sent.es.0131
+  text: El coche alemán es de calidad.
+  translations:
+  - The German car is good quality.
+  lexemes:
+  - lex.es.coche
+  - lex.es.aleman
+- id: sent.es.0132
+  text: El jardín japonés es tranquilo.
+  translations:
+  - The Japanese garden is quiet.
+  lexemes:
+  - lex.es.japones
+- id: sent.es.0133
+  text: El carnaval brasileño es alegre.
+  translations:
+  - The Brazilian carnival is cheerful.
+  lexemes:
+  - lex.es.brasileno
+- id: sent.es.0134
+  text: Soy extranjero en esta ciudad.
+  translations:
+  - I am a foreigner in this city.
+  lexemes:
+  - lex.es.extranjero
+- id: sent.es.0135
+  text: El profesor explica la lección.
+  translations:
+  - The teacher explains the lesson.
+  lexemes:
+  - lex.es.profesor
+- id: sent.es.0136
+  text: El médico me recetó un jarabe.
+  translations:
+  - The doctor prescribed me some medicine.
+  lexemes:
+  - lex.es.medico
+- id: sent.es.0137
+  text: Mi hermano es ingeniero civil.
+  translations:
+  - My brother is a civil engineer.
+  lexemes:
+  - lex.es.hermano
+  - lex.es.ingeniero
+- id: sent.es.0138
+  text: El abogado ganó el caso.
+  translations:
+  - The lawyer won the case.
+  lexemes:
+  - lex.es.abogado
+- id: sent.es.0139
+  text: La enfermera tomó la temperatura.
+  translations:
+  - The nurse took my temperature.
+  lexemes:
+  - lex.es.temperatura
+- id: sent.es.0140
+  text: El cocinero preparó una paella.
+  translations:
+  - The cook prepared a paella.
+  lexemes:
+  - lex.es.cocinero
+- id: sent.es.0141
+  text: La periodista entrevistó al alcalde.
+  translations:
+  - The journalist interviewed the mayor.
+  lexemes:
+  - lex.es.periodista
+- id: sent.es.0142
+  text: El dependiente me mostró la talla.
+  translations:
+  - The shopkeeper showed me the size.
+  lexemes:
+  - lex.es.dependiente
+- id: sent.es.0143
+  text: El arquitecto dibujó los planos.
+  translations:
+  - The architect drew the plans.
+  lexemes:
+  - lex.es.arquitecto
+- id: sent.es.0144
+  text: El policía dirigía el tráfico.
+  translations:
+  - The police officer directed the traffic.
+  lexemes:
+  - lex.es.policia
+- id: sent.es.0145
+  text: Trabajo en una oficina.
+  translations:
+  - I work in an office.
+  lexemes:
+  - lex.es.trabajo
+- id: sent.es.0146
+  text: ¿Me puedes ayudar, por favor?
+  translations:
+  - Can you help me, please?
+  notes: 'Ask for help. Register: neutral.'
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0147
+  text: ¿Puedes repetir, por favor?
+  translations:
+  - Can you repeat, please?
+  notes: 'When you haven''t understood. Register: neutral.'
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0148
+  text: No entiendo.
+  translations:
+  - I don't understand.
+  notes: 'Say that you don''t understand. Register: neutral.'
+- id: sent.es.0149
+  text: ¿Puedes hablar más despacio?
+  translations:
+  - Can you speak more slowly?
+  notes: 'When someone speaks very fast. Register: neutral.'
+  lexemes:
+  - lex.es.hablar
+- id: sent.es.0150
+  text: ¿Cómo se dice [palabra] en español?
+  translations:
+  - How do you say [word] in Spanish?
+  notes: 'Ask for a translation. Register: neutral.'
+  lexemes:
+  - lex.es.palabra
+  - lex.es.espanol
+- id: sent.es.0151
+  text: ¿Qué significa [palabra]?
+  translations:
+  - What does [word] mean?
+  notes: 'Ask for a definition. Register: neutral.'
+  lexemes:
+  - lex.es.palabra
+- id: sent.es.0152
+  text: Perdona, no lo sé.
+  translations:
+  - Sorry, I don't know.
+  notes: 'Say that you don''t know something. Register: neutral.'
+- id: sent.es.0153
+  text: Disculpa / Disculpe.
+  translations:
+  - Sorry / Excuse me.
+  notes: 'Get someone''s attention. Register: neutral.'
+- id: sent.es.0154
+  text: Lo siento.
+  translations:
+  - I'm sorry.
+  notes: 'Apologize. Register: neutral.'
+  lexemes:
+  - lex.es.lo-siento
+- id: sent.es.0155
+  text: No pasa nada.
+  translations:
+  - No problem.
+  notes: 'Accept an apology. Register: neutral.'
+- id: sent.es.0156
+  text: Muchas gracias.
+  translations:
+  - Thank you very much.
+  notes: 'Express gratitude. Register: neutral.'
+  lexemes:
+  - lex.es.gracias
+- id: sent.es.0157
+  text: De nada.
+  translations:
+  - You're welcome.
+  notes: 'Respond to thanks. Register: neutral.'
+  lexemes:
+  - lex.es.de-nada
+- id: sent.es.0158
+  text: No hay de qué.
+  translations:
+  - Don't mention it.
+  notes: 'Respond to thanks (more cordial). Register: neutral.'
+- id: sent.es.0159
+  text: Por favor.
+  translations:
+  - Please.
+  notes: 'Add courtesy to a request. Register: neutral.'
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0160
+  text: Gracias de antemano.
+  translations:
+  - Thank you in advance.
+  notes: 'Thank in advance. Register: neutral.'
+  lexemes:
+  - lex.es.gracias
+- id: sent.es.0161
+  text: Con permiso.
+  translations:
+  - Excuse me.
+  notes: 'Pass between people or ask to pass. Register: neutral.'
+- id: sent.es.0162
+  text: Soy de Perú.
+  translations:
+  - I am from Peru.
+- id: sent.es.0163
+  text: Ella es inglesa.
+  translations:
+  - She is English.
+- id: sent.es.0164
+  text: Nosotros somos alemanes.
+  translations:
+  - We are Germans.
+- id: sent.es.0165
+  text: El coche rojo.
+  translations:
+  - The red car.
+  lexemes:
+  - lex.es.coche
+  - lex.es.rojo
+- id: sent.es.0166
+  text: La canción es bonita.
+  translations:
+  - The song is pretty.
+- id: sent.es.0167
+  text: El problema es grave.
+  translations:
+  - The problem is serious.
+  notes: masculine of Greek origin
+- id: sent.es.0168
+  text: La mano izquierda.
+  translations:
+  - The left hand.
+  notes: 'exception: feminine ending in -o'
+  lexemes:
+  - lex.es.mano
+  - lex.es.izquierda
+- id: sent.es.0169
+  text: Necesito un bolígrafo.
+  translations:
+  - I need a pen.
+  lexemes:
+  - lex.es.boligrafo
+- id: sent.es.0170
+  text: Hay una farmacia cerca.
+  translations:
+  - There is a pharmacy nearby.
+  lexemes:
+  - lex.es.farmacia
+  - lex.es.cerca
+- id: sent.es.0171
+  text: Tiene unas ideas muy buenas.
+  translations:
+  - She has a few very good ideas.
+- id: sent.es.0172
+  text: Es una arquitecta famosa.
+  translations:
+  - She is a famous architect.
+  notes: article used to characterize a person
+- id: sent.es.0173
+  text: Mi madre cocina muy bien.
+  translations:
+  - My mother cooks very well.
+  lexemes:
+  - lex.es.madre
+  - lex.es.cocina
+- id: sent.es.0174
+  text: Mi padre trabaja en un banco.
+  translations:
+  - My father works in a bank.
+  lexemes:
+  - lex.es.padre
+  - lex.es.banco
+- id: sent.es.0175
+  text: Tengo un hermano mayor.
+  translations:
+  - I have an older brother.
+  lexemes:
+  - lex.es.hermano
+  - lex.es.mayor
+- id: sent.es.0176
+  text: Mi hermana estudia medicina.
+  translations:
+  - My sister studies medicine.
+  lexemes:
+  - lex.es.hermana
+- id: sent.es.0177
+  text: Su hijo juega al fútbol.
+  translations:
+  - His son plays soccer.
+  lexemes:
+  - lex.es.hijo
+- id: sent.es.0178
+  text: Mi hija tiene cinco años.
+  translations:
+  - My daughter is five years old.
+  lexemes:
+  - lex.es.hija
+  - lex.es.cinco
+- id: sent.es.0179
+  text: Mi abuelo cuenta muchas historias.
+  translations:
+  - My grandfather tells many stories.
+  lexemes:
+  - lex.es.abuelo
+- id: sent.es.0180
+  text: Mi abuela teje bufandas.
+  translations:
+  - My grandmother knits scarves.
+  lexemes:
+  - lex.es.abuela
+- id: sent.es.0181
+  text: Mi tío vive en Madrid.
+  translations:
+  - My uncle lives in Madrid.
+  lexemes:
+  - lex.es.tio
+- id: sent.es.0182
+  text: Juego con mis primos los domingos.
+  translations:
+  - I play with my cousins on Sundays.
+- id: sent.es.0183
+  text: Mi esposo se llama Luis.
+  translations:
+  - My husband is Luis.
+  lexemes:
+  - lex.es.esposo
+- id: sent.es.0184
+  text: Mi sobrino cumple tres años.
+  translations:
+  - My nephew is three years old.
+  lexemes:
+  - lex.es.sobrino
+  - lex.es.tres
+- id: sent.es.0185
+  text: Mi hermano es muy alto.
+  translations:
+  - My brother is very tall.
+  lexemes:
+  - lex.es.hermano
+  - lex.es.alto
+- id: sent.es.0186
+  text: Ella es baja pero rápida.
+  translations:
+  - She is short but fast.
+- id: sent.es.0187
+  text: El gato está un poco gordo.
+  translations:
+  - The cat is a bit fat.
+  lexemes:
+  - lex.es.gordo
+- id: sent.es.0188
+  text: Es delgado como su padre.
+  translations:
+  - He is thin like his father.
+  lexemes:
+  - lex.es.delgado
+  - lex.es.padre
+- id: sent.es.0189
+  text: La profesora es muy joven.
+  translations:
+  - The teacher is very young.
+  lexemes:
+  - lex.es.joven
+- id: sent.es.0190
+  text: Mi abuela es mayor pero activa.
+  translations:
+  - My grandmother is old but active.
+  lexemes:
+  - lex.es.abuela
+  - lex.es.mayor
+- id: sent.es.0191
+  text: ¡Qué guapo estás hoy!
+  translations:
+  - You are handsome today!
+  lexemes:
+  - lex.es.guapo
+  - lex.es.hoy
+- id: sent.es.0192
+  text: Ese edificio es muy feo.
+  translations:
+  - That building is very ugly.
+  lexemes:
+  - lex.es.feo
+- id: sent.es.0193
+  text: El niño rubio corre rápido.
+  translations:
+  - The blonde boy runs fast.
+  lexemes:
+  - lex.es.rubio
+- id: sent.es.0194
+  text: Mi amiga es morena y alta.
+  translations:
+  - My friend is dark-haired and tall.
+- id: sent.es.0195
+  text: Tiene el pelo largo y liso.
+  translations:
+  - He has long and straight hair.
+  lexemes:
+  - lex.es.pelo
+- id: sent.es.0196
+  text: Sus ojos son de color verde.
+  translations:
+  - His eyes are green.
+  lexemes:
+  - lex.es.ojos
+  - lex.es.verde
+- id: sent.es.0197
+  text: Tengo una camiseta roja.
+  translations:
+  - I have a red t-shirt.
+  lexemes:
+  - lex.es.camiseta
+- id: sent.es.0198
+  text: El coche es azul.
+  translations:
+  - The car is blue.
+  lexemes:
+  - lex.es.coche
+  - lex.es.azul
+- id: sent.es.0199
+  text: La puerta es verde.
+  translations:
+  - The door is green.
+  lexemes:
+  - lex.es.verde
+- id: sent.es.0200
+  text: El lápiz amarillo está aquí.
+  translations:
+  - The yellow pencil is here.
+  lexemes:
+  - lex.es.lapiz
+  - lex.es.amarillo
+  - lex.es.aqui
+- id: sent.es.0201
+  text: Llevo zapatos negros.
+  translations:
+  - I wear black shoes.
+  lexemes:
+  - lex.es.zapatos
+- id: sent.es.0202
+  text: La camisa es blanca.
+  translations:
+  - The shirt is white.
+  lexemes:
+  - lex.es.camisa
+- id: sent.es.0203
+  text: El cielo está gris.
+  translations:
+  - The sky is gray.
+  lexemes:
+  - lex.es.gris
+- id: sent.es.0204
+  text: La mesa es marrón.
+  translations:
+  - The table is brown.
+  lexemes:
+  - lex.es.mesa
+  - lex.es.marron
+- id: sent.es.0205
+  text: Tengo una mochila naranja.
+  translations:
+  - I have an orange backpack.
+  lexemes:
+  - lex.es.naranja
+- id: sent.es.0206
+  text: Su vestido es rosa.
+  translations:
+  - Her dress is pink.
+  lexemes:
+  - lex.es.vestido
+  - lex.es.rosa
+- id: sent.es.0207
+  text: Me duele la cabeza.
+  translations:
+  - My head hurts.
+  lexemes:
+  - lex.es.cabeza
+- id: sent.es.0208
+  text: Tiene la cara redonda.
+  translations:
+  - She has a round face.
+  lexemes:
+  - lex.es.cara
+- id: sent.es.0209
+  text: Tengo los ojos verdes.
+  translations:
+  - I have green eyes.
+  lexemes:
+  - lex.es.ojos
+- id: sent.es.0210
+  text: Me duele la oreja.
+  translations:
+  - My ear hurts.
+  lexemes:
+  - lex.es.oreja
+- id: sent.es.0211
+  text: Tiene la nariz pequeña.
+  translations:
+  - She has a small nose.
+  lexemes:
+  - lex.es.nariz
+- id: sent.es.0212
+  text: Abre la boca, por favor.
+  translations:
+  - Open your mouth, please.
+  lexemes:
+  - lex.es.boca
+  - lex.es.por-favor
+- id: sent.es.0213
+  text: Levanta la mano.
+  translations:
+  - Lift your hand.
+  lexemes:
+  - lex.es.mano
+- id: sent.es.0214
+  text: Me duele el brazo.
+  translations:
+  - My arm hurts.
+  lexemes:
+  - lex.es.brazo
+- id: sent.es.0215
+  text: Tiene las piernas largas.
+  translations:
+  - She has long legs.
+- id: sent.es.0216
+  text: Me duele el pie.
+  translations:
+  - My foot hurts.
+  lexemes:
+  - lex.es.pie
+- id: sent.es.0217
+  text: Llevo una camiseta azul.
+  translations:
+  - I wear a blue t-shirt.
+  lexemes:
+  - lex.es.camiseta
+  - lex.es.azul
+- id: sent.es.0218
+  text: Los pantalones son negros.
+  translations:
+  - The pants are black.
+  lexemes:
+  - lex.es.pantalones
+- id: sent.es.0219
+  text: El vestido es rojo.
+  translations:
+  - The dress is red.
+  lexemes:
+  - lex.es.vestido
+  - lex.es.rojo
+- id: sent.es.0220
+  text: La falda es verde.
+  translations:
+  - The skirt is green.
+  lexemes:
+  - lex.es.falda
+  - lex.es.verde
+- id: sent.es.0221
+  text: Necesito zapatos nuevos.
+  translations:
+  - I need new shoes.
+  lexemes:
+  - lex.es.zapatos
+- id: sent.es.0222
+  text: Uso abrigo en invierno.
+  translations:
+  - I wear a coat in winter.
+  lexemes:
+  - lex.es.abrigo
+  - lex.es.invierno
+- id: sent.es.0223
+  text: La chaqueta está en la silla.
+  translations:
+  - The jacket is on the chair.
+  lexemes:
+  - lex.es.chaqueta
+  - lex.es.silla
+- id: sent.es.0224
+  text: Lleva un sombrero marrón.
+  translations:
+  - I wear a brown hat.
+  lexemes:
+  - lex.es.sombrero
+  - lex.es.marron
+- id: sent.es.0225
+  text: Mis calcetines son grises.
+  translations:
+  - My socks are gray.
+  lexemes:
+  - lex.es.calcetines
+- id: sent.es.0226
+  text: Quería [producto], por favor.
+  translations:
+  - I would like [product], please.
+  notes: 'Ask for something in a store. Register: neutral.'
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0227
+  text: ¿Cuánto cuesta esto?
+  translations:
+  - How much does this cost?
+  notes: 'Ask the price. Register: neutral.'
+- id: sent.es.0228
+  text: ¿Tienen esto en [color/talla]?
+  translations:
+  - Do you have this in [color/size]?
+  notes: 'Ask about availability. Register: neutral.'
+- id: sent.es.0229
+  text: Me lo llevo.
+  translations:
+  - I'll take it.
+  notes: 'Decide to buy something. Register: neutral.'
+- id: sent.es.0230
+  text: Solo estoy mirando, gracias.
+  translations:
+  - I'm just looking, thanks.
+  notes: 'Say to the shopkeeper that you''re only looking. Register: neutral.'
+  lexemes:
+  - lex.es.gracias
+- id: sent.es.0231
+  text: ¿Me lo puedo probar?
+  translations:
+  - Can I try it on?
+  notes: 'Ask to try clothes. Register: neutral.'
+- id: sent.es.0232
+  text: Me queda grande / pequeño.
+  translations:
+  - It's too big / too small.
+  notes: 'Explain a size problem. Register: neutral.'
+- id: sent.es.0233
+  text: Es demasiado caro.
+  translations:
+  - It's too expensive.
+  notes: 'Say that something is expensive. Register: neutral.'
+- id: sent.es.0234
+  text: ¿Puedo pagar con tarjeta?
+  translations:
+  - Can I pay by card?
+  notes: 'Ask about payment methods. Register: neutral.'
+- id: sent.es.0235
+  text: ¿Me da una bolsa, por favor?
+  translations:
+  - Can I have a bag, please?
+  notes: 'Ask for a bag. Register: neutral.'
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0236
+  text: ¿Me puede dar un recibo?
+  translations:
+  - Can I have a receipt?
+  notes: 'Ask for a receipt. Register: neutral.'
+- id: sent.es.0237
+  text: ¿Tienen más modelos?
+  translations:
+  - Do you have more models?
+  notes: 'Ask about more options. Register: neutral.'
+- id: sent.es.0238
+  text: Prefiero el azul.
+  translations:
+  - I prefer blue.
+  notes: 'Indicate a color preference. Register: neutral.'
+  lexemes:
+  - lex.es.azul
+- id: sent.es.0239
+  text: Mi casa es pequeña.
+  translations:
+  - My house is small.
+  lexemes:
+  - lex.es.casa
+- id: sent.es.0240
+  text: ¿Dónde están tus llaves?
+  translations:
+  - Where are your keys?
+- id: sent.es.0241
+  text: Nuestra profesora es de Chile.
+  translations:
+  - Our teacher is from Chile.
+- id: sent.es.0242
+  text: Sus hijos son muy educados.
+  translations:
+  - Their children are very educated.
+  notes: ambiguous
+- id: sent.es.0243
+  text: Un perro negro.
+  translations:
+  - A black dog.
+  lexemes:
+  - lex.es.negro
+- id: sent.es.0244
+  text: Una chica inteligente.
+  translations:
+  - A smart girl.
+- id: sent.es.0245
+  text: Los edificios altos.
+  translations:
+  - The tall buildings.
+- id: sent.es.0246
+  text: Es un buen amigo.
+  translations:
+  - He is a good friend.
+  notes: apocopated form of bueno
+  lexemes:
+  - lex.es.amigo
+- id: sent.es.0247
+  text: Este libro es muy interesante.
+  translations:
+  - This book is very interesting.
+  notes: close to the speaker
+  lexemes:
+  - lex.es.libro
+- id: sent.es.0248
+  text: Esa casa de ahí es de mi tía.
+  translations:
+  - That house over there is my aunt's.
+  notes: medium distance
+  lexemes:
+  - lex.es.casa
+- id: sent.es.0249
+  text: Aquel edificio es el más alto de la ciudad.
+  translations:
+  - That building over there is the tallest in the city.
+  notes: far from both
+  lexemes:
+  - lex.es.alto
+- id: sent.es.0250
+  text: ¿Qué es esto?
+  translations:
+  - What is this?
+  notes: neutral form
+- id: sent.es.0251
+  text: Eso que me cuentas es increíble.
+  translations:
+  - That which I tell you is incredible.
+  notes: neutral, used to refer to an idea
+- id: sent.es.0252
+  text: Me despierto a las siete.
+  translations:
+  - I wake up at seven.
+  lexemes:
+  - lex.es.siete
+- id: sent.es.0253
+  text: Me levanto temprano cada día.
+  translations:
+  - I get up early every day.
+- id: sent.es.0254
+  text: Me ducho antes de desayunar.
+  translations:
+  - I shower before breakfast.
+  lexemes:
+  - lex.es.desayunar
+- id: sent.es.0255
+  text: Desayuno café con tostadas.
+  translations:
+  - I have breakfast with coffee and toast.
+- id: sent.es.0256
+  text: Me visto rápido por las mañanas.
+  translations:
+  - I get dressed quickly in the mornings.
+- id: sent.es.0257
+  text: Trabajo hasta las cinco.
+  translations:
+  - I work until five.
+  lexemes:
+  - lex.es.trabajo
+  - lex.es.cinco
+- id: sent.es.0258
+  text: Almuerzo a las dos de la tarde.
+  translations:
+  - I have lunch at two in the afternoon.
+  lexemes:
+  - lex.es.dos
+  - lex.es.tarde
+- id: sent.es.0259
+  text: Vuelvo a casa después del trabajo.
+  translations:
+  - I go back home after work.
+  lexemes:
+  - lex.es.casa
+  - lex.es.trabajo
+- id: sent.es.0260
+  text: Cenamos juntos en familia.
+  translations:
+  - We eat dinner together as a family.
+  lexemes:
+  - lex.es.familia
+- id: sent.es.0261
+  text: Me acuesto a las diez.
+  translations:
+  - I go to bed at ten.
+  lexemes:
+  - lex.es.diez
+- id: sent.es.0262
+  text: Leo un poco antes de dormir.
+  translations:
+  - I read a little before sleeping.
+- id: sent.es.0263
+  text: Los domingos descanso todo el día.
+  translations:
+  - I rest all day on Sundays.
+- id: sent.es.0264
+  text: ¿Qué hora es?
+  translations:
+  - What time is it?
+  lexemes:
+  - lex.es.hora
+  notes: 'Ask the time. Register: neutral.'
+- id: sent.es.0265
+  text: Faltan cinco minutos para las tres.
+  translations:
+  - Five minutes are left until three.
+  lexemes:
+  - lex.es.cinco
+  - lex.es.tres
+- id: sent.es.0266
+  text: Espera un segundo, por favor.
+  translations:
+  - Wait a second, please.
+  lexemes:
+  - lex.es.segundo
+  - lex.es.por-favor
+- id: sent.es.0267
+  text: Mi reloj marca las doce.
+  translations:
+  - My clock shows twelve.
+  lexemes:
+  - lex.es.reloj
+  - lex.es.doce
+- id: sent.es.0268
+  text: La clase es por la mañana.
+  translations:
+  - The class is in the morning.
+  lexemes:
+  - lex.es.manana
+  - lex.es.manana-2
+- id: sent.es.0269
+  text: Nos vemos esta tarde.
+  translations:
+  - See you this afternoon.
+  lexemes:
+  - lex.es.tarde
+- id: sent.es.0270
+  text: Salimos por la noche.
+  translations:
+  - We go out at night.
+  lexemes:
+  - lex.es.noche
+- id: sent.es.0271
+  text: El almuerzo es al mediodía.
+  translations:
+  - Lunch is at noon.
+  lexemes:
+  - lex.es.mediodia
+- id: sent.es.0272
+  text: Llegamos a medianoche.
+  translations:
+  - We arrive at midnight.
+  lexemes:
+  - lex.es.medianoche
+- id: sent.es.0273
+  text: Son las ocho en punto.
+  translations:
+  - It is eight exactly.
+  lexemes:
+  - lex.es.ocho
+  - lex.es.en-punto
+- id: sent.es.0274
+  text: Es la una y media.
+  translations:
+  - It is one-thirty.
+  lexemes:
+  - lex.es.y-media
+- id: sent.es.0275
+  text: Quedamos a las cinco y cuarto.
+  translations:
+  - We meet at five fifteen.
+  lexemes:
+  - lex.es.cinco
+  - lex.es.y-cuarto
+- id: sent.es.0276
+  text: Es la una.
+  translations:
+  - It's one o'clock.
+  notes: 'Say the time exactly (1). Register: neutral.'
+- id: sent.es.0277
+  text: Son las [hora].
+  translations:
+  - It is [time].
+  notes: 'Say the time exactly. Register: neutral.'
+  lexemes:
+  - lex.es.hora
+- id: sent.es.0278
+  text: Son las [hora] y media.
+  translations:
+  - It is half past [time].
+  notes: 'Say the time and a half. Register: neutral.'
+  lexemes:
+  - lex.es.hora
+  - lex.es.y-media
+- id: sent.es.0279
+  text: Son las [hora] y cuarto.
+  translations:
+  - It is a quarter past [time].
+  notes: 'Say the time and a quarter. Register: neutral.'
+  lexemes:
+  - lex.es.hora
+  - lex.es.y-cuarto
+- id: sent.es.0280
+  text: Son las [hora] menos cuarto.
+  translations:
+  - It is a quarter to [time].
+  notes: 'Say the time minus a quarter. Register: neutral.'
+  lexemes:
+  - lex.es.hora
+- id: sent.es.0281
+  text: La reunión es a las [hora].
+  translations:
+  - The meeting is at [time].
+  notes: 'Indicate a scheduled time. Register: neutral.'
+  lexemes:
+  - lex.es.hora
+- id: sent.es.0282
+  text: ¿Cuánto cuesta?
+  translations:
+  - How much does it cost?
+  notes: 'Ask the price. Register: neutral.'
+- id: sent.es.0283
+  text: Cuesta [cantidad] euros.
+  translations:
+  - It costs [amount] euros.
+  notes: 'Say a price. Register: neutral.'
+- id: sent.es.0284
+  text: ¿Me trae la cuenta, por favor?
+  translations:
+  - Can I have the check, please?
+  notes: 'Ask for the check at a bar or restaurant. Register: neutral.'
+  lexemes:
+  - lex.es.por-favor
+- id: sent.es.0285
+  text: Son [cantidad] euros con [céntimos].
+  translations:
+  - It is [amount] euros and [cents].
+  notes: 'Give an exact price. Register: neutral.'
+- id: sent.es.0286
+  text: ¿Aceptan tarjeta?
+  translations:
+  - Do you accept cards?
+  notes: 'Ask if you can pay by card. Register: neutral.'
+- id: sent.es.0287
+  text: Hablo español e inglés.
+  translations:
+  - I speak Spanish and English.
+  lexemes:
+  - lex.es.espanol
+  - lex.es.ingles
+- id: sent.es.0288
+  text: ¿Comes en casa hoy?
+  translations:
+  - Are you eating at home today?
+  lexemes:
+  - lex.es.casa
+  - lex.es.hoy
+- id: sent.es.0289
+  text: Vivimos en el centro.
+  translations:
+  - We live in the center.
+- id: sent.es.0290
+  text: Mis padres no trabajan los fines de semana.
+  translations:
+  - My parents do not work on weekends.
+- id: sent.es.0291
+  text: Me levanto a las siete.
+  translations:
+  - I get up at seven.
+  lexemes:
+  - lex.es.siete
+- id: sent.es.0292
+  text: ¿A qué hora te acuestas?
+  translations:
+  - What time do you go to bed?
+  lexemes:
+  - lex.es.hora
+- id: sent.es.0293
+  text: Nos duchamos por la mañana.
+  translations:
+  - We shower in the morning.
+  lexemes:
+  - lex.es.manana
+  - lex.es.manana-2
+- id: sent.es.0294
+  text: Ella se llama Carmen.
+  translations:
+  - She is called Carmen.
+- id: sent.es.0295
+  text: ¿Qué hora es? - Son las tres y media.
+  translations:
+  - What time is it? - It is three thirty.
+  lexemes:
+  - lex.es.hora
+  - lex.es.tres
+  - lex.es.y-media
+- id: sent.es.0296
+  text: La clase empieza a las nueve.
+  translations:
+  - The class starts at nine.
+  lexemes:
+  - lex.es.nueve
+- id: sent.es.0297
+  text: Son las dos menos cuarto.
+  translations:
+  - It is two forty-five.
+  lexemes:
+  - lex.es.dos
+- id: sent.es.0298
+  text: Es la una en punto.
+  translations:
+  - It is one o'clock sharp.
+  lexemes:
+  - lex.es.en-punto
+- id: sent.es.0299
+  text: Un vaso de agua, por favor.
+  translations:
+  - A glass of water, please.
+  lexemes:
+  - lex.es.agua
+  - lex.es.por-favor
+- id: sent.es.0300
+  text: El pan está recién horneado.
+  translations:
+  - The bread is freshly baked.
+  lexemes:
+  - lex.es.pan
+- id: sent.es.0301
+  text: Bebo leche en el desayuno.
+  translations:
+  - I drink milk at breakfast.
+  lexemes:
+  - lex.es.leche
+- id: sent.es.0302
+  text: Me gusta el queso manchego.
+  translations:
+  - I like manchego cheese.
+  lexemes:
+  - lex.es.queso
+- id: sent.es.0303
+  text: La carne asada está deliciosa.
+  translations:
+  - The grilled meat is delicious.
+  lexemes:
+  - lex.es.carne
+- id: sent.es.0304
+  text: El pescado fresco es muy sano.
+  translations:
+  - The fresh fish is very healthy.
+  lexemes:
+  - lex.es.pescado
+- id: sent.es.0305
+  text: Como fruta todos los días.
+  translations:
+  - I eat fruit every day.
+  lexemes:
+  - lex.es.fruta
+- id: sent.es.0306
+  text: La verdura es buena para la salud.
+  translations:
+  - The vegetable is good for your health.
+  lexemes:
+  - lex.es.verdura
+- id: sent.es.0307
+  text: La paella lleva arroz.
+  translations:
+  - The paella contains rice.
+  lexemes:
+  - lex.es.arroz
+- id: sent.es.0308
+  text: Una copa de vino tinto.
+  translations:
+  - A glass of red wine.
+  lexemes:
+  - lex.es.vino
+- id: sent.es.0309
+  text: Una cerveza bien fría.
+  translations:
+  - A cold beer.
+  lexemes:
+  - lex.es.cerveza
+- id: sent.es.0310
+  text: Dos huevos fritos para el desayuno.
+  translations:
+  - Two fried eggs for breakfast.
+  lexemes:
+  - lex.es.dos
+- id: sent.es.0311
+  text: Vamos al cine esta noche.
+  translations:
+  - We go to the cinema tonight.
+  lexemes:
+  - lex.es.cine
+  - lex.es.noche
+- id: sent.es.0312
+  text: La obra de teatro fue magnífica.
+  translations:
+  - The play was magnificent.
+  lexemes:
+  - lex.es.teatro
+- id: sent.es.0313
+  text: Paseamos por el parque.
+  translations:
+  - We walk in the park.
+  lexemes:
+  - lex.es.parque
+- id: sent.es.0314
+  text: En verano vamos a la playa.
+  translations:
+  - In summer we go to the beach.
+  lexemes:
+  - lex.es.verano
+  - lex.es.playa
+- id: sent.es.0315
+  text: Hago deporte tres veces por semana.
+  translations:
+  - I do sport three times a week.
+  lexemes:
+  - lex.es.deporte
+  - lex.es.tres
+- id: sent.es.0316
+  text: Escucho música mientras estudio.
+  translations:
+  - I listen to music while I study.
+  lexemes:
+  - lex.es.musica
+- id: sent.es.0317
+  text: Me gusta leer novelas.
+  translations:
+  - I like to read novels.
+  lexemes:
+  - lex.es.leer
+- id: sent.es.0318
+  text: Bailamos salsa los viernes.
+  translations:
+  - We dance salsa on Fridays.
+  lexemes:
+  - lex.es.viernes
+- id: sent.es.0319
+  text: Corro cinco kilómetros cada mañana.
+  translations:
+  - I run five kilometers every morning.
+  lexemes:
+  - lex.es.cinco
+  - lex.es.manana
+  - lex.es.manana-2
+- id: sent.es.0320
+  text: Nado en la piscina municipal.
+  translations:
+  - I swim in the municipal pool.
+- id: sent.es.0321
+  text: Viajamos a Italia el próximo mes.
+  translations:
+  - We travel to Italy next month.
+- id: sent.es.0322
+  text: Me gusta descansar los fines de semana.
+  translations:
+  - I like to rest on weekends.
+  lexemes:
+  - lex.es.descansar
+- id: sent.es.0323
+  text: Me gusta el café.
+  translations:
+  - I like coffee.
+- id: sent.es.0324
+  text: ¿Te gustan las películas de terror?
+  translations:
+  - Do you like horror movies?
+- id: sent.es.0325
+  text: A ella le gusta viajar.
+  translations:
+  - She likes to travel.
+  lexemes:
+  - lex.es.viajar
+- id: sent.es.0326
+  text: Nos encanta la música latina.
+  translations:
+  - We love Latin music.
+  notes: same structure as gustar
+  lexemes:
+  - lex.es.musica
+- id: sent.es.0327
+  text: '- Me gusta leer. - A mí también.'
+  translations:
+  - I like reading. - To me also.
+  lexemes:
+  - lex.es.leer
+- id: sent.es.0328
+  text: '- No he ido al cine. - Yo tampoco.'
+  translations:
+  - I have not gone to the cinema. - Neither.
+  lexemes:
+  - lex.es.cine
+- id: sent.es.0329
+  text: Ella también habla francés.
+  translations:
+  - She also speaks French.
+  lexemes:
+  - lex.es.frances
+- id: sent.es.0330
+  text: Él tampoco sabe la respuesta.
+  translations:
+  - He also does not know the answer.
+  lexemes:
+  - lex.es.respuesta
+- id: sent.es.0331
+  text: La película es muy interesante.
+  translations:
+  - The movie is very interesting.
+- id: sent.es.0332
+  text: Tengo mucha hambre.
+  translations:
+  - I am very hungry.
+- id: sent.es.0333
+  text: Estudia mucho todos los días.
+  translations:
+  - He studies a lot every day.
+- id: sent.es.0334
+  text: Este diccionario es mucho mejor.
+  translations:
+  - This dictionary is much better.
+  notes: comparative
+- id: sent.es.0335
+  text: Voy al supermercado cada sábado.
+  translations:
+  - I go to the supermarket every Saturday.
+  lexemes:
+  - lex.es.supermercado
+  - lex.es.sabado
+- id: sent.es.0336
+  text: La farmacia está abierta hasta tarde.
+  translations:
+  - The pharmacy is open until late.
+  lexemes:
+  - lex.es.farmacia
+  - lex.es.tarde
+- id: sent.es.0337
+  text: El hospital está en el centro.
+  translations:
+  - The hospital is in the center.
+  lexemes:
+  - lex.es.hospital
+- id: sent.es.0338
+  text: Tengo que ir al banco a sacar dinero.
+  translations:
+  - I have to go to the bank to get money.
+  lexemes:
+  - lex.es.banco
+  - lex.es.dinero
+- id: sent.es.0339
+  text: La estación de tren está lejos.
+  translations:
+  - The train station is far away.
+  lexemes:
+  - lex.es.estacion
+  - lex.es.tren
+  - lex.es.lejos
+- id: sent.es.0340
+  text: Llegamos al aeropuerto con tiempo.
+  translations:
+  - We arrive at the airport on time.
+  lexemes:
+  - lex.es.aeropuerto
+  - lex.es.tiempo
+- id: sent.es.0341
+  text: El museo abre los domingos.
+  translations:
+  - The museum opens on Sundays.
+  lexemes:
+  - lex.es.museo
+- id: sent.es.0342
+  text: Cenamos en un restaurante italiano.
+  translations:
+  - We have dinner in an Italian restaurant.
+  lexemes:
+  - lex.es.restaurante
+  - lex.es.italiano
+- id: sent.es.0343
+  text: Estudio en la biblioteca municipal.
+  translations:
+  - I study at the municipal library.
+  lexemes:
+  - lex.es.biblioteca
+- id: sent.es.0344
+  text: La iglesia está en la plaza.
+  translations:
+  - The church is in the square.
+  lexemes:
+  - lex.es.iglesia
+  - lex.es.plaza
+- id: sent.es.0345
+  text: La plaza mayor es muy bonita.
+  translations:
+  - The main square is very pretty.
+  lexemes:
+  - lex.es.plaza
+  - lex.es.mayor
+- id: sent.es.0346
+  text: Vivo en una calle tranquila.
+  translations:
+  - I live on a quiet street.
+  lexemes:
+  - lex.es.calle
+- id: sent.es.0347
+  text: Gire a la derecha en la esquina.
+  translations:
+  - Turn right at the corner.
+  lexemes:
+  - lex.es.derecha
+  - lex.es.esquina
+- id: sent.es.0348
+  text: El banco está a la izquierda.
+  translations:
+  - The bank is on the left.
+  lexemes:
+  - lex.es.banco
+  - lex.es.izquierda
+- id: sent.es.0349
+  text: Siga recto hasta el semáforo.
+  translations:
+  - Go straight until the traffic light.
+  lexemes:
+  - lex.es.recto
+  - lex.es.semaforo
+- id: sent.es.0350
+  text: El metro está muy cerca.
+  translations:
+  - The subway is very close.
+  lexemes:
+  - lex.es.metro
+  - lex.es.cerca
+- id: sent.es.0351
+  text: El aeropuerto está lejos.
+  translations:
+  - The airport is far away.
+  lexemes:
+  - lex.es.aeropuerto
+  - lex.es.lejos
+- id: sent.es.0352
+  text: La tienda está aquí mismo.
+  translations:
+  - The store is right here.
+  lexemes:
+  - lex.es.aqui
+- id: sent.es.0353
+  text: El museo está allí, al fondo.
+  translations:
+  - The museum is there, at the back.
+  lexemes:
+  - lex.es.museo
+  - lex.es.alli
+- id: sent.es.0354
+  text: Cruce la calle con cuidado.
+  translations:
+  - Cross the street carefully.
+  lexemes:
+  - lex.es.calle
+- id: sent.es.0355
+  text: Doble en la próxima esquina.
+  translations:
+  - Turn at the next corner.
+  lexemes:
+  - lex.es.esquina
+- id: sent.es.0356
+  text: Siga esta calle hasta el final.
+  translations:
+  - Follow this street until the end.
+  lexemes:
+  - lex.es.calle
+- id: sent.es.0357
+  text: La farmacia está en la esquina.
+  translations:
+  - The pharmacy is on the corner.
+  lexemes:
+  - lex.es.farmacia
+  - lex.es.esquina
+- id: sent.es.0358
+  text: Pare en el semáforo en rojo.
+  translations:
+  - Wait at the red light.
+  lexemes:
+  - lex.es.semaforo
+  - lex.es.rojo
+- id: sent.es.0359
+  text: Mi casa está cerca del centro.
+  translations:
+  - My house is near the center.
+  lexemes:
+  - lex.es.casa
+  - lex.es.cerca
+- id: sent.es.0360
+  text: Vivo en un piso pequeño.
+  translations:
+  - I live in a small apartment.
+  lexemes:
+  - lex.es.piso
+- id: sent.es.0361
+  text: Mi habitación es grande.
+  translations:
+  - My room is big.
+  lexemes:
+  - lex.es.habitacion
+- id: sent.es.0362
+  text: La cocina está limpia.
+  translations:
+  - The kitchen is clean.
+  lexemes:
+  - lex.es.cocina
+- id: sent.es.0363
+  text: El baño está al fondo.
+  translations:
+  - The bathroom is at the back.
+  lexemes:
+  - lex.es.bano
+- id: sent.es.0364
+  text: Vemos la tele en el salón.
+  translations:
+  - We watch TV in the living room.
+  lexemes:
+  - lex.es.salon
+- id: sent.es.0365
+  text: El dormitorio tiene una cama.
+  translations:
+  - The bedroom has a bed.
+  lexemes:
+  - lex.es.dormitorio
+  - lex.es.cama
+- id: sent.es.0366
+  text: La mesa está en la cocina.
+  translations:
+  - The table is in the kitchen.
+  lexemes:
+  - lex.es.mesa
+  - lex.es.cocina
+- id: sent.es.0367
+  text: Hay cuatro sillas.
+  translations:
+  - There are four chairs.
+  lexemes:
+  - lex.es.cuatro
+- id: sent.es.0368
+  text: La cama es cómoda.
+  translations:
+  - The bed is comfortable.
+  lexemes:
+  - lex.es.cama
+- id: sent.es.0369
+  text: Disculpe, ¿dónde está [lugar]?
+  translations:
+  - Excuse me, where is [place]?
+  notes: 'Ask for a location. Register: formal.'
+- id: sent.es.0370
+  text: ¿Cómo se va a [lugar]?
+  translations:
+  - How do you get to [place]?
+  notes: 'Ask for directions. Register: neutral.'
+- id: sent.es.0371
+  text: ¿Está lejos de aquí?
+  translations:
+  - Is it far from here?
+  notes: 'Ask about the distance. Register: neutral.'
+  lexemes:
+  - lex.es.lejos
+  - lex.es.aqui
+- id: sent.es.0372
+  text: Gira a la derecha.
+  translations:
+  - Turn right.
+  notes: 'Give directions. Register: neutral.'
+  lexemes:
+  - lex.es.derecha
+- id: sent.es.0373
+  text: Gira a la izquierda.
+  translations:
+  - Turn left.
+  notes: 'Give directions. Register: neutral.'
+  lexemes:
+  - lex.es.izquierda
+- id: sent.es.0374
+  text: Sigue todo recto.
+  translations:
+  - Go straight.
+  notes: 'Give directions. Register: neutral.'
+  lexemes:
+  - lex.es.recto
+- id: sent.es.0375
+  text: Está a la derecha.
+  translations:
+  - It is to the right.
+  notes: 'Describe a location. Register: neutral.'
+  lexemes:
+  - lex.es.derecha
+- id: sent.es.0376
+  text: Está a la izquierda.
+  translations:
+  - It is to the left.
+  notes: 'Describe a location. Register: neutral.'
+  lexemes:
+  - lex.es.izquierda
+- id: sent.es.0377
+  text: Está al lado de [lugar].
+  translations:
+  - It is next to [place].
+  notes: 'Describe a relative location. Register: neutral.'
+- id: sent.es.0378
+  text: Está enfrente de [lugar].
+  translations:
+  - It is in front of [place].
+  notes: 'Describe a relative location. Register: neutral.'
+- id: sent.es.0379
+  text: Está cerca de [lugar].
+  translations:
+  - It is near [place].
+  notes: 'Describe proximity. Register: neutral.'
+  lexemes:
+  - lex.es.cerca
+- id: sent.es.0380
+  text: Cruza la calle.
+  translations:
+  - Cross the street.
+  notes: 'Give directions. Register: neutral.'
+  lexemes:
+  - lex.es.calle
+- id: sent.es.0381
+  text: Toma la primera a la derecha.
+  translations:
+  - Take the first right.
+  notes: 'Give precise directions. Register: neutral.'
+  lexemes:
+  - lex.es.derecha
+- id: sent.es.0382
+  text: Está a cinco minutos andando.
+  translations:
+  - It is a five-minute walk away.
+  notes: 'Indicate distance in time. Register: neutral.'
+  lexemes:
+  - lex.es.cinco
+- id: sent.es.0383
+  text: ¿Dónde está el supermercado?
+  translations:
+  - Where is the supermarket?
+  lexemes:
+  - lex.es.supermercado
+- id: sent.es.0384
+  text: Estoy muy contento hoy.
+  translations:
+  - I am very happy today.
+  lexemes:
+  - lex.es.hoy
+- id: sent.es.0385
+  text: Estamos aprendiendo español.
+  translations:
+  - We are learning Spanish.
+  lexemes:
+  - lex.es.espanol
+- id: sent.es.0386
+  text: La puerta está abierta.
+  translations:
+  - The door is open.
+- id: sent.es.0387
+  text: Hay una farmacia en la esquina.
+  translations:
+  - There is a pharmacy on the corner.
+  lexemes:
+  - lex.es.farmacia
+  - lex.es.esquina
+- id: sent.es.0388
+  text: ¿Hay leche en la nevera?
+  translations:
+  - Is there milk in the fridge?
+  lexemes:
+  - lex.es.leche
+- id: sent.es.0389
+  text: No hay muchas opciones.
+  translations:
+  - There are not many options.
+- id: sent.es.0390
+  text: En el parque hay niños jugando.
+  translations:
+  - In the park there are children playing.
+  lexemes:
+  - lex.es.parque
+- id: sent.es.0391
+  text: El gato está debajo de la mesa.
+  translations:
+  - The cat is under the table.
+  lexemes:
+  - lex.es.mesa
+- id: sent.es.0392
+  text: Hay un parque detrás del colegio.
+  translations:
+  - There is a park behind the school.
+  lexemes:
+  - lex.es.parque
+- id: sent.es.0393
+  text: Mi casa está entre la farmacia y el banco.
+  translations:
+  - My house is between the pharmacy and the bank.
+  lexemes:
+  - lex.es.casa
+  - lex.es.farmacia
+  - lex.es.banco
+- id: sent.es.0394
+  text: Las llaves están dentro del bolso.
+  translations:
+  - The keys are inside the bag.
+- id: sent.es.0395
+  text: Voy al trabajo en coche.
+  translations:
+  - I go to work by car.
+  lexemes:
+  - lex.es.trabajo
+  - lex.es.coche
+- id: sent.es.0396
+  text: Tomo el autobús número 12.
+  translations:
+  - I take the number 12 bus.
+  lexemes:
+  - lex.es.autobus
+- id: sent.es.0397
+  text: El tren sale a las ocho.
+  translations:
+  - The train leaves at eight.
+  lexemes:
+  - lex.es.tren
+  - lex.es.ocho
+- id: sent.es.0398
+  text: El metro es rápido y barato.
+  translations:
+  - The subway is fast and cheap.
+  lexemes:
+  - lex.es.metro
+- id: sent.es.0399
+  text: Viajamos en avión a Londres.
+  translations:
+  - We travel to London by plane.
+  lexemes:
+  - lex.es.avion
+- id: sent.es.0400
+  text: Voy al parque en bicicleta.
+  translations:
+  - I go to the park by bicycle.
+  lexemes:
+  - lex.es.parque
+  - lex.es.bicicleta
+- id: sent.es.0401
+  text: Tomamos un taxi al aeropuerto.
+  translations:
+  - We take a taxi to the airport.
+  lexemes:
+  - lex.es.taxi
+  - lex.es.aeropuerto
+- id: sent.es.0402
+  text: El barco zarpa al amanecer.
+  translations:
+  - The boat sets sail at dawn.
+  lexemes:
+  - lex.es.barco
+- id: sent.es.0403
+  text: Conduzco despacio por la ciudad.
+  translations:
+  - I drive slowly through the city.
+- id: sent.es.0404
+  text: Volamos a Buenos Aires mañana.
+  translations:
+  - We fly to Buenos Aires tomorrow.
+  lexemes:
+  - lex.es.manana
+  - lex.es.manana-2
+- id: sent.es.0405
+  text: Compré el billete de tren.
+  translations:
+  - I bought the train ticket.
+  lexemes:
+  - lex.es.billete
+  - lex.es.tren
+- id: sent.es.0406
+  text: La parada del autobús está cerca.
+  translations:
+  - The bus stop is near.
+  lexemes:
+  - lex.es.parada
+  - lex.es.autobus
+  - lex.es.cerca
+- id: sent.es.0407
+  text: Hoy hace mucho sol.
+  translations:
+  - It is very sunny today.
+  lexemes:
+  - lex.es.hoy
+  - lex.es.sol
+- id: sent.es.0408
+  text: La lluvia mojó las calles.
+  translations:
+  - The rain wet the streets.
+  lexemes:
+  - lex.es.lluvia
+- id: sent.es.0409
+  text: En la montaña hay nieve.
+  translations:
+  - There is snow in the mountains.
+  lexemes:
+  - lex.es.nieve
+- id: sent.es.0410
+  text: El viento sopla fuerte hoy.
+  translations:
+  - The wind is blowing strongly today.
+  lexemes:
+  - lex.es.viento
+  - lex.es.hoy
+- id: sent.es.0411
+  text: El cielo está lleno de nubes.
+  translations:
+  - The sky is full of clouds.
+- id: sent.es.0412
+  text: En verano hace mucho calor.
+  translations:
+  - It is very hot in summer.
+  lexemes:
+  - lex.es.verano
+  - lex.es.calor
+- id: sent.es.0413
+  text: El frío del invierno es intenso.
+  translations:
+  - The cold of winter is intense.
+  lexemes:
+  - lex.es.frio
+  - lex.es.invierno
+- id: sent.es.0414
+  text: La temperatura es de veinte grados.
+  translations:
+  - The temperature is twenty degrees.
+  lexemes:
+  - lex.es.temperatura
+  - lex.es.veinte
+- id: sent.es.0415
+  text: En primavera florecen las flores.
+  translations:
+  - In spring the flowers bloom.
+  lexemes:
+  - lex.es.primavera
+- id: sent.es.0416
+  text: El verano es ideal para la playa.
+  translations:
+  - Summer is ideal for the beach.
+  lexemes:
+  - lex.es.verano
+  - lex.es.playa
+- id: sent.es.0417
+  text: En otoño caen las hojas.
+  translations:
+  - In autumn the leaves fall.
+  lexemes:
+  - lex.es.otono
+- id: sent.es.0418
+  text: En invierno nieva en la sierra.
+  translations:
+  - It snows in the mountains in winter.
+  lexemes:
+  - lex.es.invierno
+- id: sent.es.0419
+  text: El lunes tengo clase.
+  translations:
+  - I have class on Monday.
+  lexemes:
+  - lex.es.lunes
+- id: sent.es.0420
+  text: El martes trabajo.
+  translations:
+  - I work on Tuesday.
+  lexemes:
+  - lex.es.martes
+  - lex.es.trabajo
+- id: sent.es.0421
+  text: El miércoles estudio.
+  translations:
+  - I study on Wednesday.
+  lexemes:
+  - lex.es.miercoles
+- id: sent.es.0422
+  text: El jueves voy al cine.
+  translations:
+  - I go to the cinema on Thursday.
+  lexemes:
+  - lex.es.jueves
+  - lex.es.cine
+- id: sent.es.0423
+  text: El viernes salgo.
+  translations:
+  - I go out on Friday.
+  lexemes:
+  - lex.es.viernes
+- id: sent.es.0424
+  text: El sábado descanso.
+  translations:
+  - I rest on Saturday.
+  lexemes:
+  - lex.es.sabado
+- id: sent.es.0425
+  text: El domingo visito a mi familia.
+  translations:
+  - I visit my family on Sunday.
+  lexemes:
+  - lex.es.domingo
+  - lex.es.familia
+- id: sent.es.0426
+  text: Mi cumpleaños es en enero.
+  translations:
+  - My birthday is in January.
+  lexemes:
+  - lex.es.enero
+- id: sent.es.0427
+  text: Febrero es corto.
+  translations:
+  - February is short.
+  lexemes:
+  - lex.es.febrero
+- id: sent.es.0428
+  text: En marzo empieza la primavera.
+  translations:
+  - Spring begins in March.
+  lexemes:
+  - lex.es.marzo
+  - lex.es.primavera
+- id: sent.es.0429
+  text: Viajo en abril.
+  translations:
+  - I travel in April.
+  lexemes:
+  - lex.es.abril
+- id: sent.es.0430
+  text: Mayo tiene buen tiempo.
+  translations:
+  - May has good weather.
+  lexemes:
+  - lex.es.mayo
+  - lex.es.tiempo
+- id: sent.es.0431
+  text: Termino el curso en junio.
+  translations:
+  - I finish the course in June.
+  lexemes:
+  - lex.es.junio
+- id: sent.es.0432
+  text: En julio hace calor.
+  translations:
+  - It is hot in July.
+  lexemes:
+  - lex.es.julio
+  - lex.es.calor
+- id: sent.es.0433
+  text: Tengo vacaciones en agosto.
+  translations:
+  - I have vacation in August.
+  lexemes:
+  - lex.es.agosto
+- id: sent.es.0434
+  text: Septiembre empieza pronto.
+  translations:
+  - September is coming soon.
+  lexemes:
+  - lex.es.septiembre
+- id: sent.es.0435
+  text: Trabajo mucho en octubre.
+  translations:
+  - I work a lot in October.
+  lexemes:
+  - lex.es.trabajo
+  - lex.es.octubre
+- id: sent.es.0436
+  text: Noviembre es fresco.
+  translations:
+  - November is cool.
+  lexemes:
+  - lex.es.noviembre
+- id: sent.es.0437
+  text: Diciembre es el último mes.
+  translations:
+  - December is the last month.
+  lexemes:
+  - lex.es.diciembre
+- id: sent.es.0438
+  text: Hoy tengo clase.
+  translations:
+  - I have class today.
+  lexemes:
+  - lex.es.hoy
+- id: sent.es.0439
+  text: Mañana trabajo.
+  translations:
+  - I work tomorrow.
+  lexemes:
+  - lex.es.manana
+  - lex.es.manana-2
+  - lex.es.trabajo
+- id: sent.es.0440
+  text: Ayer estudié.
+  translations:
+  - I studied yesterday.
+  lexemes:
+  - lex.es.ayer
+- id: sent.es.0441
+  text: ¿Cuál es la fecha de hoy?
+  translations:
+  - What is today's date?
+  lexemes:
+  - lex.es.fecha
+  - lex.es.hoy
+- id: sent.es.0442
+  text: Voy a estudiar medicina.
+  translations:
+  - I am going to study medicine.
+- id: sent.es.0443
+  text: ¿Vas a venir a la fiesta?
+  translations:
+  - Are you going to come to the party?
+- id: sent.es.0444
+  text: Ellos van a viajar a México este verano.
+  translations:
+  - They are going to travel to Mexico this summer.
+  lexemes:
+  - lex.es.viajar
+  - lex.es.verano
+- id: sent.es.0445
+  text: Va a llover, mira las nubes.
+  translations:
+  - It is going to rain, look at the clouds.
+- id: sent.es.0446
+  text: Quiero viajar a Argentina.
+  translations:
+  - I want to travel to Argentina.
+  lexemes:
+  - lex.es.viajar
+- id: sent.es.0447
+  text: ¿Puedes ayudarme?
+  translations:
+  - Can you help me?
+- id: sent.es.0448
+  text: No podemos salir esta noche.
+  translations:
+  - We cannot go out tonight.
+  lexemes:
+  - lex.es.noche
+- id: sent.es.0449
+  text: Ella quiere ser profesora.
+  translations:
+  - She wants to be a teacher.
+  lexemes:
+  - lex.es.ser
+- id: sent.es.0450
+  text: El martes tengo una reunión.
+  translations:
+  - I have a meeting on Tuesday.
+  lexemes:
+  - lex.es.martes
+- id: sent.es.0451
+  text: Los domingos descansamos.
+  translations:
+  - We rest on Sundays.
+- id: sent.es.0452
+  text: Mi cumpleaños es en abril.
+  translations:
+  - My birthday is in April.
+  lexemes:
+  - lex.es.abril
+- id: sent.es.0453
+  text: Estudio español por las mañanas.
+  translations:
+  - I study Spanish in the mornings.
+  lexemes:
+  - lex.es.espanol
+- id: sent.es.0454
+  text: Cada persona es única.
+  translations:
+  - Every person is unique.
+  lexemes:
+  - lex.es.persona
+- id: sent.es.0455
+  text: Mi amigo vive en Sevilla.
+  translations:
+  - My friend lives in Seville.
+  lexemes:
+  - lex.es.amigo
+- id: sent.es.0456
+  text: Mi casa tiene tres dormitorios.
+  translations:
+  - My house has three bedrooms.
+  lexemes:
+  - lex.es.casa
+  - lex.es.tres
+- id: sent.es.0457
+  text: Los niños van a la escuela.
+  translations:
+  - The children go to school.
+  lexemes:
+  - lex.es.escuela
+- id: sent.es.0458
+  text: Me gusta mucho mi trabajo.
+  translations:
+  - I like my work a lot.
+  lexemes:
+  - lex.es.trabajo
+- id: sent.es.0459
+  text: La familia es muy importante.
+  translations:
+  - The family is very important.
+  lexemes:
+  - lex.es.familia
+- id: sent.es.0460
+  text: No tengo tiempo para ir.
+  translations:
+  - I don't have time to go.
+  lexemes:
+  - lex.es.tiempo
+- id: sent.es.0461
+  text: Necesito sacar dinero del banco.
+  translations:
+  - I need to withdraw money from the bank.
+  lexemes:
+  - lex.es.dinero
+  - lex.es.banco
+- id: sent.es.0462
+  text: Voy a comprar el pan.
+  translations:
+  - I am going to buy the bread.
+  lexemes:
+  - lex.es.comprar
+  - lex.es.pan
+- id: sent.es.0463
+  text: Hablo un poco de español.
+  translations:
+  - I speak a little Spanish.
+  lexemes:
+  - lex.es.espanol
+- id: sent.es.0464
+  text: No entiendo esta palabra.
+  translations:
+  - I don't understand this word.
+  lexemes:
+  - lex.es.palabra
+- id: sent.es.0465
+  text: Escribo un correo a mi jefe.
+  translations:
+  - I write an email to my boss.

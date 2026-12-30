@@ -1,0 +1,640 @@
+id: es-a1/a1/u4
+title: Daily Routine and Present Verbs
+description: 'Vocabulary: Daily Routine, The Time.'
+guidebook: guidebook/a1-u4.md
+lessons:
+- id: es-a1/a1/u4/l1
+  title: Daily Routine
+  introduces:
+  - lex.es.despertarse
+  - sent.es.0252
+  - lex.es.levantarse
+  - sent.es.0253
+  - lex.es.ducharse
+  - sent.es.0254
+  - lex.es.desayunar
+  - sent.es.0255
+  - lex.es.vestirse
+  - sent.es.0256
+  - sent.es.0257
+  - lex.es.almorzar
+  - sent.es.0258
+  - lex.es.volver
+  - sent.es.0259
+  - lex.es.cenar
+  - sent.es.0260
+  - lex.es.acostarse
+  - sent.es.0261
+  - lex.es.leer
+  - sent.es.0262
+  - lex.es.descansar
+  - sent.es.0263
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.despertarse
+    choices:
+    - wake up
+    - seven
+    - here
+    answer: wake up
+  - type: word_bank
+    sentence: sent.es.0252
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.levantarse
+    choices:
+    - to speak
+    - eighteen
+    - get up
+    answer: get up
+  - type: word_bank
+    sentence: sent.es.0253
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.ducharse
+    choices:
+    - The letter O
+    - snow
+    - take a shower
+    answer: take a shower
+  - type: word_bank
+    sentence: sent.es.0254
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.desayunar
+    choices:
+    - have breakfast
+    - pen
+    - Good afternoon
+    answer: have breakfast
+  - type: word_bank
+    sentence: sent.es.0255
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.vestirse
+    choices:
+    - police officer
+    - get dressed
+    - straight
+    answer: get dressed
+  - type: word_bank
+    sentence: sent.es.0256
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.trabajar
+    choices:
+    - gray
+    - dance
+    - to work
+    answer: to work
+  - type: word_bank
+    sentence: sent.es.0257
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.almorzar
+    choices:
+    - nephew
+    - have lunch
+    - to turn
+    answer: have lunch
+  - type: word_bank
+    sentence: sent.es.0258
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.volver
+    choices:
+    - return
+    - teacher
+    - word
+    answer: return
+  - type: word_bank
+    sentence: sent.es.0259
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.cenar
+    choices:
+    - delighted
+    - have dinner
+    - hour
+    answer: have dinner
+  - type: word_bank
+    sentence: sent.es.0260
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.acostarse
+    choices:
+    - rain
+    - Hello
+    - go to bed
+    answer: go to bed
+  - type: word_bank
+    sentence: sent.es.0261
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.leer
+    choices:
+    - read
+    - The letter I
+    - get up
+    answer: read
+  - type: word_bank
+    sentence: sent.es.0262
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.descansar
+    choices:
+    - father
+    - date
+    - rest
+    answer: rest
+  - type: word_bank
+    sentence: sent.es.0263
+  - type: match_pairs
+    lexemes:
+    - lex.es.despertarse
+    - lex.es.levantarse
+    - lex.es.ducharse
+    - lex.es.desayunar
+    - lex.es.vestirse
+  - type: match_pairs
+    lexemes:
+    - lex.es.trabajar
+    - lex.es.almorzar
+    - lex.es.volver
+    - lex.es.cenar
+    - lex.es.acostarse
+  - type: match_pairs
+    lexemes:
+    - lex.es.leer
+    - lex.es.descansar
+- id: es-a1/a1/u4/l2
+  title: The Time
+  introduces:
+  - lex.es.hora
+  - sent.es.0264
+  - lex.es.minuto
+  - sent.es.0265
+  - lex.es.segundo
+  - sent.es.0266
+  - lex.es.reloj
+  - sent.es.0267
+  - lex.es.manana
+  - sent.es.0268
+  - lex.es.tarde
+  - sent.es.0269
+  - lex.es.noche
+  - sent.es.0270
+  - lex.es.mediodia
+  - sent.es.0271
+  - lex.es.medianoche
+  - sent.es.0272
+  - lex.es.en-punto
+  - sent.es.0273
+  - lex.es.y-media
+  - sent.es.0274
+  - lex.es.y-cuarto
+  - sent.es.0275
+  exercises:
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.hora
+    choices:
+    - night
+    - seven
+    - hour
+    answer: hour
+  - type: word_bank
+    sentence: sent.es.0264
+  - type: fill_blank
+    sentence: sent.es.0264
+    answer: hora
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.minuto
+    choices:
+    - minute
+    - The letter X
+    - July
+    answer: minute
+  - type: word_bank
+    sentence: sent.es.0265
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.segundo
+    choices:
+    - delighted
+    - journalist
+    - second
+    answer: second
+  - type: word_bank
+    sentence: sent.es.0266
+  - type: fill_blank
+    sentence: sent.es.0266
+    answer: segundo
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.reloj
+    choices:
+    - to write
+    - clock
+    - daughter
+    answer: clock
+  - type: word_bank
+    sentence: sent.es.0267
+  - type: fill_blank
+    sentence: sent.es.0267
+    answer: reloj
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.manana
+    choices:
+    - morning
+    - airport
+    - today
+    answer: morning
+  - type: word_bank
+    sentence: sent.es.0268
+  - type: fill_blank
+    sentence: sent.es.0268
+    answer: mañana
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.tarde
+    choices:
+    - street
+    - afternoon
+    - blue
+    answer: afternoon
+  - type: word_bank
+    sentence: sent.es.0269
+  - type: fill_blank
+    sentence: sent.es.0269
+    answer: tarde
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.noche
+    choices:
+    - night
+    - word
+    - morning
+    answer: night
+  - type: word_bank
+    sentence: sent.es.0270
+  - type: fill_blank
+    sentence: sent.es.0270
+    answer: noche
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.mediodia
+    choices:
+    - hair
+    - The letter B
+    - noon
+    answer: noon
+  - type: word_bank
+    sentence: sent.es.0271
+  - type: fill_blank
+    sentence: sent.es.0271
+    answer: mediodía
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.medianoche
+    choices:
+    - one
+    - midnight
+    - rain
+    answer: midnight
+  - type: word_bank
+    sentence: sent.es.0272
+  - type: fill_blank
+    sentence: sent.es.0272
+    answer: medianoche
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.en-punto
+    choices:
+    - on the dot
+    - eye
+    - yellow
+    answer: on the dot
+  - type: word_bank
+    sentence: sent.es.0273
+  - type: fill_blank
+    sentence: sent.es.0273
+    answer: en punto
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.y-media
+    choices:
+    - See you tomorrow
+    - half past
+    - surname
+    answer: half past
+  - type: word_bank
+    sentence: sent.es.0274
+  - type: fill_blank
+    sentence: sent.es.0274
+    answer: y media
+  - type: multiple_choice
+    prompt:
+      lexeme: lex.es.y-cuarto
+    choices:
+    - right
+    - October
+    - quarter past
+    answer: quarter past
+  - type: word_bank
+    sentence: sent.es.0275
+  - type: fill_blank
+    sentence: sent.es.0275
+    answer: y cuarto
+  - type: match_pairs
+    lexemes:
+    - lex.es.hora
+    - lex.es.minuto
+    - lex.es.segundo
+    - lex.es.reloj
+    - lex.es.manana
+  - type: match_pairs
+    lexemes:
+    - lex.es.tarde
+    - lex.es.noche
+    - lex.es.mediodia
+    - lex.es.medianoche
+    - lex.es.en-punto
+  - type: match_pairs
+    lexemes:
+    - lex.es.y-media
+    - lex.es.y-cuarto
+- id: es-a1/a1/u4/l3
+  title: Numbers and Time, part 1
+  introduces:
+  - sent.es.0276
+  - sent.es.0277
+  - sent.es.0278
+  - sent.es.0279
+  - sent.es.0280
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0264
+    choices:
+    - What time is it?
+    - Don't mention it.
+    - Can I have the check, please?
+    answer: What time is it?
+  - type: translate
+    sentence: sent.es.0264
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0264
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0276
+    choices:
+    - It's one o'clock.
+    - It's too big / too small.
+    - How much does it cost?
+    answer: It's one o'clock.
+  - type: translate
+    sentence: sent.es.0276
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0276
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0277
+    choices:
+    - It is [time].
+    - Good night.
+    - It is a quarter to [time].
+    answer: It is [time].
+  - type: translate
+    sentence: sent.es.0277
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0277
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0278
+    choices:
+    - I'll take it.
+    - Goodbye.
+    - It is half past [time].
+    answer: It is half past [time].
+  - type: translate
+    sentence: sent.es.0278
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0278
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0279
+    choices:
+    - Is it far from here?
+    - How do you say [word] in Spanish?
+    - It is a quarter past [time].
+    answer: It is a quarter past [time].
+  - type: translate
+    sentence: sent.es.0279
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0279
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0280
+    choices:
+    - Cross the street.
+    - Do you have this in [color/size]?
+    - It is a quarter to [time].
+    answer: It is a quarter to [time].
+  - type: translate
+    sentence: sent.es.0280
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0280
+- id: es-a1/a1/u4/l4
+  title: Numbers and Time, part 2
+  introduces:
+  - sent.es.0281
+  - sent.es.0282
+  - sent.es.0283
+  - sent.es.0284
+  - sent.es.0285
+  - sent.es.0286
+  exercises:
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0281
+    choices:
+    - It is in front of [place].
+    - The meeting is at [time].
+    - Turn right.
+    answer: The meeting is at [time].
+  - type: translate
+    sentence: sent.es.0281
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0281
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0282
+    choices:
+    - Take care.
+    - Do you have this in [color/size]?
+    - How much does it cost?
+    answer: How much does it cost?
+  - type: translate
+    sentence: sent.es.0282
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0282
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0283
+    choices:
+    - It's too expensive.
+    - It costs [amount] euros.
+    - It is a quarter to [time].
+    answer: It costs [amount] euros.
+  - type: translate
+    sentence: sent.es.0283
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0283
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0284
+    choices:
+    - Can I have the check, please?
+    - It's too big / too small.
+    - Thank you in advance.
+    answer: Can I have the check, please?
+  - type: translate
+    sentence: sent.es.0284
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0284
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0285
+    choices:
+    - What time is it?
+    - It is [amount] euros and [cents].
+    - I'll take it.
+    answer: It is [amount] euros and [cents].
+  - type: translate
+    sentence: sent.es.0285
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0285
+  - type: multiple_choice
+    prompt:
+      sentence: sent.es.0286
+    choices:
+    - See you!
+    - Can I have the check, please?
+    - Do you accept cards?
+    answer: Do you accept cards?
+  - type: translate
+    sentence: sent.es.0286
+    direction: target_to_base
+  - type: word_bank
+    sentence: sent.es.0286
+- id: es-a1/a1/u4/l5
+  title: 'Grammar: Present Indicative of Regular Verbs'
+  introduces:
+  - sent.es.0287
+  - sent.es.0288
+  - sent.es.0289
+  - sent.es.0290
+  exercises:
+  - type: translate
+    sentence: sent.es.0287
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0287
+    answer: español
+  - type: translate
+    sentence: sent.es.0288
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0288
+    answer: Comes
+  - type: translate
+    sentence: sent.es.0289
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0289
+    answer: Vivimos
+  - type: translate
+    sentence: sent.es.0290
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0290
+    answer: trabajan
+- id: es-a1/a1/u4/l6
+  title: 'Grammar: Reflexive verbs'
+  introduces:
+  - sent.es.0291
+  - sent.es.0292
+  - sent.es.0293
+  - sent.es.0294
+  exercises:
+  - type: translate
+    sentence: sent.es.0291
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0291
+    answer: levanto
+  - type: translate
+    sentence: sent.es.0292
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0292
+    answer: acuestas
+  - type: translate
+    sentence: sent.es.0293
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0293
+    answer: duchamos
+  - type: translate
+    sentence: sent.es.0294
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0294
+    answer: Carmen
+- id: es-a1/a1/u4/l7
+  title: 'Grammar: The time'
+  introduces:
+  - sent.es.0295
+  - sent.es.0296
+  - sent.es.0297
+  - sent.es.0298
+  exercises:
+  - type: translate
+    sentence: sent.es.0295
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0295
+    answer: media
+  - type: translate
+    sentence: sent.es.0296
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0296
+    answer: empieza
+  - type: translate
+    sentence: sent.es.0297
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0297
+    answer: cuarto
+  - type: translate
+    sentence: sent.es.0298
+    direction: target_to_base
+  - type: fill_blank
+    sentence: sent.es.0298
+    answer: punto
