@@ -4,6 +4,7 @@ import (
 	"errors"
 	"fmt"
 	"os"
+	"path/filepath"
 	"strings"
 
 	"github.com/os-guy-original/lernalesson-backend/internal/bundle"
@@ -39,14 +40,24 @@ func main() {
 		if err != nil {
 			fail(err)
 		}
-		data, err := bundle.Bytes(compiled)
+		result, err := bundle.Build(compiled)
 		if err != nil {
 			fail(err)
 		}
-		if err := os.WriteFile(out, data, 0o644); err != nil {
+		if err := os.WriteFile(out, result.Bundle, 0o644); err != nil {
 			fail(err)
 		}
-		fmt.Printf("wrote %s (%d bytes)\n", out, len(data))
+		fmt.Printf("wrote %s (%d bytes)\n", out, len(result.Bundle))
+		for _, p := range result.Packs {
+			dest := filepath.Join(filepath.Dir(out), filepath.FromSlash(p.Path))
+			if err := os.MkdirAll(filepath.Dir(dest), 0o755); err != nil {
+				fail(err)
+			}
+			if err := os.WriteFile(dest, p.Bytes, 0o644); err != nil {
+				fail(err)
+			}
+			fmt.Printf("wrote %s (%d bytes, %d assets)\n", dest, len(p.Bytes), p.Assets)
+		}
 	case "version", "-v", "--version":
 		fmt.Println("lernactl", version)
 	case "help", "-h", "--help":

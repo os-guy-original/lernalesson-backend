@@ -2,7 +2,7 @@ sentences:
   - id: sent.es.0001
     text: El pan es bueno.
     translations: [The bread is good.]
-    audio: audio/es/0001.wav
+    audio: audio/es/0001.opus
     lexemes: [lex.es.pan, lex.es.bueno]
   - id: sent.es.0002
     text: La casa es grande.

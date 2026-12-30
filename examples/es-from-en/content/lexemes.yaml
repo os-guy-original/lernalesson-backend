@@ -4,19 +4,19 @@ lexemes:
     translations: [house, home]
     pos: noun
     gender: feminine
-    audio: audio/es/casa.wav
+    audio: audio/es/casa.opus
   - id: lex.es.pan
     text: pan
     translations: [bread]
     pos: noun
     gender: masculine
-    audio: audio/es/pan.wav
+    audio: audio/es/pan.opus
   - id: lex.es.agua
     text: agua
     translations: [water]
     pos: noun
     gender: feminine
-    audio: audio/es/agua.wav
+    audio: audio/es/agua.opus
   - id: lex.es.bueno
     text: bueno
     translations: [good]

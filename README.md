@@ -1,12 +1,12 @@
 # LernaLesson backend
 
-Course format, compiler, and bundle tooling for LernaLesson. The Android app and other clients read the `.lern` bundles produced here. Bundles are static files, so GitHub Releases, GitHub Pages, or any web host can serve them without a dedicated server.
+Course format, compiler, and bundle tooling for LernaLesson. The Android app and other clients read the `.lern` content bundles and `.lernpack` audio packs produced here. All outputs are static files, so GitHub Releases, GitHub Pages, or any web host can serve them without a dedicated server.
 
 ## Layout
 
 - `cmd/lernactl`: command line tool
 - `internal/course`: loads and validates YAML course sources, compiles exercises
-- `internal/bundle`: writes deterministic `.lern` bundles
+- `internal/bundle`: writes deterministic `.lern` content bundles and `.lernpack` audio packs
 - `docs/format.md`: source and bundle specification
 - `examples/es-from-en`: sample course
 
@@ -20,7 +20,7 @@ go build -o lernactl ./cmd/lernactl
 ./lernactl build examples/es-from-en -o es-from-en.lern
 ```
 
-The build is reproducible: the same source produces byte-identical bundles. `build` accepts the output flag before or after the course directory.
+`build` writes the content bundle to the given path and each audio pack to `packs/<pack-id>.lernpack` next to it. Builds are reproducible: the same source produces byte-identical bundles and packs. `build` accepts the output flag before or after the course directory.
 
 ## Tests
 

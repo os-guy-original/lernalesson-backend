@@ -251,6 +251,9 @@ func loadUnits(dir string, sc sourceCourse, lexemes map[string]Lexeme, sentences
 		if owner, taken := usedPaths[bundlePath]; taken {
 			return nil, nil, fmt.Errorf("course.yaml: units[%d]: bundle path %q collides with %s", i, bundlePath, owner)
 		}
+		if stem == "common" {
+			return nil, nil, fmt.Errorf("course.yaml: units[%d]: file name %q is reserved for the common audio pack", i, path.Base(rel))
+		}
 		usedPaths[bundlePath] = "unit " + rel
 
 		var su sourceUnit
@@ -355,9 +358,9 @@ func loadUnits(dir string, sc sourceCourse, lexemes map[string]Lexeme, sentences
 	return units, guidebooks, nil
 }
 
-func loadAssets(dir string) ([]File, map[string]bool, error) {
+func loadAssets(dir string) ([]Asset, map[string]bool, error) {
 	root := filepath.Join(dir, "assets")
-	var files []File
+	var assets []Asset
 	set := map[string]bool{}
 	err := filepath.WalkDir(root, func(p string, d fs.DirEntry, err error) error {
 		if err != nil {
@@ -380,15 +383,15 @@ func loadAssets(dir string) ([]File, map[string]bool, error) {
 		if err != nil {
 			return err
 		}
-		bundlePath := "assets/" + filepath.ToSlash(rel)
-		files = append(files, File{Path: bundlePath, Content: data})
-		set[bundlePath] = true
+		key := filepath.ToSlash(rel)
+		assets = append(assets, Asset{Path: key, Content: data})
+		set[key] = true
 		return nil
 	})
 	if err != nil {
 		return nil, nil, err
 	}
-	return files, set, nil
+	return assets, set, nil
 }
 
 func readYAML(dir, rel string, out any) error {
@@ -433,11 +436,10 @@ func cleanAudioRef(p string, assets map[string]bool) (string, error) {
 	if err != nil {
 		return "", fmt.Errorf("audio: %w", err)
 	}
-	bundlePath := "assets/" + rel
-	if !assets[bundlePath] {
+	if !assets[rel] {
 		return "", fmt.Errorf("audio asset %q not found under assets/", rel)
 	}
-	return bundlePath, nil
+	return rel, nil
 }
 
 func cleanTranslations(in []string) ([]string, error) {

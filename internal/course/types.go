@@ -9,11 +9,17 @@ type Compiled struct {
 	Sentences  []Sentence
 	Units      []Unit
 	Guidebooks []File
-	Assets     []File
+	Assets     []Asset
 }
 
 // File is a file that goes into the bundle at Path.
 type File struct {
+	Path    string
+	Content []byte
+}
+
+// Asset is a file from assets/ addressed by its path relative to that directory.
+type Asset struct {
 	Path    string
 	Content []byte
 }

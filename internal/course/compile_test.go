@@ -28,16 +28,16 @@ func TestCompileExample(t *testing.T) {
 	if len(c.Lexemes) != 4 {
 		t.Fatalf("got %d lexemes, want 4", len(c.Lexemes))
 	}
-	if got := c.Lexemes[0].Audio; got != "assets/audio/es/casa.wav" {
+	if got := c.Lexemes[0].Audio; got != "audio/es/casa.opus" {
 		t.Fatalf("lexeme audio = %q", got)
 	}
-	if len(c.Sentences) != 3 || c.Sentences[0].Audio != "assets/audio/es/0001.wav" {
+	if len(c.Sentences) != 3 || c.Sentences[0].Audio != "audio/es/0001.opus" {
 		t.Fatalf("unexpected sentences: %+v", c.Sentences)
 	}
 	if len(c.Guidebooks) != 1 || c.Guidebooks[0].Path != "content/guidebook/food.md" {
 		t.Fatalf("unexpected guidebooks: %+v", c.Guidebooks)
 	}
-	if len(c.Assets) != 4 || c.Assets[0].Path != "assets/audio/es/0001.wav" {
+	if len(c.Assets) != 4 || c.Assets[0].Path != "audio/es/0001.opus" {
 		t.Fatalf("unexpected assets: %+v", c.Assets)
 	}
 
@@ -213,9 +213,17 @@ func TestCompileErrors(t *testing.T) {
 		{
 			name: "missing audio asset",
 			mutate: func(f map[string]string) {
-				f["content/lexemes.yaml"] = strings.Replace(f["content/lexemes.yaml"], "text: pan", "text: pan\n    audio: audio/es/pan.wav", 1)
+				f["content/lexemes.yaml"] = strings.Replace(f["content/lexemes.yaml"], "text: pan", "text: pan\n    audio: audio/es/pan.opus", 1)
 			},
 			wantErr: "not found under assets/",
+		},
+		{
+			name: "unit file name common is reserved",
+			mutate: func(f map[string]string) {
+				f["units/common.yaml"] = f["units/a.yaml"]
+				f["course.yaml"] = strings.Replace(f["course.yaml"], "  - units/a.yaml", "  - units/a.yaml\n  - units/common.yaml", 1)
+			},
+			wantErr: "reserved for the common audio pack",
 		},
 		{
 			name: "unit path traversal",

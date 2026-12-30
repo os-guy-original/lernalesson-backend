@@ -1,6 +1,6 @@
 # LernaLesson format
 
-Version 1. A course is authored as YAML files and compiled by `lernactl build` into a `.lern` bundle. The bundle is a ZIP archive with a fixed entry layout.
+Version 1. A course is authored as YAML files and compiled by `lernactl build` into a `.lern` content bundle plus `.lernpack` audio packs. The content bundle is a small ZIP archive with text and metadata only. Media is split into separate packs so learners download audio per unit instead of the whole course upfront.
 
 ## Source layout
 
@@ -44,10 +44,10 @@ lexemes:
     pos: noun
     gender: feminine
     notes: Optional note.
-    audio: audio/es/casa.wav
+    audio: audio/es/casa.opus
 ```
 
-`id`, `text`, and a non-empty `translations` list are required. `pos`, `gender`, `notes`, and `audio` are optional. `audio` is a path relative to `assets/` and the file must exist.
+`id`, `text`, and a non-empty `translations` list are required. `pos`, `gender`, `notes`, and `audio` are optional. `audio` is an asset key, a path relative to `assets/`, and the file must exist.
 
 ### content/sentences.yaml
 
@@ -56,16 +56,16 @@ sentences:
   - id: sent.es.0001
     text: El pan es bueno.
     translations: [The bread is good.]
-    audio: audio/es/0001.wav
+    audio: audio/es/0001.opus
     lexemes: [lex.es.pan, lex.es.bueno]
     notes: Optional note.
 ```
 
-`id`, `text`, and a non-empty `translations` list are required. `audio` and `lexemes` are optional. Every entry in `lexemes` must be a known lexeme ID.
+`id`, `text`, and a non-empty `translations` list are required. `audio` and `lexemes` are optional. `audio` is an asset key relative to `assets/`. Every entry in `lexemes` must be a known lexeme ID.
 
 ### units/<name>.yaml
 
-File names use lowercase letters, digits, dots, dashes, or underscores. Each unit compiles to `content/units/<name>.json`, so two unit files cannot share the same base name.
+File names use lowercase letters, digits, dots, dashes, or underscores. Each unit compiles to `content/units/<name>.json`, so two unit files cannot share the same base name. The file name `common` is reserved for the shared audio pack.
 
 ```yaml
 id: es-from-en/a1/u1-food
@@ -133,7 +133,16 @@ Compiled fields: `text` (first occurrence of `answer` replaced by `___`), `sente
 
 Compiled fields: `pairs`, each `{target, base}` where target is the lexeme text and base is its first translation. Target words and base words must be unique within the exercise.
 
-## Bundle layout
+## Build outputs
+
+`lernactl build <course-dir> -o <out>/course.lern` writes:
+
+- `<out>/course.lern`: the content bundle
+- `<out>/packs/<pack-id>.lernpack`: one archive per audio pack
+
+`index.json` lists each pack as `packs/<pack-id>.lernpack`, a path relative to the `.lern` file URL. Serving the bundle and the `packs/` directory side by side is enough, whether on GitHub Releases, GitHub Pages, or any static host.
+
+### Content bundle
 
 A `.lern` file is a ZIP archive. Entries appear in this order:
 
@@ -143,9 +152,8 @@ A `.lern` file is a ZIP archive. Entries appear in this order:
 4. `content/sentences.jsonl` (deflated)
 5. `content/units/<name>.json` for each unit in course order (deflated)
 6. `content/<guidebook path>` for each guidebook (deflated)
-7. `assets/<path>` for each file under `assets/` (stored)
 
-All entries use the timestamp 1980-01-01 00:00:00 UTC and carry sizes and CRC32 in their local headers. The same source always produces the same bytes.
+All entries use the timestamp 1980-01-01 00:00:00 UTC and carry sizes and CRC32 in their local headers. No binary media is stored in the content bundle. The same source always produces the same bytes for the content bundle and every pack.
 
 ### manifest.json
 
@@ -163,25 +171,86 @@ All entries use the timestamp 1980-01-01 00:00:00 UTC and carry sizes and CRC32 
   "entries": [
     {
       "path": "content/lexemes.jsonl",
-      "sha256": "d3834ea939475433a6dafc376634da03aee8a91852cd392d36e82d0bc62dc40b",
-      "size": 468,
-      "compressedSize": 176,
+      "sha256": "ecd6a9874a2aa248bc1ec682a88792d961edf4122946afeb82898bd9e7cbc9ff",
+      "size": 450,
+      "compressedSize": 172,
       "method": "deflate"
     }
   ],
   "units": {
     "es-from-en/a1/u1-food": "content/units/a1-u1-food.json"
+  },
+  "packs": [
+    {
+      "id": "a1-u1-food",
+      "path": "packs/a1-u1-food.lernpack",
+      "sha256": "c272f36d2124bcec3ecf2069106637fd3e2741147dd2544ebaefab56f37a8294",
+      "size": 2965,
+      "assets": 4
+    }
+  ],
+  "assets": {
+    "audio/es/casa.opus": {
+      "sha256": "cd2686f382e75d59a1a21120b98275f33cb3433ed19ee2201479608cb4efe66f",
+      "size": 227,
+      "pack": "a1-u1-food",
+      "codec": "opus",
+      "durationMs": 150
+    }
   }
 }
 ```
 
-`entries` describes every entry except `manifest.json` and `index.json`, in archive order. `sha256` is the hash of the uncompressed bytes. `size` is the uncompressed length. `compressedSize` is the number of bytes stored in the archive. `method` is `deflate` or `store`. `units` maps each unit ID to its entry path.
+- `entries` describes every content entry except `manifest.json` and `index.json`, in archive order. `sha256` is the hash of the uncompressed bytes, `size` is the uncompressed length, `compressedSize` is the number of bytes stored in the archive, and `method` is `deflate` or `store`.
+- `units` maps each unit ID to its entry path.
+- `packs` lists each generated pack in build order. `id` is the pack ID, `path` is relative to the bundle URL, `sha256` and `size` describe the whole `.lernpack` file, and `assets` is the number of asset keys in the pack.
+- `assets` contains every file under `assets/`, keyed by its path relative to `assets/`. `sha256` and `size` describe the raw file. `pack` is a pack ID from `packs`. `codec` is the media format derived from the file extension when known. `durationMs` is the duration in milliseconds for recognized audio formats when known. Both metadata fields are omitted when unknown.
 
-Compiled unit JSON refers to its guidebook by bundle path. Lexeme and sentence audio values are bundle paths such as `assets/audio/es/casa.wav`.
+Compiled unit JSON refers to its guidebook by bundle path. Lexeme and sentence `audio` values are asset keys such as `audio/es/casa.opus`, matching keys under `assets` in `index.json`.
 
 ### Content files
 
 `content/lexemes.jsonl` and `content/sentences.jsonl` hold one JSON object per line in source order. Unit files hold one JSON object per unit with its lessons and compiled exercises.
+
+### Audio packs
+
+A `.lernpack` file is a ZIP archive with stored entries in this order:
+
+1. `pack.json` (stored)
+2. `blobs/<sha256><ext>` for each unique blob, sorted by entry name (stored)
+
+Media is already compressed, so blobs are stored without deflate. Entries use the same 1980-01-01 00:00:00 UTC timestamp as the content bundle. When several asset keys in one pack have identical bytes and extension, the pack stores one blob and each asset points to it.
+
+`pack.json`:
+
+```json
+{
+  "format": 1,
+  "id": "a1-u1-food",
+  "assets": [
+    {
+      "path": "audio/es/casa.opus",
+      "sha256": "cd2686f382e75d59a1a21120b98275f33cb3433ed19ee2201479608cb4efe66f",
+      "size": 227,
+      "entry": "blobs/cd2686f382e75d59a1a21120b98275f33cb3433ed19ee2201479608cb4efe66f.opus"
+    }
+  ]
+}
+```
+
+`assets` is sorted by `path`. `path`, `sha256`, and `size` match the asset table in the content bundle index. `entry` is the blob path inside the pack. `<ext>` is the lowercased extension of the asset key, or empty when the key has none.
+
+Pack assignment rules:
+
+- An asset referenced as `audio` by an item listed in a lesson's `introduces` goes into the pack of the first unit, in course order, that introduces that item.
+- An asset is placed in at most one pack, even when several items reference it.
+- All other assets, including files not referenced by any item and audio of items never introduced, go into the `common` pack.
+- A unit pack is emitted only when the unit receives at least one asset. The `common` pack is emitted only when it receives at least one asset.
+- Pack order in `index.json` and in build output follows unit order, with `common` last.
+
+### Client lookup
+
+To play an item, a client reads the item's `audio` key, looks up that key in `index.json` under `assets`, takes the asset's `pack`, finds that pack in `packs`, resolves the pack `path` against the `.lern` URL, and reads the asset's `entry` from the pack's `pack.json`. Clients download a whole pack before reading its blobs, cache packs by pack `sha256`, and cache decoded files by asset `sha256`.
 
 ## Answer checking
 
