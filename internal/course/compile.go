@@ -61,7 +61,7 @@ func Compile(dir string) (*Compiled, error) {
 		"content/lexemes.jsonl":   "built-in lexeme list",
 		"content/sentences.jsonl": "built-in sentence list",
 	}
-	units, guidebooks, err := loadUnits(dir, sc, lexemeIndex, sentenceIndex, usedPaths)
+	units, guidebooks, err := loadUnits(dir, sc, lexemeIndex, sentenceIndex, usedPaths, manifest.Normalization)
 	if err != nil {
 		return nil, err
 	}
@@ -228,7 +228,7 @@ func loadSentences(dir string, lexemes map[string]Lexeme, assets map[string]bool
 	return sentences, index, nil
 }
 
-func loadUnits(dir string, sc sourceCourse, lexemes map[string]Lexeme, sentences map[string]Sentence, usedPaths map[string]string) ([]Unit, []File, error) {
+func loadUnits(dir string, sc sourceCourse, lexemes map[string]Lexeme, sentences map[string]Sentence, usedPaths map[string]string, normalization Normalization) ([]Unit, []File, error) {
 	units := make([]Unit, 0, len(sc.Units))
 	var guidebooks []File
 	unitIDs := map[string]bool{}
@@ -345,7 +345,7 @@ func loadUnits(dir string, sc sourceCourse, lexemes map[string]Lexeme, sentences
 				Introduces: introduces,
 			}
 			for ei, se := range sl.Exercises {
-				ex, err := compileExercise(se, lexemes, sentences)
+				ex, err := compileExercise(se, lexemes, sentences, normalization)
 				if err != nil {
 					return nil, nil, fmt.Errorf("%s: exercise %d: %w", where, ei+1, err)
 				}

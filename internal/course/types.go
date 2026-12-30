@@ -77,17 +77,24 @@ type Lesson struct {
 }
 
 type Exercise struct {
-	Type        string   `json:"type"`
-	Prompt      any      `json:"prompt,omitempty"`
-	Choices     []string `json:"choices,omitempty"`
-	Answer      string   `json:"answer,omitempty"`
-	Sentence    string   `json:"sentence,omitempty"`
-	Direction   string   `json:"direction,omitempty"`
-	Tokens      []string `json:"tokens,omitempty"`
-	Accepted    []string `json:"accepted,omitempty"`
-	Text        string   `json:"text,omitempty"`
-	Pairs       []Pair   `json:"pairs,omitempty"`
-	Explanation string   `json:"explanation,omitempty"`
+	Type        string    `json:"type"`
+	Prompt      any       `json:"prompt,omitempty"`
+	Choices     []string  `json:"choices,omitempty"`
+	Answer      string    `json:"answer,omitempty"`
+	Sentence    string    `json:"sentence,omitempty"`
+	Direction   string    `json:"direction,omitempty"`
+	Tokens      []string  `json:"tokens,omitempty"`
+	Accepted    []string  `json:"accepted,omitempty"`
+	Warnings    []Warning `json:"warnings,omitempty"`
+	Text        string    `json:"text,omitempty"`
+	Pairs       []Pair    `json:"pairs,omitempty"`
+	Explanation string    `json:"explanation,omitempty"`
+}
+
+type Warning struct {
+	Answer  string `json:"answer"`
+	Message string `json:"message"`
+	Count   int    `json:"count"`
 }
 
 type Prompt struct {

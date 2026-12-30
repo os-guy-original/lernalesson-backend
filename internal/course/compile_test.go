@@ -76,6 +76,9 @@ func TestCompileExample(t *testing.T) {
 	if want := []string{"El pan es bueno.", "El pan está bueno."}; !reflect.DeepEqual(tr.Accepted, want) {
 		t.Fatalf("translate accepted = %v, want %v", tr.Accepted, want)
 	}
+	if !hasWarning(tr.Warnings, Warning{Answer: "El pan bueno.", Message: `Missing "es".`, Count: 1}) {
+		t.Fatalf("translate warnings missing missing-word warning: %+v", tr.Warnings)
+	}
 
 	wb := ex[2]
 	if wb.Type != "word_bank" || wb.Prompt != "The bread is good." {
@@ -118,6 +121,112 @@ func TestCompileExample(t *testing.T) {
 	}
 	if l2[2].Answer != "buena" || l2[2].Text != "El agua es ___." {
 		t.Fatalf("unexpected l2 fill_blank: %+v", l2[2])
+	}
+	if len(l2[2].Warnings) != 0 {
+		t.Fatalf("single-word fill_blank should not have warnings: %+v", l2[2].Warnings)
+	}
+}
+
+func hasWarning(list []Warning, want Warning) bool {
+	for _, w := range list {
+		if w == want {
+			return true
+		}
+	}
+	return false
+}
+
+func TestBuildWarnings(t *testing.T) {
+	tests := []struct {
+		name          string
+		accepted      []string
+		normalization Normalization
+		wantEmpty     bool
+		wantPresent   []Warning
+		wantAbsent    []Warning
+	}{
+		{
+			name:     "missing word",
+			accepted: []string{"El pan es bueno."},
+			wantPresent: []Warning{
+				{Answer: "pan es bueno.", Message: `Missing "El".`, Count: 1},
+				{Answer: "El pan bueno.", Message: `Missing "es".`, Count: 1},
+				{Answer: "El pan es", Message: `Missing "bueno".`, Count: 1},
+			},
+		},
+		{
+			name:     "word order",
+			accepted: []string{"La casa es grande."},
+			wantPresent: []Warning{
+				{Answer: "casa La es grande.", Message: "Check the word order.", Count: 1},
+			},
+		},
+		{
+			name:     "missing accents",
+			accepted: []string{"El pan está bueno."},
+			wantPresent: []Warning{
+				{Answer: "El pan esta bueno.", Message: "Check the accents.", Count: 1},
+			},
+		},
+		{
+			name:     "accepted variants are skipped",
+			accepted: []string{"El pan es bueno.", "El pan está bueno."},
+			wantPresent: []Warning{
+				{Answer: "El pan bueno.", Message: `Missing "es".`, Count: 1},
+			},
+		},
+		{
+			name:          "diacritics accepted",
+			accepted:      []string{"El pan está bueno."},
+			normalization: Normalization{AcceptMissingDiacritics: true},
+			wantAbsent: []Warning{
+				{Answer: "El pan esta bueno.", Message: "Check the accents.", Count: 1},
+			},
+		},
+		{
+			name:      "single word",
+			accepted:  []string{"bueno"},
+			wantEmpty: true,
+		},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got := buildWarnings(tt.accepted, tt.normalization)
+			if tt.wantEmpty != (len(got) == 0) {
+				t.Fatalf("warnings len = %d, wantEmpty = %v: %+v", len(got), tt.wantEmpty, got)
+			}
+			for _, w := range tt.wantPresent {
+				if !hasWarning(got, w) {
+					t.Fatalf("warnings missing %+v: %+v", w, got)
+				}
+			}
+			for _, w := range tt.wantAbsent {
+				if hasWarning(got, w) {
+					t.Fatalf("warnings should not contain %+v: %+v", w, got)
+				}
+			}
+			acceptedKeys := map[string]bool{}
+			for _, a := range tt.accepted {
+				acceptedKeys[normalizeAnswer(a, tt.normalization.AcceptMissingDiacritics)] = true
+			}
+			seen := map[string]bool{}
+			for _, w := range got {
+				key := normalizeAnswer(w.Answer, tt.normalization.AcceptMissingDiacritics)
+				if key == "" {
+					t.Fatalf("warning has empty normalized answer: %+v", w)
+				}
+				if acceptedKeys[key] {
+					t.Fatalf("warning answer %q is accepted: %+v", w.Answer, w)
+				}
+				if seen[key] {
+					t.Fatalf("duplicate warning for %q: %+v", key, got)
+				}
+				seen[key] = true
+				if w.Count != 1 {
+					t.Fatalf("warning count = %d, want 1: %+v", w.Count, w)
+				}
+			}
+		})
 	}
 }
 

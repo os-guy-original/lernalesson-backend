@@ -103,7 +103,7 @@ Compiled fields: `prompt` object, `choices`, `answer`.
 | `direction` | yes | `base_to_target` or `target_to_base` |
 | `accepted` | no | Extra accepted answers |
 
-Compiled fields: `prompt`, `sentence`, `direction`, `accepted`. For `base_to_target` the prompt is the first base translation and `accepted` starts with the target text. For `target_to_base` the prompt is the target text and `accepted` starts with all base translations. Extra answers are appended and duplicates removed.
+Compiled fields: `prompt`, `sentence`, `direction`, `accepted`, `warnings`. For `base_to_target` the prompt is the first base translation and `accepted` starts with the target text. For `target_to_base` the prompt is the target text and `accepted` starts with all base translations. Extra answers are appended and duplicates removed. `warnings` is generated automatically.
 
 **word_bank**
 
@@ -112,7 +112,7 @@ Compiled fields: `prompt`, `sentence`, `direction`, `accepted`. For `base_to_tar
 | `sentence` | yes | Known sentence ID with at least two whitespace separated words |
 | `accepted` | no | Extra accepted answers |
 
-Compiled fields: `prompt` (first base translation), `sentence`, `tokens` (whitespace split target text), `accepted` (starts with target text).
+Compiled fields: `prompt` (first base translation), `sentence`, `tokens` (whitespace split target text), `accepted` (starts with target text), `warnings` (generated automatically).
 
 **fill_blank**
 
@@ -123,7 +123,7 @@ Compiled fields: `prompt` (first base translation), `sentence`, `tokens` (whites
 | `choices` | no | If set, at least two unique strings including `answer` |
 | `accepted` | no | Extra accepted answers |
 
-Compiled fields: `text` (first occurrence of `answer` replaced by `___`), `sentence`, `answer`, `choices`, `accepted` (starts with `answer`).
+Compiled fields: `text` (first occurrence of `answer` replaced by `___`), `sentence`, `answer`, `choices`, `accepted` (starts with `answer`), `warnings` (generated automatically).
 
 **match_pairs**
 
@@ -132,6 +132,16 @@ Compiled fields: `text` (first occurrence of `answer` replaced by `___`), `sente
 | `lexemes` | yes | At least two distinct known lexeme IDs |
 
 Compiled fields: `pairs`, each `{target, base}` where target is the lexeme text and base is its first translation. Target words and base words must be unique within the exercise.
+
+### Automatic warnings
+
+Free-text exercises generate a `warnings` list from each accepted answer, so authors do not write near misses by hand. A warning answer is added only when its normalized form is not already accepted and has not already been generated:
+
+- Remove one whitespace separated word from an accepted answer with at least two words: `Missing "<word>".`
+- Swap two adjacent words in an accepted answer with at least two words: `Check the word order.`
+- Strip diacritics from an accepted answer that contains them: `Check the accents.` This entry is skipped when `acceptMissingDiacritics` is true.
+
+Each warning is `{ "answer": "...", "message": "...", "count": 1 }`, where `answer` is the near-miss string, `message` is a short hint, and `count` is the number of warnings the answer counts as, defaulting to 1. Entries are ordered by accepted answer, then removals left to right, adjacent swaps left to right, and diacritics. The compiler omits `warnings` when no near miss is generated.
 
 ## Build outputs
 
@@ -262,4 +272,4 @@ Clients compare a learner answer against the exercise `accepted` list (or `choic
 4. Ignore leading `¿` and `¡` and trailing `.`, `!`, and `?`.
 5. If `normalization.acceptMissingDiacritics` is true, strip diacritics from both sides before comparing.
 
-The answer is correct when it matches any accepted entry.
+The answer is correct when it matches any accepted entry. Otherwise, compare it with each warning `answer` using the same normalization rules. A match is a near miss: show the warning `message` and apply `count` warning units, defaulting to 1. A warning match is not a correct answer.

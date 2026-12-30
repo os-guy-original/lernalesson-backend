@@ -8,7 +8,7 @@ import (
 
 const blankMarker = "___"
 
-func compileExercise(se sourceExercise, lexemes map[string]Lexeme, sentences map[string]Sentence) (Exercise, error) {
+func compileExercise(se sourceExercise, lexemes map[string]Lexeme, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
 	typ := cleanText(se.Type)
 	var (
 		ex  Exercise
@@ -18,11 +18,11 @@ func compileExercise(se sourceExercise, lexemes map[string]Lexeme, sentences map
 	case "multiple_choice":
 		ex, err = compileMultipleChoice(se, lexemes, sentences)
 	case "translate":
-		ex, err = compileTranslate(se, sentences)
+		ex, err = compileTranslate(se, sentences, normalization)
 	case "word_bank":
-		ex, err = compileWordBank(se, sentences)
+		ex, err = compileWordBank(se, sentences, normalization)
 	case "fill_blank":
-		ex, err = compileFillBlank(se, sentences)
+		ex, err = compileFillBlank(se, sentences, normalization)
 	case "match_pairs":
 		ex, err = compileMatchPairs(se, lexemes)
 	default:
@@ -80,7 +80,7 @@ func compileMultipleChoice(se sourceExercise, lexemes map[string]Lexeme, sentenc
 	return Exercise{Type: "multiple_choice", Prompt: p, Choices: choices, Answer: answer}, nil
 }
 
-func compileTranslate(se sourceExercise, sentences map[string]Sentence) (Exercise, error) {
+func compileTranslate(se sourceExercise, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
 	if se.Prompt != nil || len(se.Choices) > 0 || len(se.Lexemes) > 0 || cleanText(se.Answer) != "" {
 		return Exercise{}, errors.New("only accepts sentence, direction, accepted, explanation")
 	}
@@ -117,10 +117,11 @@ func compileTranslate(se sourceExercise, sentences map[string]Sentence) (Exercis
 		Direction: dir,
 		Prompt:    prompt,
 		Accepted:  accepted,
+		Warnings:  buildWarnings(accepted, normalization),
 	}, nil
 }
 
-func compileWordBank(se sourceExercise, sentences map[string]Sentence) (Exercise, error) {
+func compileWordBank(se sourceExercise, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
 	if se.Prompt != nil || len(se.Choices) > 0 || cleanText(se.Answer) != "" || cleanText(se.Direction) != "" || len(se.Lexemes) > 0 {
 		return Exercise{}, errors.New("only accepts sentence, accepted, explanation")
 	}
@@ -146,10 +147,11 @@ func compileWordBank(se sourceExercise, sentences map[string]Sentence) (Exercise
 		Prompt:   sn.Translations[0],
 		Tokens:   tokens,
 		Accepted: accepted,
+		Warnings: buildWarnings(accepted, normalization),
 	}, nil
 }
 
-func compileFillBlank(se sourceExercise, sentences map[string]Sentence) (Exercise, error) {
+func compileFillBlank(se sourceExercise, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
 	if se.Prompt != nil || cleanText(se.Direction) != "" || len(se.Lexemes) > 0 {
 		return Exercise{}, errors.New("only accepts sentence, answer, choices, accepted, explanation")
 	}
@@ -195,6 +197,7 @@ func compileFillBlank(se sourceExercise, sentences map[string]Sentence) (Exercis
 		Answer:   answer,
 		Choices:  choices,
 		Accepted: accepted,
+		Warnings: buildWarnings(accepted, normalization),
 	}, nil
 }
 
