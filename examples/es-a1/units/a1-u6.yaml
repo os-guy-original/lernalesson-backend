@@ -205,6 +205,106 @@ lessons:
     lexemes:
     - lex.es.plaza
     - lex.es.calle
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.supermercado
+    choices:
+    - supermarket
+    - yesterday
+    - The letter L
+    answer: supermarket
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.farmacia
+    choices:
+    - three
+    - pharmacy
+    - four
+    answer: pharmacy
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hospital
+    choices:
+    - nose
+    - chair
+    - hospital
+    answer: hospital
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.banco
+    choices:
+    - bank
+    - yesterday
+    - coat
+    answer: bank
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.estacion
+    choices:
+    - red
+    - The letter V
+    - station
+    answer: station
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.aeropuerto
+    choices:
+    - airport
+    - family
+    - cold
+    answer: airport
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.museo
+    choices:
+    - yellow
+    - museum
+    - have breakfast
+    answer: museum
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.restaurante
+    choices:
+    - on the dot
+    - restaurant
+    - tall
+    answer: restaurant
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.biblioteca
+    choices:
+    - ticket
+    - traffic light
+    - library
+    answer: library
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.iglesia
+    choices:
+    - journalist
+    - church
+    - hair
+    answer: church
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.plaza
+    choices:
+    - square
+    - foot
+    - winter
+    answer: square
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.calle
+    choices:
+    - fourteen
+    - street
+    - train
+    answer: street
+  - type: listen_word_bank
+    sentence: sent.es.0335
+  - type: dictation
+    sentence: sent.es.0340
 - id: es-a1/a1/u6/l2
   title: Directions
   introduces:
@@ -398,6 +498,106 @@ lessons:
     lexemes:
     - lex.es.esquina
     - lex.es.semaforo
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.derecha
+    choices:
+    - daughter
+    - right
+    - twenty
+    answer: right
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.izquierda
+    choices:
+    - one
+    - take a shower
+    - left
+    answer: left
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.recto
+    choices:
+    - See you later
+    - straight
+    - teacher
+    answer: straight
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cerca
+    choices:
+    - get up
+    - table
+    - near
+    answer: near
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.lejos
+    choices:
+    - money
+    - far
+    - sixteen
+    answer: far
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.aqui
+    choices:
+    - here
+    - father
+    - second
+    answer: here
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.alli
+    choices:
+    - sixteen
+    - to turn
+    - there
+    answer: there
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cruzar
+    choices:
+    - May
+    - to cross
+    - thirteen
+    answer: to cross
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.doblar
+    choices:
+    - living room
+    - to turn
+    - daughter
+    answer: to turn
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.seguir
+    choices:
+    - street
+    - minute
+    - to continue
+    answer: to continue
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.esquina
+    choices:
+    - kitchen
+    - corner
+    - Argentine
+    answer: corner
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.semaforo
+    choices:
+    - right
+    - traffic light
+    - nineteen
+    answer: traffic light
+  - type: listen_word_bank
+    sentence: sent.es.0351
+  - type: dictation
+    sentence: sent.es.0349
 - id: es-a1/a1/u6/l3
   title: House and Rooms
   introduces:
@@ -563,6 +763,90 @@ lessons:
     - lex.es.mesa
     - lex.es.silla
     - lex.es.cama
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.casa
+    choices:
+    - house
+    - exercise
+    - sport
+    answer: house
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.piso
+    choices:
+    - apartment
+    - snow
+    - father
+    answer: apartment
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.habitacion
+    choices:
+    - The letter Ñ
+    - room
+    - seventeen
+    answer: room
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cocina
+    choices:
+    - The letter A
+    - Sorry
+    - kitchen
+    answer: kitchen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.bano
+    choices:
+    - bathroom
+    - straight
+    - eye
+    answer: bathroom
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.salon
+    choices:
+    - yellow
+    - Thursday
+    - living room
+    answer: living room
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.dormitorio
+    choices:
+    - bedroom
+    - midnight
+    - Chilean
+    answer: bedroom
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.mesa
+    choices:
+    - table
+    - two
+    - ticket
+    answer: table
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.silla
+    choices:
+    - chair
+    - corner
+    - park
+    answer: chair
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cama
+    choices:
+    - bed
+    - handsome
+    - The letter L
+    answer: bed
+  - type: listen_word_bank
+    sentence: sent.es.0367
+  - type: dictation
+    sentence: sent.es.0361
 - id: es-a1/a1/u6/l4
   title: Asking and Giving Directions, part 1
   introduces:
@@ -665,6 +949,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0375
+  - type: listen_word_bank
+    sentence: sent.es.0374
+  - type: dictation
+    sentence: sent.es.0369
 - id: es-a1/a1/u6/l5
   title: Asking and Giving Directions, part 2
   introduces:
@@ -767,6 +1055,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0382
+  - type: listen_word_bank
+    sentence: sent.es.0380
+  - type: dictation
+    sentence: sent.es.0376
 - id: es-a1/a1/u6/l6
   title: 'Grammar: The verb estar'
   introduces:
@@ -799,6 +1091,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0386
     answer: abierta
+  - type: listen_word_bank
+    sentence: sent.es.0385
+  - type: dictation
+    sentence: sent.es.0383
 - id: es-a1/a1/u6/l7
   title: 'Grammar: Hay (impersonal haber)'
   introduces:
@@ -831,6 +1127,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0390
     answer: jugando
+  - type: listen_word_bank
+    sentence: sent.es.0389
+  - type: dictation
+    sentence: sent.es.0388
 - id: es-a1/a1/u6/l8
   title: 'Grammar: Prepositions of place'
   introduces:
@@ -863,3 +1163,7 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0394
     answer: llaves
+  - type: listen_word_bank
+    sentence: sent.es.0392
+  - type: dictation
+    sentence: sent.es.0394

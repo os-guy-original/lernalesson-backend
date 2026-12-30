@@ -25,6 +25,12 @@ func compileExercise(se sourceExercise, lexemes map[string]Lexeme, sentences map
 		ex, err = compileFillBlank(se, sentences, normalization)
 	case "match_pairs":
 		ex, err = compileMatchPairs(se, lexemes)
+	case "listen_choice":
+		ex, err = compileListenChoice(se, lexemes, sentences)
+	case "listen_word_bank":
+		ex, err = compileListenWordBank(se, sentences, normalization)
+	case "dictation":
+		ex, err = compileDictation(se, sentences, normalization)
 	default:
 		return Exercise{}, fmt.Errorf("unknown exercise type %q", se.Type)
 	}
@@ -66,18 +72,75 @@ func compileMultipleChoice(se sourceExercise, lexemes map[string]Lexeme, sentenc
 			return Exercise{}, fmt.Errorf("prompt: unknown sentence %q", p.Sentence)
 		}
 	}
-	choices, err := cleanChoices(se.Choices)
+	choices, answer, err := compileChoices(se)
 	if err != nil {
 		return Exercise{}, err
 	}
+	return Exercise{Type: "multiple_choice", Prompt: p, Choices: choices, Answer: answer}, nil
+}
+
+func compileListenChoice(se sourceExercise, lexemes map[string]Lexeme, sentences map[string]Sentence) (Exercise, error) {
+	if cleanText(se.Sentence) != "" || cleanText(se.Direction) != "" || len(se.Accepted) > 0 || len(se.Lexemes) > 0 {
+		return Exercise{}, errors.New("only accepts prompt, choices, answer, explanation")
+	}
+	if se.Prompt == nil {
+		return Exercise{}, errors.New("prompt is required")
+	}
+	p := Prompt{
+		Text:     cleanText(se.Prompt.Text),
+		Lexeme:   cleanText(se.Prompt.Lexeme),
+		Sentence: cleanText(se.Prompt.Sentence),
+	}
+	if p.Text != "" {
+		return Exercise{}, errors.New("prompt must reference an audio lexeme or sentence")
+	}
+	set := 0
+	for _, v := range []string{p.Lexeme, p.Sentence} {
+		if v != "" {
+			set++
+		}
+	}
+	if set != 1 {
+		return Exercise{}, errors.New("prompt must set exactly one of lexeme, sentence")
+	}
+	if p.Lexeme != "" {
+		lx, ok := lexemes[p.Lexeme]
+		if !ok {
+			return Exercise{}, fmt.Errorf("prompt: unknown lexeme %q", p.Lexeme)
+		}
+		if lx.Audio == "" {
+			return Exercise{}, fmt.Errorf("prompt: lexeme %q has no audio", p.Lexeme)
+		}
+	}
+	if p.Sentence != "" {
+		sn, ok := sentences[p.Sentence]
+		if !ok {
+			return Exercise{}, fmt.Errorf("prompt: unknown sentence %q", p.Sentence)
+		}
+		if sn.Audio == "" {
+			return Exercise{}, fmt.Errorf("prompt: sentence %q has no audio", p.Sentence)
+		}
+	}
+	choices, answer, err := compileChoices(se)
+	if err != nil {
+		return Exercise{}, err
+	}
+	return Exercise{Type: "listen_choice", Prompt: p, Choices: choices, Answer: answer}, nil
+}
+
+func compileChoices(se sourceExercise) ([]string, string, error) {
+	choices, err := cleanChoices(se.Choices)
+	if err != nil {
+		return nil, "", err
+	}
 	answer := cleanText(se.Answer)
 	if answer == "" {
-		return Exercise{}, errors.New("answer is required")
+		return nil, "", errors.New("answer is required")
 	}
 	if !contains(choices, answer) {
-		return Exercise{}, fmt.Errorf("answer %q is not one of the choices", answer)
+		return nil, "", fmt.Errorf("answer %q is not one of the choices", answer)
 	}
-	return Exercise{Type: "multiple_choice", Prompt: p, Choices: choices, Answer: answer}, nil
+	return choices, answer, nil
 }
 
 func compileTranslate(se sourceExercise, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
@@ -146,6 +209,65 @@ func compileWordBank(se sourceExercise, sentences map[string]Sentence, normaliza
 		Sentence: sid,
 		Prompt:   sn.Translations[0],
 		Tokens:   tokens,
+		Accepted: accepted,
+		Warnings: buildWarnings(accepted, normalization),
+	}, nil
+}
+
+func compileListenWordBank(se sourceExercise, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
+	if se.Prompt != nil || len(se.Choices) > 0 || cleanText(se.Answer) != "" || cleanText(se.Direction) != "" || len(se.Lexemes) > 0 {
+		return Exercise{}, errors.New("only accepts sentence, accepted, explanation")
+	}
+	sid := cleanText(se.Sentence)
+	if sid == "" {
+		return Exercise{}, errors.New("sentence is required")
+	}
+	sn, ok := sentences[sid]
+	if !ok {
+		return Exercise{}, fmt.Errorf("unknown sentence %q", sid)
+	}
+	if sn.Audio == "" {
+		return Exercise{}, fmt.Errorf("sentence %q has no audio", sid)
+	}
+	tokens := strings.Fields(sn.Text)
+	if len(tokens) < 2 {
+		return Exercise{}, fmt.Errorf("sentence %q needs at least two words for listen_word_bank", sid)
+	}
+	accepted, err := cleanAccepted(se.Accepted, []string{sn.Text})
+	if err != nil {
+		return Exercise{}, err
+	}
+	return Exercise{
+		Type:     "listen_word_bank",
+		Sentence: sid,
+		Tokens:   tokens,
+		Accepted: accepted,
+		Warnings: buildWarnings(accepted, normalization),
+	}, nil
+}
+
+func compileDictation(se sourceExercise, sentences map[string]Sentence, normalization Normalization) (Exercise, error) {
+	if se.Prompt != nil || len(se.Choices) > 0 || cleanText(se.Answer) != "" || cleanText(se.Direction) != "" || len(se.Lexemes) > 0 {
+		return Exercise{}, errors.New("only accepts sentence, accepted, explanation")
+	}
+	sid := cleanText(se.Sentence)
+	if sid == "" {
+		return Exercise{}, errors.New("sentence is required")
+	}
+	sn, ok := sentences[sid]
+	if !ok {
+		return Exercise{}, fmt.Errorf("unknown sentence %q", sid)
+	}
+	if sn.Audio == "" {
+		return Exercise{}, fmt.Errorf("sentence %q has no audio", sid)
+	}
+	accepted, err := cleanAccepted(se.Accepted, []string{sn.Text})
+	if err != nil {
+		return Exercise{}, err
+	}
+	return Exercise{
+		Type:     "dictation",
+		Sentence: sid,
 		Accepted: accepted,
 		Warnings: buildWarnings(accepted, normalization),
 	}, nil

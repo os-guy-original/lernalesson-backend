@@ -199,6 +199,106 @@ lessons:
     lexemes:
     - lex.es.billete
     - lex.es.parada
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.coche
+    choices:
+    - surname
+    - three
+    - car
+    answer: car
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.autobus
+    choices:
+    - Sunday
+    - bus
+    - to turn
+    answer: bus
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.tren
+    choices:
+    - beer
+    - train
+    - dance
+    answer: train
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.metro
+    choices:
+    - eighteen
+    - subway
+    - The letter Q
+    answer: subway
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.avion
+    choices:
+    - airplane
+    - to drive
+    - handsome
+    answer: airplane
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.bicicleta
+    choices:
+    - bicycle
+    - eight
+    - cheese
+    answer: bicycle
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.taxi
+    choices:
+    - snow
+    - straight
+    - taxi
+    answer: taxi
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.barco
+    choices:
+    - zero
+    - boat
+    - rice
+    answer: boat
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.conducir
+    choices:
+    - ten
+    - to drive
+    - daughter
+    answer: to drive
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.volar
+    choices:
+    - cold
+    - November
+    - to fly
+    answer: to fly
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.billete
+    choices:
+    - summer
+    - egg
+    - ticket
+    answer: ticket
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.parada
+    choices:
+    - stop
+    - minute
+    - four
+    answer: stop
+  - type: listen_word_bank
+    sentence: sent.es.0395
+  - type: dictation
+    sentence: sent.es.0396
 - id: es-a1/a1/u7/l2
   title: The Weather
   introduces:
@@ -398,6 +498,106 @@ lessons:
     lexemes:
     - lex.es.otono
     - lex.es.invierno
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.sol
+    choices:
+    - The letter T
+    - sun
+    - table
+    answer: sun
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.lluvia
+    choices:
+    - to be
+    - return
+    - rain
+    answer: rain
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nieve
+    choices:
+    - pen
+    - red
+    - snow
+    answer: snow
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.viento
+    choices:
+    - shopkeeper
+    - wind
+    - delighted
+    answer: wind
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nube
+    choices:
+    - cloud
+    - brother
+    - July
+    answer: cloud
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.calor
+    choices:
+    - heat
+    - answer
+    - theater
+    answer: heat
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.frio
+    choices:
+    - park
+    - eyes
+    - cold
+    answer: cold
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.temperatura
+    choices:
+    - run
+    - night
+    - temperature
+    answer: temperature
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.primavera
+    choices:
+    - to be called
+    - spring
+    - Good afternoon
+    answer: spring
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.verano
+    choices:
+    - on the dot
+    - noon
+    - summer
+    answer: summer
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.otono
+    choices:
+    - hospital
+    - afternoon
+    - autumn
+    answer: autumn
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.invierno
+    choices:
+    - six
+    - eleven
+    - winter
+    answer: winter
+  - type: listen_word_bank
+    sentence: sent.es.0407
+  - type: dictation
+    sentence: sent.es.0408
 - id: es-a1/a1/u7/l3
   title: Days, Months and Dates, part 1
   introduces:
@@ -600,6 +800,106 @@ lessons:
     lexemes:
     - lex.es.abril
     - lex.es.mayo
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.lunes
+    choices:
+    - Monday
+    - pink
+    - get up
+    answer: Monday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.martes
+    choices:
+    - The letter X
+    - Good morning
+    - Tuesday
+    answer: Tuesday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.miercoles
+    choices:
+    - Wednesday
+    - See you tomorrow
+    - autumn
+    answer: Wednesday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.jueves
+    choices:
+    - shopkeeper
+    - The letter Z
+    - Thursday
+    answer: Thursday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.viernes
+    choices:
+    - foot
+    - Friday
+    - April
+    answer: Friday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.sabado
+    choices:
+    - Saturday
+    - nose
+    - corner
+    answer: Saturday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.domingo
+    choices:
+    - Thank you
+    - Sunday
+    - apartment
+    answer: Sunday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.enero
+    choices:
+    - sixteen
+    - table
+    - January
+    answer: January
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.febrero
+    choices:
+    - The letter E
+    - French
+    - February
+    answer: February
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.marzo
+    choices:
+    - The letter S
+    - red
+    - March
+    answer: March
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.abril
+    choices:
+    - wine
+    - April
+    - Brazilian
+    answer: April
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.mayo
+    choices:
+    - green
+    - May
+    - get up
+    answer: May
+  - type: listen_word_bank
+    sentence: sent.es.0420
+  - type: dictation
+    sentence: sent.es.0421
 - id: es-a1/a1/u7/l4
   title: Days, Months and Dates, part 2
   introduces:
@@ -783,6 +1083,98 @@ lessons:
     - lex.es.hoy
     - lex.es.manana-2
     - lex.es.ayer
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.junio
+    choices:
+    - The letter E
+    - June
+    - cheese
+    answer: June
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.julio
+    choices:
+    - Good morning
+    - July
+    - spring
+    answer: July
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.agosto
+    choices:
+    - leg
+    - March
+    - August
+    answer: August
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.septiembre
+    choices:
+    - September
+    - have dinner
+    - cold
+    answer: September
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.octubre
+    choices:
+    - March
+    - October
+    - leg
+    answer: October
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.noviembre
+    choices:
+    - November
+    - sentence
+    - police officer
+    answer: November
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.diciembre
+    choices:
+    - December
+    - minute
+    - one
+    answer: December
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hoy
+    choices:
+    - water
+    - The letter N
+    - today
+    answer: today
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.manana-2
+    choices:
+    - tomorrow
+    - word
+    - temperature
+    answer: tomorrow
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ayer
+    choices:
+    - rest
+    - yesterday
+    - spring
+    answer: yesterday
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.fecha
+    choices:
+    - leg
+    - date
+    - family
+    answer: date
+  - type: listen_word_bank
+    sentence: sent.es.0439
+  - type: dictation
+    sentence: sent.es.0440
 - id: es-a1/a1/u7/l5
   title: 'Grammar: Ir a + infinitive (near future)'
   introduces:
@@ -815,6 +1207,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0445
     answer: llover
+  - type: listen_word_bank
+    sentence: sent.es.0442
+  - type: dictation
+    sentence: sent.es.0443
 - id: es-a1/a1/u7/l6
   title: 'Grammar: The verbs querer and poder'
   introduces:
@@ -847,6 +1243,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0449
     answer: profesora
+  - type: listen_word_bank
+    sentence: sent.es.0447
+  - type: dictation
+    sentence: sent.es.0446
 - id: es-a1/a1/u7/l7
   title: 'Grammar: Days of the week and temporal expressions'
   introduces:
@@ -879,3 +1279,7 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0453
     answer: Estudio
+  - type: listen_word_bank
+    sentence: sent.es.0451
+  - type: dictation
+    sentence: sent.es.0450

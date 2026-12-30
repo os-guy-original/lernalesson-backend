@@ -83,7 +83,7 @@ lessons:
 
 ### Exercises
 
-Every exercise needs `type` and accepts an optional `explanation`. Fields that belong to other types are rejected.
+Every exercise needs `type` and accepts an optional `explanation`. Fields that belong to other types are rejected. Listening exercises require the referenced lexeme or sentence to have an `audio` asset.
 
 **multiple_choice**
 
@@ -132,6 +132,34 @@ Compiled fields: `text` (first occurrence of `answer` replaced by `___`), `sente
 | `lexemes` | yes | At least two distinct known lexeme IDs |
 
 Compiled fields: `pairs`, each `{target, base}` where target is the lexeme text and base is its first translation. Target words and base words must be unique within the exercise.
+
+**listen_choice**
+
+| Field | Required | Notes |
+|---|---|---|
+| `prompt` | yes | Exactly one of `lexeme`, `sentence`; the referenced item must have `audio` |
+| `choices` | yes | At least two unique non-empty strings |
+| `answer` | yes | Must be one of `choices` |
+
+Compiled fields: `prompt` object, `choices`, `answer`. The client plays the prompt audio instead of showing written prompt text.
+
+**listen_word_bank**
+
+| Field | Required | Notes |
+|---|---|---|
+| `sentence` | yes | Known sentence ID with `audio` and at least two whitespace separated words |
+| `accepted` | no | Extra accepted answers |
+
+Compiled fields: `sentence`, `tokens` (whitespace split target text), `accepted` (starts with target text), `warnings` (generated automatically). The client plays the sentence audio as the prompt and does not show a written translation.
+
+**dictation**
+
+| Field | Required | Notes |
+|---|---|---|
+| `sentence` | yes | Known sentence ID with `audio` |
+| `accepted` | no | Extra accepted answers |
+
+Compiled fields: `sentence`, `accepted` (starts with target text), `warnings` (generated automatically). The learner writes the target text heard in the sentence audio.
 
 ### Automatic warnings
 

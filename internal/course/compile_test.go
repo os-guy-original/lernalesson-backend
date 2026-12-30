@@ -143,6 +143,108 @@ func TestCompileSpanishA1(t *testing.T) {
 	}
 }
 
+func TestCompileListeningExercises(t *testing.T) {
+	files := baseCourse()
+	files["content/lexemes.yaml"] = strings.Replace(files["content/lexemes.yaml"], "text: pan", "text: pan\n    audio: audio/es/pan.opus", 1)
+	files["content/sentences.yaml"] = strings.Replace(files["content/sentences.yaml"], "text: El pan es bueno.", "text: El pan es bueno.\n    audio: audio/es/0001.opus", 1)
+	files["assets/audio/es/pan.opus"] = "pan"
+	files["assets/audio/es/0001.opus"] = "sentence"
+	files["units/a.yaml"] = `id: es-from-en/u1
+title: Unit one
+lessons:
+  - id: es-from-en/u1/l1
+    title: Lesson one
+    introduces: [lex.es.pan, sent.es.0001]
+    exercises:
+      - type: listen_choice
+        prompt: { lexeme: lex.es.pan }
+        choices: [bread, water]
+        answer: bread
+      - type: listen_choice
+        prompt: { sentence: sent.es.0001 }
+        choices: [The bread is good., The water is good.]
+        answer: The bread is good.
+      - type: listen_word_bank
+        sentence: sent.es.0001
+        accepted: [El pan está bueno.]
+      - type: dictation
+        sentence: sent.es.0001
+`
+	c, err := Compile(writeCourse(t, files))
+	if err != nil {
+		t.Fatalf("Compile: %v", err)
+	}
+	ex := c.Units[0].Lessons[0].Exercises
+	if len(ex) != 4 {
+		t.Fatalf("got %d exercises, want 4", len(ex))
+	}
+	lc := ex[0]
+	if lc.Type != "listen_choice" || lc.Answer != "bread" || !reflect.DeepEqual(lc.Choices, []string{"bread", "water"}) {
+		t.Fatalf("unexpected lexeme listen_choice: %+v", lc)
+	}
+	if p, ok := lc.Prompt.(Prompt); !ok || p.Lexeme != "lex.es.pan" || p.Text != "" || p.Sentence != "" {
+		t.Fatalf("unexpected lexeme listen_choice prompt: %#v", lc.Prompt)
+	}
+	ls := ex[1]
+	if ls.Type != "listen_choice" || ls.Answer != "The bread is good." {
+		t.Fatalf("unexpected sentence listen_choice: %+v", ls)
+	}
+	if p, ok := ls.Prompt.(Prompt); !ok || p.Sentence != "sent.es.0001" {
+		t.Fatalf("unexpected sentence listen_choice prompt: %#v", ls.Prompt)
+	}
+	lw := ex[2]
+	if lw.Type != "listen_word_bank" || lw.Prompt != nil || lw.Sentence != "sent.es.0001" {
+		t.Fatalf("unexpected listen_word_bank: %+v", lw)
+	}
+	if want := []string{"El", "pan", "es", "bueno."}; !reflect.DeepEqual(lw.Tokens, want) {
+		t.Fatalf("listen_word_bank tokens = %v, want %v", lw.Tokens, want)
+	}
+	if want := []string{"El pan es bueno.", "El pan está bueno."}; !reflect.DeepEqual(lw.Accepted, want) {
+		t.Fatalf("listen_word_bank accepted = %v, want %v", lw.Accepted, want)
+	}
+	if !hasWarning(lw.Warnings, Warning{Answer: "pan es bueno.", Message: `Missing "El".`, Count: 1}) {
+		t.Fatalf("listen_word_bank warnings missing missing-word warning: %+v", lw.Warnings)
+	}
+	d := ex[3]
+	if d.Type != "dictation" || d.Prompt != nil || d.Sentence != "sent.es.0001" {
+		t.Fatalf("unexpected dictation: %+v", d)
+	}
+	if want := []string{"El pan es bueno."}; !reflect.DeepEqual(d.Accepted, want) {
+		t.Fatalf("dictation accepted = %v, want %v", d.Accepted, want)
+	}
+	if !hasWarning(d.Warnings, Warning{Answer: "El pan bueno.", Message: `Missing "es".`, Count: 1}) {
+		t.Fatalf("dictation warnings missing missing-word warning: %+v", d.Warnings)
+	}
+}
+
+func TestCompileSpanishA1Listening(t *testing.T) {
+	c, err := Compile("../../examples/es-a1")
+	if err != nil {
+		t.Fatalf("Compile: %v", err)
+	}
+	for _, lx := range c.Lexemes {
+		if lx.Audio == "" {
+			t.Fatalf("lexeme %q has no audio", lx.ID)
+		}
+	}
+	for _, sn := range c.Sentences {
+		if sn.Audio == "" {
+			t.Fatalf("sentence %q has no audio", sn.ID)
+		}
+	}
+	counts := map[string]int{}
+	for _, u := range c.Units {
+		for _, l := range u.Lessons {
+			for _, e := range l.Exercises {
+				counts[e.Type]++
+			}
+		}
+	}
+	if counts["listen_choice"] < 250 || counts["listen_word_bank"] < 50 || counts["dictation"] < 50 {
+		t.Fatalf("listening exercise counts too low: %v", counts)
+	}
+}
+
 func hasWarning(list []Warning, want Warning) bool {
 	for _, w := range list {
 		if w == want {
@@ -471,6 +573,41 @@ func TestCompileErrors(t *testing.T) {
 				f["units/a.yaml"] = strings.Replace(f["units/a.yaml"], "lexemes: [lex.es.pan, lex.es.casa]", "lexemes: [lex.es.pan]", 1)
 			},
 			wantErr: "at least two lexemes",
+		},
+		{
+			name: "listen choice rejects text prompt",
+			mutate: func(f map[string]string) {
+				f["units/a.yaml"] = strings.Replace(f["units/a.yaml"], "type: multiple_choice\n        prompt: { lexeme: lex.es.pan }", "type: listen_choice\n        prompt: { text: bread }", 1)
+			},
+			wantErr: "reference an audio lexeme or sentence",
+		},
+		{
+			name: "listen choice lexeme needs audio",
+			mutate: func(f map[string]string) {
+				f["units/a.yaml"] = strings.Replace(f["units/a.yaml"], "type: multiple_choice", "type: listen_choice", 1)
+			},
+			wantErr: `lexeme "lex.es.pan" has no audio`,
+		},
+		{
+			name: "listen choice sentence needs audio",
+			mutate: func(f map[string]string) {
+				f["units/a.yaml"] = strings.Replace(f["units/a.yaml"], "type: translate\n        sentence: sent.es.0001\n        direction: base_to_target", "type: listen_choice\n        prompt: { sentence: sent.es.0001 }\n        choices: [bread, water]\n        answer: bread", 1)
+			},
+			wantErr: `sentence "sent.es.0001" has no audio`,
+		},
+		{
+			name: "listen word bank needs audio",
+			mutate: func(f map[string]string) {
+				f["units/a.yaml"] = strings.Replace(f["units/a.yaml"], "type: word_bank", "type: listen_word_bank", 1)
+			},
+			wantErr: `sentence "sent.es.0001" has no audio`,
+		},
+		{
+			name: "dictation needs audio",
+			mutate: func(f map[string]string) {
+				f["units/a.yaml"] = strings.Replace(f["units/a.yaml"], "type: word_bank", "type: dictation", 1)
+			},
+			wantErr: `sentence "sent.es.0001" has no audio`,
 		},
 	}
 

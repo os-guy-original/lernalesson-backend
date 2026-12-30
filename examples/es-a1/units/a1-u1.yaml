@@ -155,6 +155,82 @@ lessons:
     - lex.es.g
     - lex.es.h
     - lex.es.i
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.a
+    choices:
+    - Monday
+    - The letter A
+    - afternoon
+    answer: The letter A
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.b
+    choices:
+    - The letter B
+    - doctor
+    - grandfather
+    answer: The letter B
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.c
+    choices:
+    - The letter C
+    - run
+    - hospital
+    answer: The letter C
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.d
+    choices:
+    - swim
+    - Please
+    - The letter D
+    answer: The letter D
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.e
+    choices:
+    - temperature
+    - The letter E
+    - street
+    answer: The letter E
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.f
+    choices:
+    - The letter F
+    - friend
+    - What is your name?
+    answer: The letter F
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.g
+    choices:
+    - The letter G
+    - rice
+    - dance
+    answer: The letter G
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.h
+    choices:
+    - brother
+    - head
+    - The letter H
+    answer: The letter H
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.i
+    choices:
+    - read
+    - The letter I
+    - get up
+    answer: The letter I
+  - type: listen_word_bank
+    sentence: sent.es.0001
+  - type: dictation
+    sentence: sent.es.0002
 - id: es-a1/a1/u1/l2
   title: The Alphabet, part 2
   introduces:
@@ -307,6 +383,82 @@ lessons:
     - lex.es.o
     - lex.es.p
     - lex.es.q
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.j
+    choices:
+    - The letter J
+    - nice to meet you
+    - mother
+    answer: The letter J
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.k
+    choices:
+    - hour
+    - rice
+    - The letter K
+    answer: The letter K
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.l
+    choices:
+    - midnight
+    - teacher
+    - The letter L
+    answer: The letter L
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.m
+    choices:
+    - The letter J
+    - question
+    - The letter M
+    answer: The letter M
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.n
+    choices:
+    - The letter N
+    - black
+    - airport
+    answer: The letter N
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.n-2
+    choices:
+    - brother
+    - The letter Ñ
+    - hand
+    answer: The letter Ñ
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.o
+    choices:
+    - The letter O
+    - The letter F
+    - I'm sorry
+    answer: The letter O
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.p
+    choices:
+    - The letter P
+    - The letter A
+    - morning
+    answer: The letter P
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.q
+    choices:
+    - The letter Q
+    - exercise
+    - supermarket
+    answer: The letter Q
+  - type: listen_word_bank
+    sentence: sent.es.0015
+  - type: dictation
+    sentence: sent.es.0018
 - id: es-a1/a1/u1/l3
   title: The Alphabet, part 3
   introduces:
@@ -459,6 +611,82 @@ lessons:
     - lex.es.x
     - lex.es.y
     - lex.es.z
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.r
+    choices:
+    - July
+    - The letter R
+    - lawyer
+    answer: The letter R
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.s
+    choices:
+    - ugly
+    - I'm sorry
+    - The letter S
+    answer: The letter S
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.t
+    choices:
+    - The letter T
+    - supermarket
+    - Japanese
+    answer: The letter T
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.u
+    choices:
+    - green
+    - The letter U
+    - pharmacy
+    answer: The letter U
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.v
+    choices:
+    - dress
+    - square
+    - The letter V
+    answer: The letter V
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.w
+    choices:
+    - The letter W
+    - run
+    - five
+    answer: The letter W
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.x
+    choices:
+    - police officer
+    - The letter X
+    - one
+    answer: The letter X
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.y
+    choices:
+    - zero
+    - The letter Y
+    - fourteen
+    answer: The letter Y
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.z
+    choices:
+    - student
+    - The letter Z
+    - seventeen
+    answer: The letter Z
+  - type: listen_word_bank
+    sentence: sent.es.0024
+  - type: dictation
+    sentence: sent.es.0025
 - id: es-a1/a1/u1/l4
   title: Numbers 0-20, part 1
   introduces:
@@ -639,6 +867,98 @@ lessons:
     - lex.es.siete
     - lex.es.ocho
     - lex.es.nueve
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cero
+    choices:
+    - eyes
+    - zero
+    - bicycle
+    answer: zero
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.uno
+    choices:
+    - one
+    - there
+    - police officer
+    answer: one
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.dos
+    choices:
+    - Hello
+    - age
+    - two
+    answer: two
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.tres
+    choices:
+    - to drive
+    - three
+    - two
+    answer: three
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cuatro
+    choices:
+    - surname
+    - four
+    - friend
+    answer: four
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cinco
+    choices:
+    - five
+    - The letter Y
+    - coat
+    answer: five
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.seis
+    choices:
+    - six
+    - eleven
+    - sixteen
+    answer: six
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.siete
+    choices:
+    - seven
+    - there
+    - The letter U
+    answer: seven
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ocho
+    choices:
+    - eight
+    - to live
+    - traffic light
+    answer: eight
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nueve
+    choices:
+    - restaurant
+    - nine
+    - second
+    answer: nine
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.diez
+    choices:
+    - question
+    - ten
+    - January
+    answer: ten
+  - type: listen_word_bank
+    sentence: sent.es.0028
+  - type: dictation
+    sentence: sent.es.0029
 - id: es-a1/a1/u1/l5
   title: Numbers 0-20, part 2
   introduces:
@@ -807,6 +1127,90 @@ lessons:
     - lex.es.dieciocho
     - lex.es.diecinueve
     - lex.es.veinte
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.once
+    choices:
+    - shopkeeper
+    - foot
+    - eleven
+    answer: eleven
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.doce
+    choices:
+    - twelve
+    - English
+    - library
+    answer: twelve
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.trece
+    choices:
+    - thirteen
+    - head
+    - spring
+    answer: thirteen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.catorce
+    choices:
+    - green
+    - fourteen
+    - today
+    answer: fourteen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.quince
+    choices:
+    - traffic light
+    - fifteen
+    - book
+    answer: fifteen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.dieciseis
+    choices:
+    - spring
+    - sixteen
+    - six
+    answer: sixteen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.diecisiete
+    choices:
+    - seventeen
+    - to be called
+    - eighteen
+    answer: seventeen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.dieciocho
+    choices:
+    - eighteen
+    - shopkeeper
+    - The letter O
+    answer: eighteen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.diecinueve
+    choices:
+    - nineteen
+    - The letter F
+    - pants
+    answer: nineteen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.veinte
+    choices:
+    - February
+    - twenty
+    - The letter T
+    answer: twenty
+  - type: listen_word_bank
+    sentence: sent.es.0041
+  - type: dictation
+    sentence: sent.es.0042
 - id: es-a1/a1/u1/l6
   title: Classroom Objects and Learning
   introduces:
@@ -975,6 +1379,90 @@ lessons:
     - lex.es.pregunta
     - lex.es.respuesta
     - lex.es.ejercicio
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.libro
+    choices:
+    - son
+    - house
+    - book
+    answer: book
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cuaderno
+    choices:
+    - on the dot
+    - eleven
+    - notebook
+    answer: notebook
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.boligrafo
+    choices:
+    - bed
+    - six
+    - pen
+    answer: pen
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.lapiz
+    choices:
+    - pencil
+    - Good morning
+    - friend
+    answer: pencil
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pagina
+    choices:
+    - page
+    - eighteen
+    - cheese
+    answer: page
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.palabra
+    choices:
+    - age
+    - The letter T
+    - word
+    answer: word
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.frase
+    choices:
+    - sentence
+    - second
+    - architect
+    answer: sentence
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pregunta
+    choices:
+    - egg
+    - question
+    - February
+    answer: question
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.respuesta
+    choices:
+    - answer
+    - pants
+    - airport
+    answer: answer
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ejercicio
+    choices:
+    - exercise
+    - The letter Ñ
+    - The letter X
+    answer: exercise
+  - type: listen_word_bank
+    sentence: sent.es.0051
+  - type: dictation
+    sentence: sent.es.0055
 - id: es-a1/a1/u1/l7
   title: Greetings and Courtesy
   introduces:
@@ -1177,6 +1665,106 @@ lessons:
     lexemes:
     - lex.es.perdon
     - lex.es.lo-siento
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hola
+    choices:
+    - Hello
+    - son
+    - blonde
+    answer: Hello
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.adios
+    choices:
+    - Goodbye
+    - egg
+    - The letter I
+    answer: Goodbye
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.buenos-dias
+    choices:
+    - beer
+    - summer
+    - Good morning
+    answer: Good morning
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.buenas-tardes
+    choices:
+    - Good afternoon
+    - February
+    - rain
+    answer: Good afternoon
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.buenas-noches
+    choices:
+    - subway
+    - Good night
+    - student
+    answer: Good night
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hasta-luego
+    choices:
+    - Please
+    - to continue
+    - See you later
+    answer: See you later
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hasta-manana
+    choices:
+    - nurse
+    - subway
+    - See you tomorrow
+    answer: See you tomorrow
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.por-favor
+    choices:
+    - Please
+    - name
+    - French
+    answer: Please
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.gracias
+    choices:
+    - Thank you
+    - Italian
+    - hair
+    answer: Thank you
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.de-nada
+    choices:
+    - You're welcome
+    - twenty
+    - to continue
+    answer: You're welcome
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.perdon
+    choices:
+    - head
+    - Goodbye
+    - Sorry
+    answer: Sorry
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.lo-siento
+    choices:
+    - wind
+    - I'm sorry
+    - Sunday
+    answer: I'm sorry
+  - type: listen_word_bank
+    sentence: sent.es.0059
+  - type: dictation
+    sentence: sent.es.0060
 - id: es-a1/a1/u1/l8
   title: Personal Introductions
   introduces:
@@ -1364,6 +1952,106 @@ lessons:
     lexemes:
     - lex.es.mucho-gusto
     - lex.es.como-te-llamas
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nombre
+    choices:
+    - dress
+    - name
+    - Tuesday
+    answer: name
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.apellido
+    choices:
+    - nineteen
+    - meat
+    - surname
+    answer: surname
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.edad
+    choices:
+    - far
+    - age
+    - answer
+    answer: age
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nacionalidad
+    choices:
+    - far
+    - afternoon
+    - nationality
+    answer: nationality
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.llamarse
+    choices:
+    - notebook
+    - to be called
+    - taxi
+    answer: to be called
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ser
+    choices:
+    - leg
+    - sport
+    - to be
+    answer: to be
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.tener
+    choices:
+    - nineteen
+    - skirt
+    - to have
+    answer: to have
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.vivir
+    choices:
+    - to be called
+    - hand
+    - to live
+    answer: to live
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.presentar
+    choices:
+    - to introduce
+    - nice to meet you
+    - police officer
+    answer: to introduce
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.encantado
+    choices:
+    - return
+    - delighted
+    - The letter N
+    answer: delighted
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.mucho-gusto
+    choices:
+    - park
+    - nice to meet you
+    - May
+    answer: nice to meet you
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.como-te-llamas
+    choices:
+    - What is your name?
+    - kitchen
+    - The letter A
+    answer: What is your name?
+  - type: listen_word_bank
+    sentence: sent.es.0076
+  - type: dictation
+    sentence: sent.es.0078
 - id: es-a1/a1/u1/l9
   title: Greetings and Introductions, part 1
   introduces:
@@ -1467,6 +2155,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0089
+  - type: listen_word_bank
+    sentence: sent.es.0084
+  - type: dictation
+    sentence: sent.es.0085
 - id: es-a1/a1/u1/l10
   title: Greetings and Introductions, part 2
   introduces:
@@ -1569,6 +2261,10 @@ lessons:
     sentence: sent.es.0096
     direction: target_to_base
   - type: word_bank
+    sentence: sent.es.0096
+  - type: listen_word_bank
+    sentence: sent.es.0092
+  - type: dictation
     sentence: sent.es.0096
 - id: es-a1/a1/u1/l11
   title: Greetings and Introductions, part 3
@@ -1675,6 +2371,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0103
+  - type: listen_word_bank
+    sentence: sent.es.0099
+  - type: dictation
+    sentence: sent.es.0102
 - id: es-a1/a1/u1/l12
   title: 'Grammar: The verb ser'
   introduces:
@@ -1707,6 +2407,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0107
     answer: media
+  - type: listen_word_bank
+    sentence: sent.es.0106
+  - type: dictation
+    sentence: sent.es.0105
 - id: es-a1/a1/u1/l13
   title: 'Grammar: The verb tener'
   introduces:
@@ -1739,6 +2443,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0111
     answer: Tienes
+  - type: listen_word_bank
+    sentence: sent.es.0110
+  - type: dictation
+    sentence: sent.es.0111
 - id: es-a1/a1/u1/l14
   title: 'Grammar: Subject pronouns'
   introduces:
@@ -1771,6 +2479,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0115
     answer: Vosotros
+  - type: listen_word_bank
+    sentence: sent.es.0113
+  - type: dictation
+    sentence: sent.es.0115
 - id: es-a1/a1/u1/l15
   title: 'Grammar: Definite articles'
   introduces:
@@ -1803,6 +2515,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0119
     answer: difícil
+  - type: listen_word_bank
+    sentence: sent.es.0119
+  - type: dictation
+    sentence: sent.es.0118
 - id: es-a1/a1/u1/l16
   title: 'Grammar: Question and exclamation marks'
   introduces:
@@ -1834,3 +2550,7 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0122
     answer: pregunto
+  - type: listen_word_bank
+    sentence: sent.es.0120
+  - type: dictation
+    sentence: sent.es.0122

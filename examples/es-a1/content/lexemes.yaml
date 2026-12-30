@@ -5,162 +5,189 @@ lexemes:
   - The letter A
   pos: noun
   notes: 'IPA: /a/'
+  audio: audio/es/ecad9606f88c74eb.opus
 - id: lex.es.b
   text: B
   translations:
   - The letter B
   pos: noun
   notes: 'IPA: /be/'
+  audio: audio/es/f97e26d0b0ffce0e.opus
 - id: lex.es.c
   text: C
   translations:
   - The letter C
   pos: noun
   notes: 'IPA: /θe/'
+  audio: audio/es/2b808cbc60c53e4b.opus
 - id: lex.es.d
   text: D
   translations:
   - The letter D
   pos: noun
   notes: 'IPA: /de/'
+  audio: audio/es/88a5be06957e8bf1.opus
 - id: lex.es.e
   text: E
   translations:
   - The letter E
   pos: noun
   notes: 'IPA: /e/'
+  audio: audio/es/fe0153c999159842.opus
 - id: lex.es.f
   text: F
   translations:
   - The letter F
   pos: noun
   notes: 'IPA: /ˈefe/'
+  audio: audio/es/f3530adb0426a29c.opus
 - id: lex.es.g
   text: G
   translations:
   - The letter G
   pos: noun
   notes: 'IPA: /xe/'
+  audio: audio/es/8a42e8c8541b5535.opus
 - id: lex.es.h
   text: H
   translations:
   - The letter H
   pos: noun
   notes: 'IPA: /ˈatʃe/'
+  audio: audio/es/bc0b6482589e64bc.opus
 - id: lex.es.i
   text: I
   translations:
   - The letter I
   pos: noun
   notes: 'IPA: /i/'
+  audio: audio/es/4ea53cb0ae0ef01b.opus
 - id: lex.es.j
   text: J
   translations:
   - The letter J
   pos: noun
   notes: 'IPA: /ˈxota/'
+  audio: audio/es/2824b61c7bf653fc.opus
 - id: lex.es.k
   text: K
   translations:
   - The letter K
   pos: noun
   notes: 'IPA: /ka/'
+  audio: audio/es/e30b58fe6ff79e75.opus
 - id: lex.es.l
   text: L
   translations:
   - The letter L
   pos: noun
   notes: 'IPA: /ˈele/'
+  audio: audio/es/7ed7ee85c197dca1.opus
 - id: lex.es.m
   text: M
   translations:
   - The letter M
   pos: noun
   notes: 'IPA: /ˈeme/'
+  audio: audio/es/4a1df3d142b3cd77.opus
 - id: lex.es.n
   text: N
   translations:
   - The letter N
   pos: noun
   notes: 'IPA: /ˈene/'
+  audio: audio/es/907f006aed20ad71.opus
 - id: lex.es.n-2
   text: Ñ
   translations:
   - The letter Ñ
   pos: noun
   notes: 'IPA: /ˈeɲe/'
+  audio: audio/es/d51deea0771c589e.opus
 - id: lex.es.o
   text: O
   translations:
   - The letter O
   pos: noun
   notes: 'IPA: /o/'
+  audio: audio/es/b419154b11bed48c.opus
 - id: lex.es.p
   text: P
   translations:
   - The letter P
   pos: noun
   notes: 'IPA: /pe/'
+  audio: audio/es/61bd6e7032f21511.opus
 - id: lex.es.q
   text: Q
   translations:
   - The letter Q
   pos: noun
   notes: 'IPA: /ku/'
+  audio: audio/es/1ed83b8a7d41f228.opus
 - id: lex.es.r
   text: R
   translations:
   - The letter R
   pos: noun
   notes: 'IPA: /ˈere/'
+  audio: audio/es/25779c3a185666d4.opus
 - id: lex.es.s
   text: S
   translations:
   - The letter S
   pos: noun
   notes: 'IPA: /ˈese/'
+  audio: audio/es/12c5d3fea52fa7b9.opus
 - id: lex.es.t
   text: T
   translations:
   - The letter T
   pos: noun
   notes: 'IPA: /te/'
+  audio: audio/es/50ff2a7e8a9101da.opus
 - id: lex.es.u
   text: U
   translations:
   - The letter U
   pos: noun
   notes: 'IPA: /u/'
+  audio: audio/es/49062be43c795656.opus
 - id: lex.es.v
   text: V
   translations:
   - The letter V
   pos: noun
   notes: 'IPA: /ˈuβe/'
+  audio: audio/es/6ec37b984a86e019.opus
 - id: lex.es.w
   text: W
   translations:
   - The letter W
   pos: noun
   notes: 'IPA: /ˈuβe ˈðoβle/'
+  audio: audio/es/da08037661c5eb53.opus
 - id: lex.es.x
   text: X
   translations:
   - The letter X
   pos: noun
   notes: 'IPA: /ˈekis/'
+  audio: audio/es/160175e7bc5ee32a.opus
 - id: lex.es.y
   text: Y
   translations:
   - The letter Y
   pos: noun
   notes: 'IPA: /ʝe/'
+  audio: audio/es/0c31008b145fdd91.opus
 - id: lex.es.z
   text: Z
   translations:
   - The letter Z
   pos: noun
   notes: 'IPA: /ˈθeta/'
+  audio: audio/es/000b5917d132c055.opus
 - id: lex.es.hola
   text: hola
   translations:
@@ -168,408 +195,476 @@ lexemes:
   - Hi
   pos: phrase
   notes: 'IPA: /ˈola/'
+  audio: audio/es/fbd79b4775dd1c54.opus
 - id: lex.es.adios
   text: adiós
   translations:
   - Goodbye
   pos: phrase
   notes: 'IPA: /aˈðjos/'
+  audio: audio/es/e1736001591f5cf0.opus
 - id: lex.es.buenos-dias
   text: buenos días
   translations:
   - Good morning
   pos: phrase
   notes: 'IPA: /ˈbwenos ˈdias/'
+  audio: audio/es/1a0f90ec69234dea.opus
 - id: lex.es.buenas-tardes
   text: buenas tardes
   translations:
   - Good afternoon
   pos: phrase
   notes: 'IPA: /ˈbwenas ˈtaɾdes/'
+  audio: audio/es/d6b9b6c03b79b722.opus
 - id: lex.es.buenas-noches
   text: buenas noches
   translations:
   - Good night
   pos: phrase
   notes: 'IPA: /ˈbwenas ˈnotʃes/'
+  audio: audio/es/22576f982ad861e3.opus
 - id: lex.es.hasta-luego
   text: hasta luego
   translations:
   - See you later
   pos: phrase
   notes: 'IPA: /ˈasta ˈlweɣo/'
+  audio: audio/es/70ae874ed9f28b41.opus
 - id: lex.es.hasta-manana
   text: hasta mañana
   translations:
   - See you tomorrow
   pos: phrase
   notes: 'IPA: /ˈasta maˈɲana/'
+  audio: audio/es/cd40a481b988248e.opus
 - id: lex.es.por-favor
   text: por favor
   translations:
   - Please
   pos: phrase
   notes: 'IPA: /poɾ faˈβoɾ/'
+  audio: audio/es/54db4b9f8790f3a2.opus
 - id: lex.es.gracias
   text: gracias
   translations:
   - Thank you
   pos: phrase
   notes: 'IPA: /ˈɡɾaθjas/'
+  audio: audio/es/456d3296590bce22.opus
 - id: lex.es.de-nada
   text: de nada
   translations:
   - You're welcome
   pos: phrase
   notes: 'IPA: /de ˈnaða/'
+  audio: audio/es/8826717ad4796bc1.opus
 - id: lex.es.perdon
   text: perdón
   translations:
   - Sorry
   pos: phrase
   notes: 'IPA: /peɾˈðon/'
+  audio: audio/es/6f202b0e1e37cd7d.opus
 - id: lex.es.lo-siento
   text: lo siento
   translations:
   - I'm sorry
   pos: phrase
   notes: 'IPA: /lo ˈsjento/'
+  audio: audio/es/2110dae6163b3101.opus
 - id: lex.es.cero
   text: cero
   translations:
   - zero
   pos: numeral
   notes: 'IPA: /ˈθeɾo/'
+  audio: audio/es/41b84f344f6c1f0a.opus
 - id: lex.es.uno
   text: uno
   translations:
   - one
   pos: numeral
   notes: 'IPA: /ˈuno/'
+  audio: audio/es/d31f721195c0ad08.opus
 - id: lex.es.dos
   text: dos
   translations:
   - two
   pos: numeral
   notes: 'IPA: /dos/'
+  audio: audio/es/01ad8e8ba62acf00.opus
 - id: lex.es.tres
   text: tres
   translations:
   - three
   pos: numeral
   notes: 'IPA: /tɾes/'
+  audio: audio/es/2ee7ca4273e5eef3.opus
 - id: lex.es.cuatro
   text: cuatro
   translations:
   - four
   pos: numeral
   notes: 'IPA: /ˈkwatɾo/'
+  audio: audio/es/8c616306e3a00fea.opus
 - id: lex.es.cinco
   text: cinco
   translations:
   - five
   pos: numeral
   notes: 'IPA: /ˈθinko/'
+  audio: audio/es/2badcb033545b905.opus
 - id: lex.es.seis
   text: seis
   translations:
   - six
   pos: numeral
   notes: 'IPA: /sejs/'
+  audio: audio/es/d47c1b55f77bd662.opus
 - id: lex.es.siete
   text: siete
   translations:
   - seven
   pos: numeral
   notes: 'IPA: /ˈsjete/'
+  audio: audio/es/34916bfe94454304.opus
 - id: lex.es.ocho
   text: ocho
   translations:
   - eight
   pos: numeral
   notes: 'IPA: /ˈotʃo/'
+  audio: audio/es/1984b14be205df84.opus
 - id: lex.es.nueve
   text: nueve
   translations:
   - nine
   pos: numeral
   notes: 'IPA: /ˈnweβe/'
+  audio: audio/es/f09afbcc09493d71.opus
 - id: lex.es.diez
   text: diez
   translations:
   - ten
   pos: numeral
   notes: 'IPA: /djeθ/'
+  audio: audio/es/abb3b5bc3644b19c.opus
 - id: lex.es.once
   text: once
   translations:
   - eleven
   pos: numeral
   notes: 'IPA: /ˈonθe/'
+  audio: audio/es/2edd25d7444c249f.opus
 - id: lex.es.doce
   text: doce
   translations:
   - twelve
   pos: numeral
   notes: 'IPA: /ˈdoθe/'
+  audio: audio/es/caeda4fb510720b0.opus
 - id: lex.es.trece
   text: trece
   translations:
   - thirteen
   pos: numeral
   notes: 'IPA: /ˈtɾeθe/'
+  audio: audio/es/b7a0d528b24d30ad.opus
 - id: lex.es.catorce
   text: catorce
   translations:
   - fourteen
   pos: numeral
   notes: 'IPA: /kaˈtoɾθe/'
+  audio: audio/es/83985f987868abb9.opus
 - id: lex.es.quince
   text: quince
   translations:
   - fifteen
   pos: numeral
   notes: 'IPA: /ˈkinθe/'
+  audio: audio/es/ff7b091ec2907674.opus
 - id: lex.es.dieciseis
   text: dieciséis
   translations:
   - sixteen
   pos: numeral
   notes: 'IPA: /djeθiˈsejs/'
+  audio: audio/es/fc07863aeb69371e.opus
 - id: lex.es.diecisiete
   text: diecisiete
   translations:
   - seventeen
   pos: numeral
   notes: 'IPA: /djeθiˈsjete/'
+  audio: audio/es/27d0f0a9359d3793.opus
 - id: lex.es.dieciocho
   text: dieciocho
   translations:
   - eighteen
   pos: numeral
   notes: 'IPA: /djeˈθjotʃo/'
+  audio: audio/es/553cfa6f6cbd9625.opus
 - id: lex.es.diecinueve
   text: diecinueve
   translations:
   - nineteen
   pos: numeral
   notes: 'IPA: /djeθiˈnweβe/'
+  audio: audio/es/cab6f36c3b7078f0.opus
 - id: lex.es.veinte
   text: veinte
   translations:
   - twenty
   pos: numeral
   notes: 'IPA: /ˈbeinte/'
+  audio: audio/es/3f37bf27d921720e.opus
 - id: lex.es.nombre
   text: nombre
   translations:
   - name
   pos: noun
   notes: 'IPA: /ˈnombɾe/'
+  audio: audio/es/911810d39a43b63e.opus
 - id: lex.es.apellido
   text: apellido
   translations:
   - surname
   pos: noun
   notes: 'IPA: /apeˈʝiðo/'
+  audio: audio/es/e7c43a2d52d1d3f1.opus
 - id: lex.es.edad
   text: edad
   translations:
   - age
   pos: noun
   notes: 'IPA: /eˈðad/'
+  audio: audio/es/a689fc8306ba660a.opus
 - id: lex.es.nacionalidad
   text: nacionalidad
   translations:
   - nationality
   pos: noun
   notes: 'IPA: /naθjonaliˈðad/'
+  audio: audio/es/29268ae21208a3ab.opus
 - id: lex.es.llamarse
   text: llamarse
   translations:
   - to be called
   pos: verb
   notes: 'IPA: /ʝaˈmaɾse/'
+  audio: audio/es/e3f79c9c2df44f6e.opus
 - id: lex.es.ser
   text: ser
   translations:
   - to be
   pos: verb
   notes: 'IPA: /ˈseɾ/'
+  audio: audio/es/85cb22f574d2afff.opus
 - id: lex.es.tener
   text: tener
   translations:
   - to have
   pos: verb
   notes: 'IPA: /teˈneɾ/'
+  audio: audio/es/2ccfa8ae2f438069.opus
 - id: lex.es.vivir
   text: vivir
   translations:
   - to live
   pos: verb
   notes: 'IPA: /biˈβiɾ/'
+  audio: audio/es/a8b8d98cca3e21bd.opus
 - id: lex.es.presentar
   text: presentar
   translations:
   - to introduce
   pos: verb
   notes: 'IPA: /pɾesenˈtaɾ/'
+  audio: audio/es/8ad34a49c0e13b4e.opus
 - id: lex.es.encantado
   text: encantado
   translations:
   - delighted
   pos: adjective
   notes: 'IPA: /eŋkanˈtaðo/'
+  audio: audio/es/a86c5425f9246699.opus
 - id: lex.es.mucho-gusto
   text: mucho gusto
   translations:
   - nice to meet you
   pos: phrase
   notes: 'IPA: /ˈmutʃo ˈɡusto/'
+  audio: audio/es/db98ede7de3b9450.opus
 - id: lex.es.como-te-llamas
   text: ¿cómo te llamas?
   translations:
   - What is your name?
   pos: phrase
   notes: 'IPA: /ˈkomo te ˈʝamas/'
+  audio: audio/es/feccbb79489436aa.opus
 - id: lex.es.espanol
   text: español
   translations:
   - Spanish
   pos: adjective
   notes: 'IPA: /espaˈɲol/'
+  audio: audio/es/3a064daed536cd07.opus
 - id: lex.es.mexicano
   text: mexicano
   translations:
   - Mexican
   pos: adjective
   notes: 'IPA: /mexiˈkano/'
+  audio: audio/es/ed0e010a48ac0e3f.opus
 - id: lex.es.argentino
   text: argentino
   translations:
   - Argentine
   pos: adjective
   notes: 'IPA: /aɾxenˈtino/'
+  audio: audio/es/e1d9cf3ee38922ac.opus
 - id: lex.es.colombiano
   text: colombiano
   translations:
   - Colombian
   pos: adjective
   notes: 'IPA: /kolomˈbjano/'
+  audio: audio/es/09ae01fdbd2ed3b1.opus
 - id: lex.es.chileno
   text: chileno
   translations:
   - Chilean
   pos: adjective
   notes: 'IPA: /tʃiˈleno/'
+  audio: audio/es/453bdff309256a9b.opus
 - id: lex.es.frances
   text: francés
   translations:
   - French
   pos: adjective
   notes: 'IPA: /fɾanˈθes/'
+  audio: audio/es/ee922c23e958cc71.opus
 - id: lex.es.ingles
   text: inglés
   translations:
   - English
   pos: adjective
   notes: 'IPA: /iŋˈɡles/'
+  audio: audio/es/c5fb7c3675460454.opus
 - id: lex.es.italiano
   text: italiano
   translations:
   - Italian
   pos: adjective
   notes: 'IPA: /itaˈljano/'
+  audio: audio/es/f561979c4b4a0e02.opus
 - id: lex.es.aleman
   text: alemán
   translations:
   - German
   pos: adjective
   notes: 'IPA: /aleˈman/'
+  audio: audio/es/83f924e8010c34f7.opus
 - id: lex.es.japones
   text: japonés
   translations:
   - Japanese
   pos: adjective
   notes: 'IPA: /xapoˈnes/'
+  audio: audio/es/456430fdea1b0aa1.opus
 - id: lex.es.brasileno
   text: brasileño
   translations:
   - Brazilian
   pos: adjective
   notes: 'IPA: /bɾasiˈleɲo/'
+  audio: audio/es/77228a81dd4c97ff.opus
 - id: lex.es.extranjero
   text: extranjero
   translations:
   - foreigner
   pos: noun
   notes: 'IPA: /ekstɾaŋˈxeɾo/'
+  audio: audio/es/43ecf656b3994179.opus
 - id: lex.es.profesor
   text: profesor
   translations:
   - teacher
   pos: noun
   notes: 'IPA: /pɾofeˈsoɾ/'
+  audio: audio/es/e407aefe2c5af9c4.opus
 - id: lex.es.medico
   text: médico
   translations:
   - doctor
   pos: noun
   notes: 'IPA: /ˈmeðiko/'
+  audio: audio/es/8a662c8310b7e31e.opus
 - id: lex.es.ingeniero
   text: ingeniero
   translations:
   - engineer
   pos: noun
   notes: 'IPA: /iŋxeˈnjeɾo/'
+  audio: audio/es/7c11ac0cfa96b606.opus
 - id: lex.es.abogado
   text: abogado
   translations:
   - lawyer
   pos: noun
   notes: 'IPA: /aβoˈɣaðo/'
+  audio: audio/es/c3fcac77fb5c8f5e.opus
 - id: lex.es.enfermero
   text: enfermero
   translations:
   - nurse
   pos: noun
   notes: 'IPA: /eɱfeɾˈmeɾo/'
+  audio: audio/es/311f9d38948a884f.opus
 - id: lex.es.cocinero
   text: cocinero
   translations:
   - cook
   pos: noun
   notes: 'IPA: /koθiˈneɾo/'
+  audio: audio/es/e79f7627cfd47c1f.opus
 - id: lex.es.estudiante
   text: estudiante
   translations:
   - student
   pos: noun
   notes: 'IPA: /estuˈðjante/'
+  audio: audio/es/f617abcd2cb2c20a.opus
 - id: lex.es.periodista
   text: periodista
   translations:
   - journalist
   pos: noun
   notes: 'IPA: /peɾjoˈðista/'
+  audio: audio/es/a6d59c854a3fab3a.opus
 - id: lex.es.dependiente
   text: dependiente
   translations:
   - shopkeeper
   pos: noun
   notes: 'IPA: /depenˈdjente/'
+  audio: audio/es/e1bab161b550b1ee.opus
 - id: lex.es.arquitecto
   text: arquitecto
   translations:
   - architect
   pos: noun
   notes: 'IPA: /aɾkiˈtekto/'
+  audio: audio/es/ffdd8211cc8a60f0.opus
 - id: lex.es.policia
   text: policía
   translations:
   - police officer
   pos: noun
   notes: 'IPA: /poliˈθia/'
+  audio: audio/es/e0fc70e7d458d486.opus
 - id: lex.es.trabajar
   text: trabajar
   translations:
@@ -578,168 +673,196 @@ lexemes:
   - do a job
   pos: verb
   notes: 'IPA: /tɾaβaˈxaɾ/'
+  audio: audio/es/dfc12782e6830cca.opus
 - id: lex.es.madre
   text: madre
   translations:
   - mother
   pos: noun
   notes: 'IPA: /ˈmaðɾe/'
+  audio: audio/es/d27d5219911390a6.opus
 - id: lex.es.padre
   text: padre
   translations:
   - father
   pos: noun
   notes: 'IPA: /ˈpaðɾe/'
+  audio: audio/es/08aa230e299e5b7b.opus
 - id: lex.es.hermano
   text: hermano
   translations:
   - brother
   pos: noun
   notes: 'IPA: /eɾˈmano/'
+  audio: audio/es/0a5e4d05489f82db.opus
 - id: lex.es.hermana
   text: hermana
   translations:
   - sister
   pos: noun
   notes: 'IPA: /eɾˈmana/'
+  audio: audio/es/d99a90bdf61e8bbe.opus
 - id: lex.es.hijo
   text: hijo
   translations:
   - son
   pos: noun
   notes: 'IPA: /ˈixo/'
+  audio: audio/es/62c29aecff168900.opus
 - id: lex.es.hija
   text: hija
   translations:
   - daughter
   pos: noun
   notes: 'IPA: /ˈixa/'
+  audio: audio/es/96be17d259218131.opus
 - id: lex.es.abuelo
   text: abuelo
   translations:
   - grandfather
   pos: noun
   notes: 'IPA: /aˈβwelo/'
+  audio: audio/es/920a3bfb80d6de78.opus
 - id: lex.es.abuela
   text: abuela
   translations:
   - grandmother
   pos: noun
   notes: 'IPA: /aˈβwela/'
+  audio: audio/es/9e5770b06ed407e8.opus
 - id: lex.es.tio
   text: tío
   translations:
   - uncle
   pos: noun
   notes: 'IPA: /ˈtio/'
+  audio: audio/es/14e0e791bc917b16.opus
 - id: lex.es.primo
   text: primo
   translations:
   - cousin
   pos: noun
   notes: 'IPA: /ˈpɾimo/'
+  audio: audio/es/e2ae1d9933e13953.opus
 - id: lex.es.esposo
   text: esposo
   translations:
   - husband
   pos: noun
   notes: 'IPA: /esˈposo/'
+  audio: audio/es/9b2648f3fa461c87.opus
 - id: lex.es.sobrino
   text: sobrino
   translations:
   - nephew
   pos: noun
   notes: 'IPA: /soˈβɾino/'
+  audio: audio/es/08285dc8065a1ccb.opus
 - id: lex.es.alto
   text: alto
   translations:
   - tall
   pos: adjective
   notes: 'IPA: /ˈalto/'
+  audio: audio/es/c28831c5ff452844.opus
 - id: lex.es.bajo
   text: bajo
   translations:
   - short
   pos: adjective
   notes: 'IPA: /ˈbaxo/'
+  audio: audio/es/fdc0fe499f92cd98.opus
 - id: lex.es.gordo
   text: gordo
   translations:
   - fat
   pos: adjective
   notes: 'IPA: /ˈɡoɾðo/'
+  audio: audio/es/8424e79757ef8440.opus
 - id: lex.es.delgado
   text: delgado
   translations:
   - thin
   pos: adjective
   notes: 'IPA: /delˈɣaðo/'
+  audio: audio/es/b15787645e8f1a90.opus
 - id: lex.es.joven
   text: joven
   translations:
   - young
   pos: adjective
   notes: 'IPA: /ˈxoβen/'
+  audio: audio/es/c637b111d8da46b1.opus
 - id: lex.es.mayor
   text: mayor
   translations:
   - elderly
   pos: adjective
   notes: 'IPA: /maˈʝoɾ/'
+  audio: audio/es/5ea954d3f1b70526.opus
 - id: lex.es.guapo
   text: guapo
   translations:
   - handsome
   pos: adjective
   notes: 'IPA: /ˈɡwapo/'
+  audio: audio/es/1e0770f4b46f40f2.opus
 - id: lex.es.feo
   text: feo
   translations:
   - ugly
   pos: adjective
   notes: 'IPA: /ˈfeo/'
+  audio: audio/es/85f0395adbfe195e.opus
 - id: lex.es.rubio
   text: rubio
   translations:
   - blonde
   pos: adjective
   notes: 'IPA: /ˈruβjo/'
+  audio: audio/es/f65b8637219382f6.opus
 - id: lex.es.moreno
   text: moreno
   translations:
   - dark-haired
   pos: adjective
   notes: 'IPA: /moˈɾeno/'
+  audio: audio/es/e1bc03d4553d3796.opus
 - id: lex.es.pelo
   text: pelo
   translations:
   - hair
   pos: noun
   notes: 'IPA: /ˈpelo/'
+  audio: audio/es/c636df54798b1e91.opus
 - id: lex.es.ojos
   text: ojos
   translations:
   - eyes
   pos: noun
   notes: 'IPA: /ˈoxos/'
+  audio: audio/es/fb37c67cbfdce9ca.opus
 - id: lex.es.despertarse
   text: despertarse
   translations:
   - wake up
   pos: verb
   notes: 'IPA: /despeɾˈtaɾse/'
+  audio: audio/es/02063bcd4db689c3.opus
 - id: lex.es.levantarse
   text: levantarse
   translations:
   - get up
   pos: verb
   notes: 'IPA: /leβanˈtaɾse/'
+  audio: audio/es/fd55617244a49bbb.opus
 - id: lex.es.ducharse
   text: ducharse
   translations:
   - take a shower
   pos: verb
   notes: 'IPA: /duˈtʃaɾse/'
+  audio: audio/es/7ecc21a245d9709d.opus
 - id: lex.es.desayunar
   text: desayunar
   translations:
@@ -747,12 +870,14 @@ lexemes:
   - eat breakfast
   pos: verb
   notes: 'IPA: /desaʝuˈnaɾ/'
+  audio: audio/es/d352dcc8d798d596.opus
 - id: lex.es.vestirse
   text: vestirse
   translations:
   - get dressed
   pos: verb
   notes: 'IPA: /besˈtiɾse/'
+  audio: audio/es/6af62b2c11447c70.opus
 - id: lex.es.almorzar
   text: almorzar
   translations:
@@ -760,6 +885,7 @@ lexemes:
   - eat lunch
   pos: verb
   notes: 'IPA: /almoɾˈθaɾ/'
+  audio: audio/es/daafba04f5dba0a2.opus
 - id: lex.es.volver
   text: volver
   translations:
@@ -767,6 +893,7 @@ lexemes:
   - go back
   pos: verb
   notes: 'IPA: /bolˈβeɾ/'
+  audio: audio/es/fa40433b603f1223.opus
 - id: lex.es.cenar
   text: cenar
   translations:
@@ -774,18 +901,21 @@ lexemes:
   - eat dinner
   pos: verb
   notes: 'IPA: /θeˈnaɾ/'
+  audio: audio/es/cbcae4137385d547.opus
 - id: lex.es.acostarse
   text: acostarse
   translations:
   - go to bed
   pos: verb
   notes: 'IPA: /akosˈtaɾse/'
+  audio: audio/es/4f79296a542dab1c.opus
 - id: lex.es.leer
   text: leer
   translations:
   - read
   pos: verb
   notes: 'IPA: /leˈeɾ/'
+  audio: audio/es/cd1c095f8071a29a.opus
 - id: lex.es.descansar
   text: descansar
   translations:
@@ -793,60 +923,70 @@ lexemes:
   - relax
   pos: verb
   notes: 'IPA: /deskanˈsaɾ/'
+  audio: audio/es/fb2aa14844e329b2.opus
 - id: lex.es.hora
   text: hora
   translations:
   - hour
   pos: noun
   notes: 'IPA: /ˈoɾa/'
+  audio: audio/es/eddd234c1da0d906.opus
 - id: lex.es.minuto
   text: minuto
   translations:
   - minute
   pos: noun
   notes: 'IPA: /miˈnuto/'
+  audio: audio/es/5f9c9add80c8c7e3.opus
 - id: lex.es.segundo
   text: segundo
   translations:
   - second
   pos: noun
   notes: 'IPA: /seˈɣundo/'
+  audio: audio/es/3ae9b6b3fbb89e21.opus
 - id: lex.es.reloj
   text: reloj
   translations:
   - clock
   pos: noun
   notes: 'IPA: /reˈlox/'
+  audio: audio/es/08b5f423fb98c944.opus
 - id: lex.es.manana
   text: mañana
   translations:
   - morning
   pos: noun
   notes: 'IPA: /maˈɲana/'
+  audio: audio/es/0be04390ec070871.opus
 - id: lex.es.tarde
   text: tarde
   translations:
   - afternoon
   pos: noun
   notes: 'IPA: /ˈtaɾðe/'
+  audio: audio/es/2aa61868d4271f1f.opus
 - id: lex.es.noche
   text: noche
   translations:
   - night
   pos: noun
   notes: 'IPA: /ˈnotʃe/'
+  audio: audio/es/6b2c413589393330.opus
 - id: lex.es.mediodia
   text: mediodía
   translations:
   - noon
   pos: noun
   notes: 'IPA: /meðjoˈðia/'
+  audio: audio/es/e9a25db788894a83.opus
 - id: lex.es.medianoche
   text: medianoche
   translations:
   - midnight
   pos: noun
   notes: 'IPA: /meðjaˈnotʃe/'
+  audio: audio/es/eb9c12a1409c17f2.opus
 - id: lex.es.en-punto
   text: en punto
   translations:
@@ -854,90 +994,105 @@ lexemes:
   - sharp
   pos: phrase
   notes: 'IPA: /en ˈpunto/'
+  audio: audio/es/b7b12b42ed2eb81e.opus
 - id: lex.es.y-media
   text: y media
   translations:
   - half past
   pos: phrase
   notes: 'IPA: /i ˈmeðja/'
+  audio: audio/es/75bf1335bacb7a64.opus
 - id: lex.es.y-cuarto
   text: y cuarto
   translations:
   - quarter past
   pos: phrase
   notes: 'IPA: /i ˈkwaɾto/'
+  audio: audio/es/a9b9d10fd2f330f3.opus
 - id: lex.es.agua
   text: agua
   translations:
   - water
   pos: noun
   notes: 'IPA: /ˈaɣwa/'
+  audio: audio/es/5bb447784b5e264c.opus
 - id: lex.es.pan
   text: pan
   translations:
   - bread
   pos: noun
   notes: 'IPA: /ˈpan/'
+  audio: audio/es/461181d02e8fbcfc.opus
 - id: lex.es.leche
   text: leche
   translations:
   - milk
   pos: noun
   notes: 'IPA: /ˈletʃe/'
+  audio: audio/es/c61c864dae643282.opus
 - id: lex.es.queso
   text: queso
   translations:
   - cheese
   pos: noun
   notes: 'IPA: /ˈkeso/'
+  audio: audio/es/7713cb874f40e5a5.opus
 - id: lex.es.carne
   text: carne
   translations:
   - meat
   pos: noun
   notes: 'IPA: /ˈkaɾne/'
+  audio: audio/es/977848e4dec82cef.opus
 - id: lex.es.pescado
   text: pescado
   translations:
   - fish
   pos: noun
   notes: 'IPA: /pesˈkaðo/'
+  audio: audio/es/9a9de2b4788f8446.opus
 - id: lex.es.fruta
   text: fruta
   translations:
   - fruit
   pos: noun
   notes: 'IPA: /ˈfɾuta/'
+  audio: audio/es/a97c415aae2ec57e.opus
 - id: lex.es.verdura
   text: verdura
   translations:
   - vegetable
   pos: noun
   notes: 'IPA: /beɾˈðuɾa/'
+  audio: audio/es/383b1a8d5dbf9207.opus
 - id: lex.es.arroz
   text: arroz
   translations:
   - rice
   pos: noun
   notes: 'IPA: /aˈroθ/'
+  audio: audio/es/1c4e319307dc5515.opus
 - id: lex.es.vino
   text: vino
   translations:
   - wine
   pos: noun
   notes: 'IPA: /ˈbino/'
+  audio: audio/es/74eb60cbe31881af.opus
 - id: lex.es.cerveza
   text: cerveza
   translations:
   - beer
   pos: noun
   notes: 'IPA: /θeɾˈβeθa/'
+  audio: audio/es/215f11d59497e468.opus
 - id: lex.es.huevo
   text: huevo
   translations:
   - egg
   pos: noun
   notes: 'IPA: /ˈweβo/'
+  audio: audio/es/2dc8e8356e065f71.opus
 - id: lex.es.cine
   text: cine
   translations:
@@ -945,6 +1100,7 @@ lexemes:
   - movie theater
   pos: noun
   notes: 'IPA: /ˈθine/'
+  audio: audio/es/92c88d573afe792f.opus
 - id: lex.es.teatro
   text: teatro
   translations:
@@ -952,18 +1108,21 @@ lexemes:
   - theatre
   pos: noun
   notes: 'IPA: /teˈatɾo/'
+  audio: audio/es/ea72cc3386d6051f.opus
 - id: lex.es.parque
   text: parque
   translations:
   - park
   pos: noun
   notes: 'IPA: /ˈpaɾke/'
+  audio: audio/es/35257754c605a0ef.opus
 - id: lex.es.playa
   text: playa
   translations:
   - beach
   pos: noun
   notes: 'IPA: /ˈplaʝa/'
+  audio: audio/es/0e8099434c2325df.opus
 - id: lex.es.deporte
   text: deporte
   translations:
@@ -971,108 +1130,126 @@ lexemes:
   - exercise
   pos: noun
   notes: 'IPA: /deˈpoɾte/'
+  audio: audio/es/b35834a08fcc4d05.opus
 - id: lex.es.musica
   text: música
   translations:
   - music
   pos: noun
   notes: 'IPA: /ˈmusika/'
+  audio: audio/es/f709d8081d3420ad.opus
 - id: lex.es.bailar
   text: bailar
   translations:
   - dance
   pos: verb
   notes: 'IPA: /baiˈlaɾ/'
+  audio: audio/es/a50519fc677763d3.opus
 - id: lex.es.correr
   text: correr
   translations:
   - run
   pos: verb
   notes: 'IPA: /koˈreɾ/'
+  audio: audio/es/e8931aede832b386.opus
 - id: lex.es.nadar
   text: nadar
   translations:
   - swim
   pos: verb
   notes: 'IPA: /naˈðaɾ/'
+  audio: audio/es/5da275d8d3c5fc6b.opus
 - id: lex.es.viajar
   text: viajar
   translations:
   - travel
   pos: verb
   notes: 'IPA: /bjaˈxaɾ/'
+  audio: audio/es/bec08ffa06e5ea89.opus
 - id: lex.es.supermercado
   text: supermercado
   translations:
   - supermarket
   pos: noun
   notes: 'IPA: /supeɾmeɾˈkaðo/'
+  audio: audio/es/663b07b2c4d54874.opus
 - id: lex.es.farmacia
   text: farmacia
   translations:
   - pharmacy
   pos: noun
   notes: 'IPA: /faɾˈmaθja/'
+  audio: audio/es/2b911ffd88a8d2d2.opus
 - id: lex.es.hospital
   text: hospital
   translations:
   - hospital
   pos: noun
   notes: 'IPA: /ospiˈtal/'
+  audio: audio/es/bce4cf8d1003a7c4.opus
 - id: lex.es.banco
   text: banco
   translations:
   - bank
   pos: noun
   notes: 'IPA: /ˈbanko/'
+  audio: audio/es/9680f99c191b114d.opus
 - id: lex.es.estacion
   text: estación
   translations:
   - station
   pos: noun
   notes: 'IPA: /estaˈθjon/'
+  audio: audio/es/989479ff93434084.opus
 - id: lex.es.aeropuerto
   text: aeropuerto
   translations:
   - airport
   pos: noun
   notes: 'IPA: /aeɾoˈpweɾto/'
+  audio: audio/es/b5396edbcc9cbafc.opus
 - id: lex.es.museo
   text: museo
   translations:
   - museum
   pos: noun
   notes: 'IPA: /muˈseo/'
+  audio: audio/es/0d23d08cbb5b7fd0.opus
 - id: lex.es.restaurante
   text: restaurante
   translations:
   - restaurant
   pos: noun
   notes: 'IPA: /restauˈɾante/'
+  audio: audio/es/2cbca4dea0b58883.opus
 - id: lex.es.biblioteca
   text: biblioteca
   translations:
   - library
   pos: noun
   notes: 'IPA: /biβljoˈteka/'
+  audio: audio/es/e2297335d70e5fff.opus
 - id: lex.es.iglesia
   text: iglesia
   translations:
   - church
   pos: noun
   notes: 'IPA: /iˈɣlesja/'
+  audio: audio/es/528fc03724361304.opus
 - id: lex.es.plaza
   text: plaza
   translations:
   - square
   pos: noun
   notes: 'IPA: /ˈplaθa/'
+  audio: audio/es/e1b425fb8cd60ca5.opus
 - id: lex.es.calle
   text: calle
   translations:
   - street
   pos: noun
   notes: 'IPA: /ˈkaʝe/'
+  audio: audio/es/7a0fd7456132d4f4.opus
 - id: lex.es.derecha
   text: derecha
   translations:
@@ -1080,6 +1257,7 @@ lexemes:
   - the side opposite the left
   pos: noun
   notes: 'IPA: /deˈɾetʃa/'
+  audio: audio/es/e0967f3f45bcaa6e.opus
 - id: lex.es.izquierda
   text: izquierda
   translations:
@@ -1087,6 +1265,7 @@ lexemes:
   - the side opposite the right
   pos: noun
   notes: 'IPA: /iθˈkjeɾða/'
+  audio: audio/es/867a19e4d0a40792.opus
 - id: lex.es.recto
   text: recto
   translations:
@@ -1094,6 +1273,7 @@ lexemes:
   - in a straight line without veering
   pos: adverb
   notes: 'IPA: /ˈrekto/'
+  audio: audio/es/149b42b43162f034.opus
 - id: lex.es.cerca
   text: cerca
   translations:
@@ -1101,6 +1281,7 @@ lexemes:
   - a short distance away
   pos: adverb
   notes: 'IPA: /ˈθeɾka/'
+  audio: audio/es/53578ad48497e3a5.opus
 - id: lex.es.lejos
   text: lejos
   translations:
@@ -1108,6 +1289,7 @@ lexemes:
   - at a great distance
   pos: adverb
   notes: 'IPA: /ˈlexos/'
+  audio: audio/es/81792c619276dc44.opus
 - id: lex.es.aqui
   text: aquí
   translations:
@@ -1115,6 +1297,7 @@ lexemes:
   - in this place
   pos: adverb
   notes: 'IPA: /aˈki/'
+  audio: audio/es/395e32097f5dd129.opus
 - id: lex.es.alli
   text: allí
   translations:
@@ -1122,24 +1305,28 @@ lexemes:
   - in that place
   pos: adverb
   notes: 'IPA: /aˈʝi/'
+  audio: audio/es/b099239a74219130.opus
 - id: lex.es.cruzar
   text: cruzar
   translations:
   - to cross
   pos: verb
   notes: 'IPA: /kɾuˈθaɾ/'
+  audio: audio/es/5a983a9bbca8a3cd.opus
 - id: lex.es.doblar
   text: doblar
   translations:
   - to turn
   pos: verb
   notes: 'IPA: /doˈβlaɾ/'
+  audio: audio/es/acc288927fd6d8bd.opus
 - id: lex.es.seguir
   text: seguir
   translations:
   - to continue
   pos: verb
   notes: 'IPA: /seˈɣiɾ/'
+  audio: audio/es/f2a7149f06276638.opus
 - id: lex.es.esquina
   text: esquina
   translations:
@@ -1147,30 +1334,35 @@ lexemes:
   - an angle of a street
   pos: noun
   notes: 'IPA: /esˈkina/'
+  audio: audio/es/15b3c76cea71135c.opus
 - id: lex.es.semaforo
   text: semáforo
   translations:
   - traffic light
   pos: noun
   notes: 'IPA: /seˈmafoɾo/'
+  audio: audio/es/c8bb2a9afc3c6143.opus
 - id: lex.es.coche
   text: coche
   translations:
   - car
   pos: noun
   notes: 'IPA: /ˈkotʃe/'
+  audio: audio/es/ea9e6a7921b0f61f.opus
 - id: lex.es.autobus
   text: autobús
   translations:
   - bus
   pos: noun
   notes: 'IPA: /autoˈβus/'
+  audio: audio/es/dbec64a1cd71ad2b.opus
 - id: lex.es.tren
   text: tren
   translations:
   - train
   pos: noun
   notes: 'IPA: /ˈtɾen/'
+  audio: audio/es/509a639acf2d7554.opus
 - id: lex.es.metro
   text: metro
   translations:
@@ -1178,48 +1370,56 @@ lexemes:
   - underground train
   pos: noun
   notes: 'IPA: /ˈmetɾo/'
+  audio: audio/es/cdb585600f7cabb9.opus
 - id: lex.es.avion
   text: avión
   translations:
   - airplane
   pos: noun
   notes: 'IPA: /aˈβjon/'
+  audio: audio/es/e4603cc261353eff.opus
 - id: lex.es.bicicleta
   text: bicicleta
   translations:
   - bicycle
   pos: noun
   notes: 'IPA: /biθiˈkleta/'
+  audio: audio/es/abb50537901505c4.opus
 - id: lex.es.taxi
   text: taxi
   translations:
   - taxi
   pos: noun
   notes: 'IPA: /ˈtaksi/'
+  audio: audio/es/8e234bba2d375a18.opus
 - id: lex.es.barco
   text: barco
   translations:
   - boat
   pos: noun
   notes: 'IPA: /ˈbaɾko/'
+  audio: audio/es/3a6068a216b53251.opus
 - id: lex.es.conducir
   text: conducir
   translations:
   - to drive
   pos: verb
   notes: 'IPA: /konduˈθiɾ/'
+  audio: audio/es/977b5e22f0b46e3f.opus
 - id: lex.es.volar
   text: volar
   translations:
   - to fly
   pos: verb
   notes: 'IPA: /boˈlaɾ/'
+  audio: audio/es/162d05596d2938ea.opus
 - id: lex.es.billete
   text: billete
   translations:
   - ticket
   pos: noun
   notes: 'IPA: /biˈʝete/'
+  audio: audio/es/46c707035c0d7593.opus
 - id: lex.es.parada
   text: parada
   translations:
@@ -1227,507 +1427,604 @@ lexemes:
   - a place where transport stops
   pos: noun
   notes: 'IPA: /paˈɾaða/'
+  audio: audio/es/483b50e3538b01e9.opus
 - id: lex.es.sol
   text: sol
   translations:
   - sun
   pos: noun
   notes: 'IPA: /ˈsol/'
+  audio: audio/es/3a730a752e2ce289.opus
 - id: lex.es.lluvia
   text: lluvia
   translations:
   - rain
   pos: noun
   notes: 'IPA: /ˈʝuβja/'
+  audio: audio/es/ccfb9ea766f4fdb6.opus
 - id: lex.es.nieve
   text: nieve
   translations:
   - snow
   pos: noun
   notes: 'IPA: /ˈnjeβe/'
+  audio: audio/es/75e26917c9e961d5.opus
 - id: lex.es.viento
   text: viento
   translations:
   - wind
   pos: noun
   notes: 'IPA: /ˈbjento/'
+  audio: audio/es/71bb3a07e58fa10e.opus
 - id: lex.es.nube
   text: nube
   translations:
   - cloud
   pos: noun
   notes: 'IPA: /ˈnuβe/'
+  audio: audio/es/e3d651c7a25260e8.opus
 - id: lex.es.calor
   text: calor
   translations:
   - heat
   pos: noun
   notes: 'IPA: /kaˈloɾ/'
+  audio: audio/es/3051e6cd7c9ef8c7.opus
 - id: lex.es.frio
   text: frío
   translations:
   - cold
   pos: noun
   notes: 'IPA: /ˈfɾio/'
+  audio: audio/es/ada14ef698535335.opus
 - id: lex.es.temperatura
   text: temperatura
   translations:
   - temperature
   pos: noun
   notes: 'IPA: /tempeɾaˈtuɾa/'
+  audio: audio/es/62c4d116278539a0.opus
 - id: lex.es.primavera
   text: primavera
   translations:
   - spring
   pos: noun
   notes: 'IPA: /pɾimaˈβeɾa/'
+  audio: audio/es/522f6268bbc82728.opus
 - id: lex.es.verano
   text: verano
   translations:
   - summer
   pos: noun
   notes: 'IPA: /beˈɾano/'
+  audio: audio/es/96b89c2ef61578e2.opus
 - id: lex.es.otono
   text: otoño
   translations:
   - autumn
   pos: noun
   notes: 'IPA: /oˈtoɲo/'
+  audio: audio/es/327ba92a6e515807.opus
 - id: lex.es.invierno
   text: invierno
   translations:
   - winter
   pos: noun
   notes: 'IPA: /imˈbjeɾno/'
+  audio: audio/es/84ba804da7073720.opus
 - id: lex.es.rojo
   text: rojo
   translations:
   - red
   pos: adjective
+  audio: audio/es/bfbebfaa8f4a04ff.opus
 - id: lex.es.azul
   text: azul
   translations:
   - blue
   pos: adjective
+  audio: audio/es/48230b6d5cce1316.opus
 - id: lex.es.verde
   text: verde
   translations:
   - green
   pos: adjective
+  audio: audio/es/1597c1a51abe646e.opus
 - id: lex.es.amarillo
   text: amarillo
   translations:
   - yellow
   pos: adjective
+  audio: audio/es/e85be1cc48af62f0.opus
 - id: lex.es.negro
   text: negro
   translations:
   - black
   pos: adjective
+  audio: audio/es/b61e0ad2f109dd30.opus
 - id: lex.es.blanco
   text: blanco
   translations:
   - white
   pos: adjective
+  audio: audio/es/cf762bd12e2a3510.opus
 - id: lex.es.gris
   text: gris
   translations:
   - gray
   pos: adjective
+  audio: audio/es/ecfffe96ed785a87.opus
 - id: lex.es.marron
   text: marrón
   translations:
   - brown
   pos: adjective
+  audio: audio/es/87fdba28a4c4a866.opus
 - id: lex.es.naranja
   text: naranja
   translations:
   - orange
   pos: adjective
+  audio: audio/es/16d84403b8c53626.opus
 - id: lex.es.rosa
   text: rosa
   translations:
   - pink
   pos: adjective
+  audio: audio/es/335dfa2ec3f65796.opus
 - id: lex.es.cabeza
   text: cabeza
   translations:
   - head
   pos: noun
+  audio: audio/es/773b148e933f35af.opus
 - id: lex.es.cara
   text: cara
   translations:
   - face
   pos: noun
+  audio: audio/es/2432df4cfa824ecf.opus
 - id: lex.es.ojo
   text: ojo
   translations:
   - eye
   pos: noun
+  audio: audio/es/7084adeca6b6a786.opus
 - id: lex.es.oreja
   text: oreja
   translations:
   - ear
   pos: noun
+  audio: audio/es/c6f916077c5475cf.opus
 - id: lex.es.nariz
   text: nariz
   translations:
   - nose
   pos: noun
+  audio: audio/es/d50e34981f203b07.opus
 - id: lex.es.boca
   text: boca
   translations:
   - mouth
   pos: noun
+  audio: audio/es/c995be6f61ac6e4a.opus
 - id: lex.es.mano
   text: mano
   translations:
   - hand
   pos: noun
+  audio: audio/es/7c65cab706805100.opus
 - id: lex.es.brazo
   text: brazo
   translations:
   - arm
   pos: noun
+  audio: audio/es/587940b1dccc0734.opus
 - id: lex.es.pierna
   text: pierna
   translations:
   - leg
   pos: noun
+  audio: audio/es/9e1f8816f38de2cf.opus
 - id: lex.es.pie
   text: pie
   translations:
   - foot
   pos: noun
+  audio: audio/es/d5b494d6e75045a3.opus
 - id: lex.es.camisa
   text: camisa
   translations:
   - shirt
   pos: noun
+  audio: audio/es/4c1f05b11338ceb2.opus
 - id: lex.es.camiseta
   text: camiseta
   translations:
   - t-shirt
   - an informal top
   pos: noun
+  audio: audio/es/fae4074de25ea5d2.opus
 - id: lex.es.pantalones
   text: pantalones
   translations:
   - pants
   pos: noun
+  audio: audio/es/ff1786c7ec37c5e2.opus
 - id: lex.es.vestido
   text: vestido
   translations:
   - dress
   pos: noun
+  audio: audio/es/ce02ef17396f27da.opus
 - id: lex.es.falda
   text: falda
   translations:
   - skirt
   pos: noun
+  audio: audio/es/b42d3f95927a23bd.opus
 - id: lex.es.zapatos
   text: zapatos
   translations:
   - shoes
   pos: noun
+  audio: audio/es/aad4927138eed7ec.opus
 - id: lex.es.abrigo
   text: abrigo
   translations:
   - coat
   pos: noun
+  audio: audio/es/e6fd06cfdb1da327.opus
 - id: lex.es.chaqueta
   text: chaqueta
   translations:
   - jacket
   pos: noun
+  audio: audio/es/0cb0cc16f59a3913.opus
 - id: lex.es.sombrero
   text: sombrero
   translations:
   - hat
   pos: noun
+  audio: audio/es/c79a2e6bcb611c75.opus
 - id: lex.es.calcetines
   text: calcetines
   translations:
   - socks
   pos: noun
+  audio: audio/es/467021689f8a462f.opus
 - id: lex.es.casa
   text: casa
   translations:
   - house
   pos: noun
+  audio: audio/es/9078378ca5edf6f8.opus
 - id: lex.es.piso
   text: piso
   translations:
   - apartment
   pos: noun
+  audio: audio/es/60b8fcb27dfd0abc.opus
 - id: lex.es.habitacion
   text: habitación
   translations:
   - room
   pos: noun
+  audio: audio/es/77b1ca187f2c0a1f.opus
 - id: lex.es.cocina
   text: cocina
   translations:
   - kitchen
   pos: noun
+  audio: audio/es/442c14b74d92edee.opus
 - id: lex.es.bano
   text: baño
   translations:
   - bathroom
   pos: noun
+  audio: audio/es/a00e57c10d49afd1.opus
 - id: lex.es.salon
   text: salón
   translations:
   - living room
   pos: noun
+  audio: audio/es/fe96f9067150d479.opus
 - id: lex.es.dormitorio
   text: dormitorio
   translations:
   - bedroom
   pos: noun
+  audio: audio/es/103c0e8810d4f057.opus
 - id: lex.es.mesa
   text: mesa
   translations:
   - table
   pos: noun
+  audio: audio/es/ba7e4ad9cad0b492.opus
 - id: lex.es.silla
   text: silla
   translations:
   - chair
   pos: noun
+  audio: audio/es/e3b81b845a228948.opus
 - id: lex.es.cama
   text: cama
   translations:
   - bed
   pos: noun
+  audio: audio/es/cf2927b09f4963a0.opus
 - id: lex.es.lunes
   text: lunes
   translations:
   - Monday
   pos: noun
+  audio: audio/es/e074555c1ef21acd.opus
 - id: lex.es.martes
   text: martes
   translations:
   - Tuesday
   pos: noun
+  audio: audio/es/e5650ed0bd62316c.opus
 - id: lex.es.miercoles
   text: miércoles
   translations:
   - Wednesday
   pos: noun
+  audio: audio/es/089f49f3acb5b35e.opus
 - id: lex.es.jueves
   text: jueves
   translations:
   - Thursday
   pos: noun
+  audio: audio/es/b70c123635eae7ee.opus
 - id: lex.es.viernes
   text: viernes
   translations:
   - Friday
   pos: noun
+  audio: audio/es/5af8f757ed825d7d.opus
 - id: lex.es.sabado
   text: sábado
   translations:
   - Saturday
   pos: noun
+  audio: audio/es/6a53faa6c01b2373.opus
 - id: lex.es.domingo
   text: domingo
   translations:
   - Sunday
   pos: noun
+  audio: audio/es/6383fe7973c25bed.opus
 - id: lex.es.enero
   text: enero
   translations:
   - January
   pos: noun
+  audio: audio/es/66c73795a5a428b7.opus
 - id: lex.es.febrero
   text: febrero
   translations:
   - February
   pos: noun
+  audio: audio/es/13c27089fd081086.opus
 - id: lex.es.marzo
   text: marzo
   translations:
   - March
   pos: noun
+  audio: audio/es/db0b78e04c588e42.opus
 - id: lex.es.abril
   text: abril
   translations:
   - April
   pos: noun
+  audio: audio/es/a245f6e3da0264ac.opus
 - id: lex.es.mayo
   text: mayo
   translations:
   - May
   pos: noun
+  audio: audio/es/cf59bd32c74ad09f.opus
 - id: lex.es.junio
   text: junio
   translations:
   - June
   pos: noun
+  audio: audio/es/a6aecb6fb284255f.opus
 - id: lex.es.julio
   text: julio
   translations:
   - July
   pos: noun
+  audio: audio/es/862eed6714619fca.opus
 - id: lex.es.agosto
   text: agosto
   translations:
   - August
   pos: noun
+  audio: audio/es/f76b0a6c97e028e8.opus
 - id: lex.es.septiembre
   text: septiembre
   translations:
   - September
   pos: noun
+  audio: audio/es/cfad7ba25412b159.opus
 - id: lex.es.octubre
   text: octubre
   translations:
   - October
   pos: noun
+  audio: audio/es/82a5292ba9299264.opus
 - id: lex.es.noviembre
   text: noviembre
   translations:
   - November
   pos: noun
+  audio: audio/es/cbc1914ef7fe04f4.opus
 - id: lex.es.diciembre
   text: diciembre
   translations:
   - December
   pos: noun
+  audio: audio/es/670085f199ed295d.opus
 - id: lex.es.hoy
   text: hoy
   translations:
   - today
   pos: adverb
+  audio: audio/es/ceecef0819548622.opus
 - id: lex.es.manana-2
   text: mañana
   translations:
   - tomorrow
   pos: adverb
+  audio: audio/es/0be04390ec070871.opus
 - id: lex.es.ayer
   text: ayer
   translations:
   - yesterday
   pos: adverb
+  audio: audio/es/4274b4093a55ffd0.opus
 - id: lex.es.fecha
   text: fecha
   translations:
   - date
   pos: noun
+  audio: audio/es/0a0ec6fbdf49ea36.opus
 - id: lex.es.libro
   text: libro
   translations:
   - book
   pos: noun
+  audio: audio/es/4ec371bc5cb2f429.opus
 - id: lex.es.cuaderno
   text: cuaderno
   translations:
   - notebook
   pos: noun
+  audio: audio/es/0fb0facf393a8c14.opus
 - id: lex.es.boligrafo
   text: bolígrafo
   translations:
   - pen
   pos: noun
+  audio: audio/es/106d1d45db48e8d1.opus
 - id: lex.es.lapiz
   text: lápiz
   translations:
   - pencil
   pos: noun
+  audio: audio/es/d1da8d56b1c60557.opus
 - id: lex.es.pagina
   text: página
   translations:
   - page
   pos: noun
+  audio: audio/es/63413dc2fd9ac23c.opus
 - id: lex.es.palabra
   text: palabra
   translations:
   - word
   pos: noun
+  audio: audio/es/97b59df187d1cbb5.opus
 - id: lex.es.frase
   text: frase
   translations:
   - sentence
   pos: noun
+  audio: audio/es/e719867d11f59610.opus
 - id: lex.es.pregunta
   text: pregunta
   translations:
   - question
   pos: noun
+  audio: audio/es/1767aa60784449aa.opus
 - id: lex.es.respuesta
   text: respuesta
   translations:
   - answer
   pos: noun
+  audio: audio/es/39fc93e83e154635.opus
 - id: lex.es.ejercicio
   text: ejercicio
   translations:
   - exercise
   pos: noun
+  audio: audio/es/131b7ae2490f8c01.opus
 - id: lex.es.persona
   text: persona
   translations:
   - person
   pos: noun
   notes: 'IPA: /peɾˈsona/'
+  audio: audio/es/6054d37703ef6289.opus
 - id: lex.es.amigo
   text: amigo
   translations:
   - friend
   pos: noun
   notes: 'IPA: /aˈmiɣo/'
+  audio: audio/es/91a18de67ed9ede7.opus
 - id: lex.es.escuela
   text: escuela
   translations:
   - school
   pos: noun
   notes: 'IPA: /esˈkwela/'
+  audio: audio/es/1026345fef707387.opus
 - id: lex.es.trabajo
   text: trabajo
   translations:
   - work
   pos: noun
   notes: 'IPA: /tɾaˈβaxo/'
+  audio: audio/es/bb160c97ee4f4156.opus
 - id: lex.es.familia
   text: familia
   translations:
   - family
   pos: noun
   notes: 'IPA: /faˈmilja/'
+  audio: audio/es/3d11030a39725340.opus
 - id: lex.es.tiempo
   text: tiempo
   translations:
   - time
   pos: noun
   notes: 'IPA: /ˈtjempo/'
+  audio: audio/es/ff8b92cb34928a41.opus
 - id: lex.es.dinero
   text: dinero
   translations:
   - money
   pos: noun
   notes: 'IPA: /diˈneɾo/'
+  audio: audio/es/e899fdafeccf6109.opus
 - id: lex.es.comprar
   text: comprar
   translations:
   - to buy
   pos: verb
   notes: 'IPA: /komˈpɾaɾ/'
+  audio: audio/es/47fa131ba8543809.opus
 - id: lex.es.hablar
   text: hablar
   translations:
   - to speak
   pos: verb
   notes: 'IPA: /aˈβlaɾ/'
+  audio: audio/es/85dd5c6b57e6cb39.opus
 - id: lex.es.entender
   text: entender
   translations:
   - to understand
   pos: verb
   notes: 'IPA: /entenˈdeɾ/'
+  audio: audio/es/cfd55f2b8b399fd8.opus
 - id: lex.es.escribir
   text: escribir
   translations:
   - to write
   pos: verb
   notes: 'IPA: /eskɾiˈβiɾ/'
+  audio: audio/es/da61635d6dd9b096.opus

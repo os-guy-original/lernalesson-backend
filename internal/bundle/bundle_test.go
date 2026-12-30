@@ -293,6 +293,62 @@ func TestExamplePack(t *testing.T) {
 	}
 }
 
+func TestBuildSpanishA1Packs(t *testing.T) {
+	c, err := course.Compile("../../examples/es-a1")
+	if err != nil {
+		t.Fatalf("Compile: %v", err)
+	}
+	res, err := Build(c)
+	if err != nil {
+		t.Fatalf("Build: %v", err)
+	}
+	_, files := readZip(t, res.Bundle)
+	var idx Index
+	if err := json.Unmarshal(readZipFile(t, files["index.json"]), &idx); err != nil {
+		t.Fatalf("index json: %v", err)
+	}
+
+	wantPackIDs := []string{"a1-u1", "a1-u2", "a1-u3", "a1-u4", "a1-u5", "a1-u6", "a1-u7", "a1-u8"}
+	if len(idx.Packs) != len(wantPackIDs) {
+		t.Fatalf("got %d packs, want %d: %+v", len(idx.Packs), len(wantPackIDs), idx.Packs)
+	}
+	for i, want := range wantPackIDs {
+		if idx.Packs[i].ID != want {
+			t.Fatalf("pack %d id = %q, want %q", i, idx.Packs[i].ID, want)
+		}
+	}
+	if len(idx.Assets) != 761 {
+		t.Fatalf("got %d assets, want 761", len(idx.Assets))
+	}
+	for _, lx := range c.Lexemes {
+		if lx.Audio == "" {
+			t.Fatalf("lexeme %q has no audio", lx.ID)
+		}
+		if _, ok := idx.Assets[lx.Audio]; !ok {
+			t.Fatalf("lexeme %q audio %q missing from index", lx.ID, lx.Audio)
+		}
+	}
+	for _, sn := range c.Sentences {
+		if sn.Audio == "" {
+			t.Fatalf("sentence %q has no audio", sn.ID)
+		}
+		if _, ok := idx.Assets[sn.Audio]; !ok {
+			t.Fatalf("sentence %q audio %q missing from index", sn.ID, sn.Audio)
+		}
+	}
+	for key, info := range idx.Assets {
+		if info.Pack == commonPackID {
+			t.Fatalf("asset %q fell into the common pack", key)
+		}
+		if info.Codec != "opus" || info.DurationMs <= 0 || info.Size <= 0 {
+			t.Fatalf("asset %q has unexpected metadata: %+v", key, info)
+		}
+	}
+	if len(res.Packs) != len(wantPackIDs) {
+		t.Fatalf("result packs = %d, want %d", len(res.Packs), len(wantPackIDs))
+	}
+}
+
 func TestPackAssignmentAndDedupe(t *testing.T) {
 	res, err := Build(syntheticCourse())
 	if err != nil {

@@ -195,6 +195,106 @@ lessons:
     lexemes:
     - lex.es.entender
     - lex.es.escribir
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.persona
+    choices:
+    - person
+    - work
+    - bathroom
+    answer: person
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.amigo
+    choices:
+    - friend
+    - Thursday
+    - hour
+    answer: friend
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.casa
+    choices:
+    - winter
+    - June
+    - house
+    answer: house
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.escuela
+    choices:
+    - page
+    - school
+    - have breakfast
+    answer: school
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.trabajo
+    choices:
+    - work
+    - The letter J
+    - Good night
+    answer: work
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.familia
+    choices:
+    - family
+    - take a shower
+    - cousin
+    answer: family
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.tiempo
+    choices:
+    - train
+    - autumn
+    - time
+    answer: time
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.dinero
+    choices:
+    - read
+    - money
+    - work
+    answer: money
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.comprar
+    choices:
+    - taxi
+    - rain
+    - to buy
+    answer: to buy
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hablar
+    choices:
+    - to speak
+    - run
+    - bank
+    answer: to speak
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.entender
+    choices:
+    - to understand
+    - taxi
+    - minute
+    answer: to understand
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.escribir
+    choices:
+    - The letter O
+    - to write
+    - thin
+    answer: to write
+  - type: listen_word_bank
+    sentence: sent.es.0454
+  - type: dictation
+    sentence: sent.es.0464
 - id: es-a1/a1/u8/l2
   title: A1 review
   exercises:

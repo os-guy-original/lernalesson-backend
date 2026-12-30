@@ -202,6 +202,106 @@ lessons:
     lexemes:
     - lex.es.esposo
     - lex.es.sobrino
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.madre
+    choices:
+    - fourteen
+    - mother
+    - museum
+    answer: mother
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.padre
+    choices:
+    - The letter Ñ
+    - square
+    - father
+    answer: father
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hermano
+    choices:
+    - hospital
+    - to be called
+    - brother
+    answer: brother
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hermana
+    choices:
+    - red
+    - living room
+    - sister
+    answer: sister
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hijo
+    choices:
+    - son
+    - Please
+    - return
+    answer: son
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hija
+    choices:
+    - daughter
+    - minute
+    - name
+    answer: daughter
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.abuelo
+    choices:
+    - hair
+    - jacket
+    - grandfather
+    answer: grandfather
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.abuela
+    choices:
+    - Chilean
+    - hair
+    - grandmother
+    answer: grandmother
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.tio
+    choices:
+    - uncle
+    - black
+    - egg
+    answer: uncle
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.primo
+    choices:
+    - cousin
+    - bus
+    - four
+    answer: cousin
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.esposo
+    choices:
+    - husband
+    - sun
+    - I'm sorry
+    answer: husband
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.sobrino
+    choices:
+    - nephew
+    - nurse
+    - traffic light
+    answer: nephew
+  - type: listen_word_bank
+    sentence: sent.es.0175
+  - type: dictation
+    sentence: sent.es.0176
 - id: es-a1/a1/u3/l2
   title: Physical Descriptions
   introduces:
@@ -398,6 +498,106 @@ lessons:
     lexemes:
     - lex.es.pelo
     - lex.es.ojos
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.alto
+    choices:
+    - wake up
+    - tall
+    - summer
+    answer: tall
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.bajo
+    choices:
+    - The letter O
+    - short
+    - fat
+    answer: short
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.gordo
+    choices:
+    - fat
+    - sixteen
+    - cinema
+    answer: fat
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.delgado
+    choices:
+    - thin
+    - The letter X
+    - handsome
+    answer: thin
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.joven
+    choices:
+    - young
+    - five
+    - delighted
+    answer: young
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.mayor
+    choices:
+    - bicycle
+    - thirteen
+    - elderly
+    answer: elderly
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.guapo
+    choices:
+    - German
+    - house
+    - handsome
+    answer: handsome
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.feo
+    choices:
+    - clock
+    - museum
+    - ugly
+    answer: ugly
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.rubio
+    choices:
+    - rice
+    - The letter Ñ
+    - blonde
+    answer: blonde
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.moreno
+    choices:
+    - dark-haired
+    - The letter X
+    - rain
+    answer: dark-haired
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pelo
+    choices:
+    - to be
+    - hair
+    - night
+    answer: hair
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ojos
+    choices:
+    - eyes
+    - thirteen
+    - hand
+    answer: eyes
+  - type: listen_word_bank
+    sentence: sent.es.0191
+  - type: dictation
+    sentence: sent.es.0185
 - id: es-a1/a1/u3/l3
   title: Colors
   introduces:
@@ -557,6 +757,90 @@ lessons:
     - lex.es.marron
     - lex.es.naranja
     - lex.es.rosa
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.rojo
+    choices:
+    - The letter H
+    - red
+    - to live
+    answer: red
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.azul
+    choices:
+    - blue
+    - green
+    - eye
+    answer: blue
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.verde
+    choices:
+    - Brazilian
+    - green
+    - cinema
+    answer: green
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.amarillo
+    choices:
+    - brown
+    - ticket
+    - yellow
+    answer: yellow
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.negro
+    choices:
+    - room
+    - black
+    - swim
+    answer: black
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.blanco
+    choices:
+    - book
+    - white
+    - taxi
+    answer: white
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.gris
+    choices:
+    - church
+    - gray
+    - fat
+    answer: gray
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.marron
+    choices:
+    - music
+    - brown
+    - See you tomorrow
+    answer: brown
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.naranja
+    choices:
+    - orange
+    - to turn
+    - park
+    answer: orange
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.rosa
+    choices:
+    - supermarket
+    - cold
+    - pink
+    answer: pink
+  - type: listen_word_bank
+    sentence: sent.es.0201
+  - type: dictation
+    sentence: sent.es.0197
 - id: es-a1/a1/u3/l4
   title: Body Parts
   introduces:
@@ -719,6 +1003,90 @@ lessons:
     - lex.es.brazo
     - lex.es.pierna
     - lex.es.pie
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cabeza
+    choices:
+    - square
+    - bed
+    - head
+    answer: head
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cara
+    choices:
+    - cook
+    - face
+    - socks
+    answer: face
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ojo
+    choices:
+    - eye
+    - December
+    - sixteen
+    answer: eye
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.oreja
+    choices:
+    - ear
+    - museum
+    - nose
+    answer: ear
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nariz
+    choices:
+    - bedroom
+    - swim
+    - nose
+    answer: nose
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.boca
+    choices:
+    - mouth
+    - family
+    - April
+    answer: mouth
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.mano
+    choices:
+    - five
+    - gray
+    - hand
+    answer: hand
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.brazo
+    choices:
+    - arm
+    - Thursday
+    - sister
+    answer: arm
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pierna
+    choices:
+    - leg
+    - rain
+    - dark-haired
+    answer: leg
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pie
+    choices:
+    - The letter J
+    - foot
+    - to be
+    answer: foot
+  - type: listen_word_bank
+    sentence: sent.es.0213
+  - type: dictation
+    sentence: sent.es.0207
 - id: es-a1/a1/u3/l5
   title: Clothing
   introduces:
@@ -886,6 +1254,90 @@ lessons:
     - lex.es.chaqueta
     - lex.es.sombrero
     - lex.es.calcetines
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.camisa
+    choices:
+    - restaurant
+    - answer
+    - shirt
+    answer: shirt
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.camiseta
+    choices:
+    - t-shirt
+    - afternoon
+    - rest
+    answer: t-shirt
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pantalones
+    choices:
+    - nose
+    - pants
+    - summer
+    answer: pants
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.vestido
+    choices:
+    - apartment
+    - dress
+    - to be
+    answer: dress
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.falda
+    choices:
+    - skirt
+    - station
+    - night
+    answer: skirt
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.zapatos
+    choices:
+    - The letter T
+    - shoes
+    - Mexican
+    answer: shoes
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.abrigo
+    choices:
+    - coat
+    - shirt
+    - Tuesday
+    answer: coat
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.chaqueta
+    choices:
+    - August
+    - jacket
+    - right
+    answer: jacket
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.sombrero
+    choices:
+    - museum
+    - hat
+    - to continue
+    answer: hat
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.calcetines
+    choices:
+    - January
+    - socks
+    - architect
+    answer: socks
+  - type: listen_word_bank
+    sentence: sent.es.0221
+  - type: dictation
+    sentence: sent.es.0217
 - id: es-a1/a1/u3/l6
   title: Shopping (Basic), part 1
   introduces:
@@ -988,6 +1440,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0232
+  - type: listen_word_bank
+    sentence: sent.es.0227
+  - type: dictation
+    sentence: sent.es.0229
 - id: es-a1/a1/u3/l7
   title: Shopping (Basic), part 2
   introduces:
@@ -1076,6 +1532,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0238
+  - type: listen_word_bank
+    sentence: sent.es.0233
+  - type: dictation
+    sentence: sent.es.0237
 - id: es-a1/a1/u3/l8
   title: 'Grammar: Possessive Adjectives'
   introduces:
@@ -1108,6 +1568,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0242
     answer: educados
+  - type: listen_word_bank
+    sentence: sent.es.0239
+  - type: dictation
+    sentence: sent.es.0240
 - id: es-a1/a1/u3/l9
   title: 'Grammar: Descriptive Adjectives'
   introduces:
@@ -1140,6 +1604,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0246
     answer: amigo
+  - type: listen_word_bank
+    sentence: sent.es.0243
+  - type: dictation
+    sentence: sent.es.0244
 - id: es-a1/a1/u3/l10
   title: 'Grammar: The demonstratives: this, that, that one'
   introduces:
@@ -1179,3 +1647,7 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0251
     answer: increíble
+  - type: listen_word_bank
+    sentence: sent.es.0250
+  - type: dictation
+    sentence: sent.es.0247

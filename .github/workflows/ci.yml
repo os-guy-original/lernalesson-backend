@@ -21,3 +21,8 @@ jobs:
       - run: ./lernactl build examples/es-from-en -o es-from-en.lern
       - run: ./lernactl validate examples/es-a1
       - run: ./lernactl build examples/es-a1 -o es-a1.lern
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+        working-directory: tts
+      - run: uv run pytest
+        working-directory: tts

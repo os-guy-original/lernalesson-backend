@@ -7,9 +7,10 @@ Course format, compiler, and bundle tooling for LernaLesson. The Android app and
 - `cmd/lernactl`: command line tool
 - `internal/course`: loads and validates YAML course sources, compiles exercises
 - `internal/bundle`: writes deterministic `.lern` content bundles and `.lernpack` audio packs
+- `tts`: build-time audio renderer that generates Opus assets and updates course YAML
 - `docs/format.md`: source and bundle specification
 - `examples/es-from-en`: minimal sample course
-- `examples/es-a1`: Spanish A1 course adapted from FreeLingo
+- `examples/es-a1`: Spanish A1 course adapted from FreeLingo, with generated audio
 
 ## Usage
 
@@ -23,10 +24,23 @@ go build -o lernactl ./cmd/lernactl
 
 `build` writes the content bundle to the given path and each audio pack to `packs/<pack-id>.lernpack` next to it. Builds are reproducible: the same source produces byte-identical bundles and packs. `build` accepts the output flag before or after the course directory.
 
+## Audio
+
+Audio is generated at build time, not by the Go compiler. The `tts` tool renders each lexeme and sentence with Kokoro-82M ONNX, normalizes the level, encodes Opus, and writes the matching `audio:` fields in the course YAML.
+
+```sh
+cd tts
+uv sync
+uv run lernalesson-tts ../examples/es-a1
+```
+
+See `tts/README.md` for options, model downloads, and voice provenance. The generated audio in `examples/es-a1` is described in `examples/es-a1/AUDIO.md`.
+
 ## Tests
 
 ```sh
 go test ./...
+cd tts && uv run pytest
 ```
 
 ## License

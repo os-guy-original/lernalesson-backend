@@ -168,6 +168,106 @@ lessons:
     lexemes:
     - lex.es.leer
     - lex.es.descansar
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.despertarse
+    choices:
+    - wake up
+    - seven
+    - here
+    answer: wake up
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.levantarse
+    choices:
+    - to speak
+    - eighteen
+    - get up
+    answer: get up
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.ducharse
+    choices:
+    - The letter O
+    - snow
+    - take a shower
+    answer: take a shower
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.desayunar
+    choices:
+    - have breakfast
+    - pen
+    - Good afternoon
+    answer: have breakfast
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.vestirse
+    choices:
+    - police officer
+    - get dressed
+    - straight
+    answer: get dressed
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.trabajar
+    choices:
+    - gray
+    - dance
+    - to work
+    answer: to work
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.almorzar
+    choices:
+    - nephew
+    - have lunch
+    - to turn
+    answer: have lunch
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.volver
+    choices:
+    - return
+    - teacher
+    - word
+    answer: return
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cenar
+    choices:
+    - delighted
+    - have dinner
+    - hour
+    answer: have dinner
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.acostarse
+    choices:
+    - rain
+    - Hello
+    - go to bed
+    answer: go to bed
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.leer
+    choices:
+    - read
+    - The letter I
+    - get up
+    answer: read
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.descansar
+    choices:
+    - father
+    - date
+    - rest
+    answer: rest
+  - type: listen_word_bank
+    sentence: sent.es.0255
+  - type: dictation
+    sentence: sent.es.0257
 - id: es-a1/a1/u4/l2
   title: The Time
   introduces:
@@ -367,6 +467,106 @@ lessons:
     lexemes:
     - lex.es.y-media
     - lex.es.y-cuarto
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.hora
+    choices:
+    - night
+    - seven
+    - hour
+    answer: hour
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.minuto
+    choices:
+    - minute
+    - The letter X
+    - July
+    answer: minute
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.segundo
+    choices:
+    - delighted
+    - journalist
+    - second
+    answer: second
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.reloj
+    choices:
+    - to write
+    - clock
+    - daughter
+    answer: clock
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.manana
+    choices:
+    - morning
+    - airport
+    - today
+    answer: morning
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.tarde
+    choices:
+    - street
+    - afternoon
+    - blue
+    answer: afternoon
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.noche
+    choices:
+    - night
+    - word
+    - morning
+    answer: night
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.mediodia
+    choices:
+    - hair
+    - The letter B
+    - noon
+    answer: noon
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.medianoche
+    choices:
+    - one
+    - midnight
+    - rain
+    answer: midnight
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.en-punto
+    choices:
+    - on the dot
+    - eye
+    - yellow
+    answer: on the dot
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.y-media
+    choices:
+    - See you tomorrow
+    - half past
+    - surname
+    answer: half past
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.y-cuarto
+    choices:
+    - right
+    - October
+    - quarter past
+    answer: quarter past
+  - type: listen_word_bank
+    sentence: sent.es.0264
+  - type: dictation
+    sentence: sent.es.0272
 - id: es-a1/a1/u4/l3
   title: Numbers and Time, part 1
   introduces:
@@ -454,6 +654,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0280
+  - type: listen_word_bank
+    sentence: sent.es.0276
+  - type: dictation
+    sentence: sent.es.0277
 - id: es-a1/a1/u4/l4
   title: Numbers and Time, part 2
   introduces:
@@ -542,6 +746,10 @@ lessons:
     direction: target_to_base
   - type: word_bank
     sentence: sent.es.0286
+  - type: listen_word_bank
+    sentence: sent.es.0282
+  - type: dictation
+    sentence: sent.es.0286
 - id: es-a1/a1/u4/l5
   title: 'Grammar: Present Indicative of Regular Verbs'
   introduces:
@@ -574,6 +782,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0290
     answer: trabajan
+  - type: listen_word_bank
+    sentence: sent.es.0287
+  - type: dictation
+    sentence: sent.es.0288
 - id: es-a1/a1/u4/l6
   title: 'Grammar: Reflexive verbs'
   introduces:
@@ -606,6 +818,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0294
     answer: Carmen
+  - type: listen_word_bank
+    sentence: sent.es.0294
+  - type: dictation
+    sentence: sent.es.0291
 - id: es-a1/a1/u4/l7
   title: 'Grammar: The time'
   introduces:
@@ -638,3 +854,7 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0298
     answer: punto
+  - type: listen_word_bank
+    sentence: sent.es.0297
+  - type: dictation
+    sentence: sent.es.0298

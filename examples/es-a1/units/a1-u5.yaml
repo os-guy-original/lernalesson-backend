@@ -202,6 +202,106 @@ lessons:
     lexemes:
     - lex.es.cerveza
     - lex.es.huevo
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.agua
+    choices:
+    - cousin
+    - meat
+    - water
+    answer: water
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pan
+    choices:
+    - The letter I
+    - bread
+    - The letter E
+    answer: bread
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.leche
+    choices:
+    - travel
+    - milk
+    - kitchen
+    answer: milk
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.queso
+    choices:
+    - cheese
+    - March
+    - The letter E
+    answer: cheese
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.carne
+    choices:
+    - there
+    - The letter Q
+    - meat
+    answer: meat
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.pescado
+    choices:
+    - snow
+    - egg
+    - fish
+    answer: fish
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.fruta
+    choices:
+    - fruit
+    - return
+    - meat
+    answer: fruit
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.verdura
+    choices:
+    - vegetable
+    - read
+    - cloud
+    answer: vegetable
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.arroz
+    choices:
+    - noon
+    - June
+    - rice
+    answer: rice
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.vino
+    choices:
+    - wine
+    - foot
+    - The letter U
+    answer: wine
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cerveza
+    choices:
+    - The letter L
+    - August
+    - beer
+    answer: beer
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.huevo
+    choices:
+    - September
+    - read
+    - egg
+    answer: egg
+  - type: listen_word_bank
+    sentence: sent.es.0307
+  - type: dictation
+    sentence: sent.es.0309
 - id: es-a1/a1/u5/l2
   title: Leisure Activities
   introduces:
@@ -390,6 +490,106 @@ lessons:
     lexemes:
     - lex.es.viajar
     - lex.es.descansar
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.cine
+    choices:
+    - cinema
+    - morning
+    - taxi
+    answer: cinema
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.teatro
+    choices:
+    - theater
+    - to live
+    - student
+    answer: theater
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.parque
+    choices:
+    - today
+    - coat
+    - park
+    answer: park
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.playa
+    choices:
+    - beach
+    - name
+    - green
+    answer: beach
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.deporte
+    choices:
+    - Sunday
+    - sport
+    - name
+    answer: sport
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.musica
+    choices:
+    - The letter C
+    - music
+    - autumn
+    answer: music
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.leer
+    choices:
+    - yellow
+    - read
+    - daughter
+    answer: read
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.bailar
+    choices:
+    - apartment
+    - travel
+    - dance
+    answer: dance
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.correr
+    choices:
+    - yesterday
+    - run
+    - beach
+    answer: run
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.nadar
+    choices:
+    - white
+    - daughter
+    - swim
+    answer: swim
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.viajar
+    choices:
+    - travel
+    - face
+    - The letter W
+    answer: travel
+  - type: listen_choice
+    prompt:
+      lexeme: lex.es.descansar
+    choices:
+    - rest
+    - Tuesday
+    - eyes
+    answer: rest
+  - type: listen_word_bank
+    sentence: sent.es.0313
+  - type: dictation
+    sentence: sent.es.0316
 - id: es-a1/a1/u5/l3
   title: 'Grammar: The verb gustar'
   introduces:
@@ -422,6 +622,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0326
     answer: encanta
+  - type: listen_word_bank
+    sentence: sent.es.0323
+  - type: dictation
+    sentence: sent.es.0325
 - id: es-a1/a1/u5/l4
   title: 'Grammar: Also and neither'
   introduces:
@@ -454,6 +658,10 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0330
     answer: respuesta
+  - type: listen_word_bank
+    sentence: sent.es.0329
+  - type: dictation
+    sentence: sent.es.0330
 - id: es-a1/a1/u5/l5
   title: 'Grammar: Very and much'
   introduces:
@@ -486,3 +694,7 @@ lessons:
   - type: fill_blank
     sentence: sent.es.0334
     answer: diccionario
+  - type: listen_word_bank
+    sentence: sent.es.0332
+  - type: dictation
+    sentence: sent.es.0331
