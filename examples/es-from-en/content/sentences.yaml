@@ -1,0 +1,14 @@
+sentences:
+  - id: sent.es.0001
+    text: El pan es bueno.
+    translations: [The bread is good.]
+    audio: audio/es/0001.wav
+    lexemes: [lex.es.pan, lex.es.bueno]
+  - id: sent.es.0002
+    text: La casa es grande.
+    translations: [The house is big.]
+    lexemes: [lex.es.casa]
+  - id: sent.es.0003
+    text: El agua es buena.
+    translations: [The water is good.]
+    lexemes: [lex.es.agua, lex.es.bueno]

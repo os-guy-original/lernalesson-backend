@@ -1,0 +1,42 @@
+id: es-from-en/a1/u1-food
+title: Food and drink
+description: Name everyday foods and describe them.
+guidebook: guidebook/food.md
+lessons:
+  - id: es-from-en/a1/u1-food/l1
+    title: At the table
+    introduces: [lex.es.pan, lex.es.agua, lex.es.bueno, sent.es.0001]
+    exercises:
+      - type: multiple_choice
+        prompt: { lexeme: lex.es.pan }
+        choices: [bread, water, house]
+        answer: bread
+        explanation: pan means bread.
+      - type: translate
+        sentence: sent.es.0001
+        direction: base_to_target
+        accepted: [El pan está bueno.]
+      - type: word_bank
+        sentence: sent.es.0001
+      - type: fill_blank
+        sentence: sent.es.0001
+        answer: bueno
+        choices: [bueno, grande, casa]
+      - type: match_pairs
+        lexemes: [lex.es.pan, lex.es.agua, lex.es.casa]
+  - id: es-from-en/a1/u1-food/l2
+    title: At home
+    introduces: [lex.es.casa, sent.es.0002, sent.es.0003]
+    exercises:
+      - type: multiple_choice
+        prompt: { sentence: sent.es.0002 }
+        choices: [The house is big., The bread is good., The water is good.]
+        answer: The house is big.
+      - type: translate
+        sentence: sent.es.0002
+        direction: target_to_base
+      - type: fill_blank
+        sentence: sent.es.0003
+        answer: buena
+      - type: word_bank
+        sentence: sent.es.0002

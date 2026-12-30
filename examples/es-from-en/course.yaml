@@ -1,0 +1,14 @@
+format: 1
+id: es-from-en
+name: Spanish
+description: Introductory Spanish for English speakers.
+target: es
+base: en
+license: CC-BY-SA-4.0
+version: 0.1.0
+authors:
+  - LernaLesson contributors
+normalization:
+  acceptMissingDiacritics: false
+units:
+  - units/a1-u1-food.yaml

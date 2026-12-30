@@ -1,0 +1,23 @@
+lexemes:
+  - id: lex.es.casa
+    text: casa
+    translations: [house, home]
+    pos: noun
+    gender: feminine
+    audio: audio/es/casa.wav
+  - id: lex.es.pan
+    text: pan
+    translations: [bread]
+    pos: noun
+    gender: masculine
+    audio: audio/es/pan.wav
+  - id: lex.es.agua
+    text: agua
+    translations: [water]
+    pos: noun
+    gender: feminine
+    audio: audio/es/agua.wav
+  - id: lex.es.bueno
+    text: bueno
+    translations: [good]
+    pos: adjective
